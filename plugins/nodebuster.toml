@@ -1,0 +1,175 @@
+id = "nodebuster"
+name = "Nodebuster"
+version = "1.0.0"
+description = "Progress (currencies, level, prestige, kill counters) and options as JSON."
+min_app_version = "0.1.3"
+steam_app_id = 3107330
+notes = [
+  "Upgrades and milestones are in the text view under `upgrades` and `milestones`.",
+  "Close the game before editing or restoring; Steam Cloud syncs these files.",
+]
+
+[[save]]
+id = "save"
+label = "Progress"
+paths = ["{appdata}/Nodebuster/save.dat"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Currencies"
+  label = "Bits"
+  path = "state.bits"
+  type = "int"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "Cores"
+  path = "state.cores"
+  type = "int"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "Nodes"
+  path = "state.nodes"
+  type = "int"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "Processors"
+  path = "state.processors"
+  type = "int"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "Netcoin"
+  path = "state.netcoin"
+  type = "float"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "Skill points"
+  path = "state.sp"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Level"
+  path = "state.level"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "XP"
+  path = "state.curr_xp"
+  type = "float"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Prestige"
+  path = "state.curr_prestige"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Highest prestige"
+  path = "state.max_prestige"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Bonus max health"
+  path = "state.bonus_max_health"
+  type = "int"
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Cores unlocked"
+  path = "state.cores_unlocked"
+  type = "bool"
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Nodes unlocked"
+  path = "state.nodes_unlocked"
+  type = "bool"
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Processors unlocked"
+  path = "state.processors_unlocked"
+  type = "bool"
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Netcoin unlocked"
+  path = "state.netcoin_unlocked"
+  type = "bool"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Enemies killed"
+  path = "state.nums.enemies_killed"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Total bits earned"
+  path = "state.total_bits"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Sessions"
+  path = "state.sessions"
+  type = "int"
+
+[[save]]
+id = "options"
+label = "Options"
+paths = ["{appdata}/Nodebuster/options.dat"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Master"
+  path = "master_volume"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Music"
+  path = "bgm_volume"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Sound effects"
+  path = "sfx_volume"
+  type = "int"
+
+  [[save.field]]
+  group = "Video"
+  label = "Screen shake (0 to 100)"
+  path = "screenshake"
+  type = "int"
+
+  [[save.field]]
+  group = "Video"
+  label = "CRT effect"
+  path = "crt_effect"
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Video"
+  label = "Flashing effects"
+  path = "flashing_fx"
+  type = "choice"
+  options = { 0 = "On", 1 = "Off" }
+
+  [[save.field]]
+  group = "Video"
+  label = "VSync"
+  path = "vsync"
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }

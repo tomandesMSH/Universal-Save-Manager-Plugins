@@ -1,0 +1,165 @@
+id = "enter-the-gungeon"
+name = "Enter the Gungeon"
+version = "1.0.0"
+description = "Progress (decrypted to JSON): Hegemony credits and stats per character, run modes; options."
+min_app_version = "0.1.3"
+steam_app_id = 311690
+notes = [
+  "The game XORs its progress file with a fixed text key; the plugin decrypts it to JSON and encrypts it again on save.",
+  "Hegemony credits, like every stat, are kept per character and added up by the game: the total you see in the Breach is the sum of the fields below.",
+  "Close the game before editing or restoring; Steam Cloud syncs these files.",
+]
+
+[[save]]
+id = "progress"
+label = "Progress"
+paths = ["{locallow}/Dodge Roll/Enter the Gungeon/Slot[A-C].save"]
+# "version: 0" header line, then the XOR-ed JSON
+pipeline = [{ codec = "skip", bytes = 11 }, { codec = "xor", key = "Putting in a super basic encryption pass so our saves are a little harder to edit than just opening a text or hex editor.  Need a secret key or some such... so here's some nonsense." }, "utf8", "json"]
+
+  [[save.field]]
+  group = "Hegemony credits"
+  label = "The Marine"
+  path = "m_characterStats.Soldier.stats.META_CURRENCY"
+  type = "float"
+
+  [[save.field]]
+  group = "Hegemony credits"
+  label = "The Hunter"
+  path = "m_characterStats.Guide.stats.META_CURRENCY"
+  type = "float"
+
+  [[save.field]]
+  group = "Hegemony credits"
+  label = "The Pilot"
+  path = "m_characterStats.Pilot.stats.META_CURRENCY"
+  type = "float"
+
+  [[save.field]]
+  group = "Hegemony credits"
+  label = "The Convict"
+  path = "m_characterStats.Convict.stats.META_CURRENCY"
+  type = "float"
+
+  [[save.field]]
+  group = "Hegemony credits"
+  label = "The Robot"
+  path = "m_characterStats.Robot.stats.META_CURRENCY"
+  type = "float"
+
+  [[save.field]]
+  group = "Hegemony credits"
+  label = "The Bullet"
+  path = "m_characterStats.Bullet.stats.META_CURRENCY"
+  type = "float"
+
+  [[save.field]]
+  group = "Hegemony credits"
+  label = "The Gunslinger"
+  path = "m_characterStats.Gunslinger.stats.META_CURRENCY"
+  type = "float"
+
+  [[save.field]]
+  group = "Hegemony credits"
+  label = "The Paradox"
+  path = "m_characterStats.Eevee.stats.META_CURRENCY"
+  type = "float"
+
+  [[save.field]]
+  group = "Modes"
+  label = "Turbo mode"
+  path = "isTurboMode"
+  type = "bool"
+
+  [[save.field]]
+  group = "Modes"
+  label = "Rainbow run"
+  path = "rainbowRunToggled"
+  type = "bool"
+
+  [[save.field]]
+  group = "The Marine's stats"
+  label = "Deaths"
+  path = "m_characterStats.Soldier.stats.NUMBER_DEATHS"
+  type = "float"
+
+  [[save.field]]
+  group = "The Marine's stats"
+  label = "Enemies killed"
+  path = "m_characterStats.Soldier.stats.ENEMIES_KILLED"
+  type = "float"
+
+  [[save.field]]
+  group = "The Marine's stats"
+  label = "Money collected"
+  path = "m_characterStats.Soldier.stats.TOTAL_MONEY_COLLECTED"
+  type = "float"
+
+  [[save.field]]
+  group = "The Marine's stats"
+  label = "Runs"
+  path = "m_characterStats.Soldier.stats.NUMBER_ATTEMPTS"
+  type = "float"
+
+[[save]]
+id = "options"
+label = "Options"
+paths = ["{locallow}/Dodge Roll/Enter the Gungeon/Slot[A-C].options"]
+# "version: 0" header line with CRLF, then plain JSON
+pipeline = [{ codec = "skip", bytes = 12 }, "utf8", "json"]
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Music"
+  path = "m_musicVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Sound"
+  path = "m_soundVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "UI"
+  path = "m_uiVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  path = "m_doVsync"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Window"
+  path = "m_preferredFullscreenMode"
+  type = "choice"
+  options = { FULLSCREEN = "Fullscreen", BORDERLESS = "Borderless", WINDOWED = "Windowed" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Screen shake (0 to 1)"
+  path = "m_screenShakeMultiplier"
+  type = "float"
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Speedrun mode"
+  path = "SpeedrunMode"
+  type = "bool"
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Text speed"
+  path = "m_textSpeed"
+  type = "choice"
+  options = { SLOW = "Slow", MEDIUM = "Medium", FAST = "Fast", INSTANT = "Instant" }
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Quick select"
+  path = "QuickSelectEnabled"
+  type = "bool"

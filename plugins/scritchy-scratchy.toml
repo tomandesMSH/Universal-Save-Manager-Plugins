@@ -1,0 +1,88 @@
+id = "scritchy-scratchy"
+name = "Scritchy Scratchy"
+version = "1.0.0"
+description = "The save (money, prestige, tokens, loans, deaths) as JSON; autosaves are snapshotted too."
+min_app_version = "0.1.3"
+steam_app_id = 3948120
+notes = [
+  "save.json is what the game loads. AutoSave_*.json are the game's own rolling backups; edit save.json, not those.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{locallow}/Lunch Money Games/Scritchy Scratchy/save.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Current run"
+  label = "Money"
+  path = "layerOne.money"
+  type = "float"
+
+  [[save.field]]
+  group = "Current run"
+  label = "Loans signed"
+  path = "layerOne.loansSigned"
+  type = "int"
+
+  [[save.field]]
+  group = "Current run"
+  label = "Souls"
+  path = "layerOne.souls"
+  type = "int"
+
+  [[save.field]]
+  group = "Current run"
+  label = "Machine tier"
+  path = "layerOne.machineTier"
+  type = "int"
+
+  [[save.field]]
+  group = "Prestige"
+  label = "Prestige currency"
+  path = "prestigeCurrency"
+  type = "int"
+
+  [[save.field]]
+  group = "Prestige"
+  label = "Prestiges"
+  path = "prestigeCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Prestige"
+  label = "Tokens"
+  path = "tokens"
+  type = "float"
+
+  [[save.field]]
+  group = "Prestige"
+  label = "Act"
+  path = "currentAct"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Deaths"
+  path = "deathCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Loans taken"
+  path = "loanCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Ending credits seen"
+  path = "endingCreditsSeen"
+  type = "bool"
+
+[[save]]
+id = "autosaves"
+label = "Autosaves"
+paths = ["{locallow}/Lunch Money Games/Scritchy Scratchy/AutoSave_*.json"]
+pipeline = ["utf8", "json"]

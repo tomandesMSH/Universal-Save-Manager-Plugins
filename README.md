@@ -5,15 +5,21 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Game | What it handles |
 |---|---|
 | Brotato | Profile progress, run in progress, settings |
+| Celeste | Save slots (name, assist and variant options, totals), settings |
 | Cuphead | All three save slots |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
+| Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
+| Hacknet | Account saves: faction standing, your PC's password and security |
 | Hollow Knight | Save slots, decrypted to JSON |
 | Just Shapes & Beats | Save data (obfuscated JSON) |
 | Mini Metro | Profile and display settings |
+| Nodebuster | Currencies, level, prestige, unlocks, kill stats, options |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
+| Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | UNDERTALE | file0/file8/file9 as lines (stats, equipment, inventory, phone, kills, plot, room), undertale.ini |
+| Unfair Flips | Money, flips, streak, shop levels |
 
 ## Adding a game
 

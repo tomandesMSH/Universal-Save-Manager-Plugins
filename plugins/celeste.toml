@@ -1,0 +1,202 @@
+id = "celeste"
+name = "Celeste"
+version = "1.0.0"
+description = "Save slots (assist and variant options, totals) and game settings, as XML."
+min_app_version = "0.1.2"
+steam_app_id = 504230
+notes = [
+  "Saves live in the game folder (Steam/steamapps/common/Celeste/Saves); if your Steam library is on another drive the plugin won't find them.",
+  "Totals such as strawberries and deaths are counters for the file select screen; changing them doesn't collect or lose anything in a chapter.",
+  "Close the game before editing or restoring; Steam Cloud syncs the Saves folder.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{steam}/steamapps/common/Celeste/Saves/[0-9].celeste"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "File"
+  label = "Name"
+  regex = '<Name>([^<&]*)</Name>'
+  type = "string"
+
+  [[save.field]]
+  group = "File"
+  label = "Theo's sister"
+  regex = '<TheoSisterName>([^<&]*)</TheoSisterName>'
+  type = "string"
+
+  [[save.field]]
+  group = "File"
+  label = "Unlocked chapters"
+  regex = '<UnlockedAreas>(\d+)</UnlockedAreas>'
+  type = "int"
+  warning = "Highest chapter number you can pick; 7 unlocks up to The Summit."
+
+  [[save.field]]
+  group = "Modes"
+  label = "Assist mode"
+  regex = '<AssistMode>(true|false)</AssistMode>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Modes"
+  label = "Variant mode"
+  regex = '<VariantMode>(true|false)</VariantMode>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Modes"
+  label = "Cheat mode (all chapters)"
+  regex = '<CheatMode>(true|false)</CheatMode>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Assists"
+  label = "Game speed"
+  regex = '<GameSpeed>(\d+)</GameSpeed>'
+  type = "choice"
+  options = { 5 = "50%", 6 = "60%", 7 = "70%", 8 = "80%", 9 = "90%", 10 = "100%", 12 = "120%", 14 = "140%", 16 = "160%" }
+
+  [[save.field]]
+  group = "Assists"
+  label = "Air dashes"
+  regex = '<DashMode>(\w+)</DashMode>'
+  type = "choice"
+  options = { Normal = "Default", Two = "Two", Infinite = "Infinite" }
+
+  [[save.field]]
+  group = "Assists"
+  label = "Infinite stamina"
+  regex = '<InfiniteStamina>(true|false)</InfiniteStamina>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Assists"
+  label = "Invincibility"
+  regex = '<Invincible>(true|false)</Invincible>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Assists"
+  label = "Dash assist"
+  regex = '<DashAssist>(true|false)</DashAssist>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Variants"
+  label = "Mirror mode"
+  regex = '<MirrorMode>(true|false)</MirrorMode>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Variants"
+  label = "360 dashing"
+  regex = '<ThreeSixtyDashing>(true|false)</ThreeSixtyDashing>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Variants"
+  label = "Play as Badeline"
+  regex = '<PlayAsBadeline>(true|false)</PlayAsBadeline>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Totals"
+  label = "Deaths"
+  regex = '<TotalDeaths>(\d+)</TotalDeaths>'
+  type = "int"
+
+  [[save.field]]
+  group = "Totals"
+  label = "Strawberries"
+  regex = '<TotalStrawberries>(\d+)</TotalStrawberries>'
+  type = "int"
+
+  [[save.field]]
+  group = "Totals"
+  label = "Golden strawberries"
+  regex = '<TotalGoldenStrawberries>(\d+)</TotalGoldenStrawberries>'
+  type = "int"
+
+  [[save.field]]
+  group = "Totals"
+  label = "Jumps"
+  regex = '<TotalJumps>(\d+)</TotalJumps>'
+  type = "int"
+
+  [[save.field]]
+  group = "Totals"
+  label = "Dashes"
+  regex = '<TotalDashes>(\d+)</TotalDashes>'
+  type = "int"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{steam}/steamapps/common/Celeste/Saves/settings.celeste"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  regex = '<Fullscreen>(true|false)</Fullscreen>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Window scale (1 to 10)"
+  regex = '<WindowScale>(\d+)</WindowScale>'
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  regex = '<VSync>(true|false)</VSync>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Screen shake"
+  regex = '<ScreenShake>(true|false)</ScreenShake>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Disable flashes"
+  regex = '<DisableFlashes>(true|false)</DisableFlashes>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Audio (0 to 10)"
+  label = "Music"
+  regex = '<MusicVolume>(\d+)</MusicVolume>'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 10)"
+  label = "Sound effects"
+  regex = '<SFXVolume>(\d+)</SFXVolume>'
+  type = "int"
+
+  [[save.field]]
+  group = "Controls"
+  label = "Grab"
+  regex = '<GrabMode>(\w+)</GrabMode>'
+  type = "choice"
+  options = { Hold = "Hold", Invert = "Invert", Toggle = "Toggle" }
+
+  [[save.field]]
+  group = "Controls"
+  label = "Crouch dash"
+  regex = '<CrouchDashMode>(\w+)</CrouchDashMode>'
+  type = "choice"
+  options = { Press = "Press", Hold = "Hold" }
+
+  [[save.field]]
+  group = "Speedrun"
+  label = "Speedrun clock"
+  regex = '<SpeedrunClock>(true|false)</SpeedrunClock>'
+  type = "bool"

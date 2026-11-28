@@ -1,0 +1,66 @@
+id = "hacknet"
+name = "Hacknet"
+version = "1.0.0"
+description = "Account saves as XML: faction standing and your own PC, with the whole network map in the text view."
+min_app_version = "0.1.2"
+steam_app_id = 365450
+notes = [
+  "Each account is save_<name>.xml. Accounts.txt lists them and is left alone.",
+  "A save holds the full network map and every file on every node, so the text view is large.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "accounts"
+label = "Accounts"
+paths = ["{documents}/My Games/Hacknet/Accounts/save_*.xml"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Factions"
+  label = "Current faction"
+  regex = '<AllFactions current="([\w-]*)"'
+  type = "choice"
+  options = { entropy = "Entropy", hub = "CSEC", lelzSec = "lelzSec" }
+
+  [[save.field]]
+  group = "Factions"
+  label = "Entropy standing"
+  regex = '<EntropyFaction [^>]*playerVal="(\d+)"'
+  type = "int"
+
+  [[save.field]]
+  group = "Factions"
+  label = "CSEC standing"
+  regex = '<HubFaction [^>]*playerVal="(\d+)"'
+  type = "int"
+
+  [[save.field]]
+  group = "Factions"
+  label = "lelzSec standing"
+  regex = '<Faction name="lelzSec" [^>]*playerVal="(\d+)"'
+  type = "int"
+
+  [[save.field]]
+  group = "Your PC"
+  label = "Admin password"
+  regex = '<computer [^>]*id="playerComp"[\s\S]*?<user name="admin" pass="([^"<&]*)"'
+  type = "string"
+
+  [[save.field]]
+  group = "Your PC"
+  label = "Trace time (seconds)"
+  regex = '<computer [^>]*id="playerComp"[^>]*>\s*<location [^>]*/><security level="\d+" traceTime="(\d+)"'
+  type = "int"
+
+  [[save.field]]
+  group = "Your PC"
+  label = "Ports to crack"
+  regex = '<computer [^>]*id="playerComp"[^>]*>\s*<location [^>]*/><security [^>]*portsToCrack="(\d+)"'
+  type = "int"
+
+  [[save.field]]
+  group = "Game"
+  label = "Music"
+  regex = '<other music="([^"<&]*)"'
+  type = "string"

@@ -17,6 +17,20 @@
       ]
     },
     {
+      "id": "celeste",
+      "name": "Celeste",
+      "version": "1.0.0",
+      "description": "Save slots (assist and variant options, totals) and game settings, as XML.",
+      "steam_app_id": 504230,
+      "min_app_version": "0.1.2",
+      "file": "plugins/celeste.toml",
+      "sha256": "e32dc0bde6d3c00edf82e38d99a6d7d6bbfba03e82a120e6b6f990f5fedbda62",
+      "paths": [
+        "{steam}/steamapps/common/Celeste/Saves/[0-9].celeste",
+        "{steam}/steamapps/common/Celeste/Saves/settings.celeste"
+      ]
+    },
+    {
       "id": "cuphead",
       "name": "Cuphead",
       "version": "1.0.0",
@@ -51,6 +65,20 @@
       ]
     },
     {
+      "id": "enter-the-gungeon",
+      "name": "Enter the Gungeon",
+      "version": "1.0.0",
+      "description": "Progress (decrypted to JSON): Hegemony credits and stats per character, run modes; options.",
+      "steam_app_id": 311690,
+      "min_app_version": "0.1.3",
+      "file": "plugins/enter-the-gungeon.toml",
+      "sha256": "0f511ad248e5d4991b09b7a5440a440d759acb98700a10d971399798a55b165f",
+      "paths": [
+        "{locallow}/Dodge Roll/Enter the Gungeon/Slot[A-C].save",
+        "{locallow}/Dodge Roll/Enter the Gungeon/Slot[A-C].options"
+      ]
+    },
+    {
       "id": "geometry-dash",
       "name": "Geometry Dash",
       "version": "1.0.0",
@@ -64,6 +92,19 @@
         "{localappdata}/GeometryDash/CCGameManager2.dat",
         "{localappdata}/GeometryDash/CCLocalLevels.dat",
         "{localappdata}/GeometryDash/CCLocalLevels2.dat"
+      ]
+    },
+    {
+      "id": "hacknet",
+      "name": "Hacknet",
+      "version": "1.0.0",
+      "description": "Account saves as XML: faction standing and your own PC, with the whole network map in the text view.",
+      "steam_app_id": 365450,
+      "min_app_version": "0.1.2",
+      "file": "plugins/hacknet.toml",
+      "sha256": "b1ef347d0bf6f9ded1de12d6fa457cfbaa8d4ddc57418ff1baccc4508b7d80d9",
+      "paths": [
+        "{documents}/My Games/Hacknet/Accounts/save_*.xml"
       ]
     },
     {
@@ -107,6 +148,20 @@
       ]
     },
     {
+      "id": "nodebuster",
+      "name": "Nodebuster",
+      "version": "1.0.0",
+      "description": "Progress (currencies, level, prestige, kill counters) and options as JSON.",
+      "steam_app_id": 3107330,
+      "min_app_version": "0.1.3",
+      "file": "plugins/nodebuster.toml",
+      "sha256": "80f28bed00e83e472cb4da345df19482eae70fa9ccab7eb7d0a426419e1d4d4e",
+      "paths": [
+        "{appdata}/Nodebuster/save.dat",
+        "{appdata}/Nodebuster/options.dat"
+      ]
+    },
+    {
       "id": "rift-of-the-necrodancer",
       "name": "Rift of the NecroDancer",
       "version": "1.0.0",
@@ -118,6 +173,20 @@
       "paths": [
         "{locallow}/Brace Yourself Games/Rift of the NecroDancer/Saves/User*[0-9].riftsave",
         "{locallow}/Brace Yourself Games/Rift of the NecroDancer/Settings/Device.riftsave"
+      ]
+    },
+    {
+      "id": "scritchy-scratchy",
+      "name": "Scritchy Scratchy",
+      "version": "1.0.0",
+      "description": "The save (money, prestige, tokens, loans, deaths) as JSON; autosaves are snapshotted too.",
+      "steam_app_id": 3948120,
+      "min_app_version": "0.1.3",
+      "file": "plugins/scritchy-scratchy.toml",
+      "sha256": "1f3c6a9db739e6eb531e185637b1b66e0ddfecc4b0e210e98bc902eb087d0050",
+      "paths": [
+        "{locallow}/Lunch Money Games/Scritchy Scratchy/save.json",
+        "{locallow}/Lunch Money Games/Scritchy Scratchy/AutoSave_*.json"
       ]
     },
     {
@@ -148,6 +217,19 @@
       "paths": [
         "{localappdata}/UNDERTALE/file?",
         "{localappdata}/UNDERTALE/undertale.ini"
+      ]
+    },
+    {
+      "id": "unfair-flips",
+      "name": "Unfair Flips",
+      "version": "1.0.0",
+      "description": "Money, flips, streak and shop levels as JSON.",
+      "steam_app_id": 3925760,
+      "min_app_version": null,
+      "file": "plugins/unfair-flips.toml",
+      "sha256": "7a3ec4b7e3c08b692fbbd23a5a0fe7d543c41f5863e746298dbcf379ad39a715",
+      "paths": [
+        "{locallow}/Heather Flowers/Unfair Flips/*/save.coin"
       ]
     }
   ]
