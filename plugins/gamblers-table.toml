@@ -1,0 +1,82 @@
+id = "gamblers-table"
+name = "Gamblers Table"
+version = "1.0.0"
+description = "Money, table, upgrade purchases and options as JSON."
+steam_app_id = 3618390
+notes = [
+  "Money is stored as text so it can grow past what a normal number holds; edit it as a plain number.",
+  "Upgrade purchase counts are under purchases in the text view. The game keeps its own copies in local_backups; they are not tracked.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{appdata}/Godot/app_userdata/Gamblers Table/savefile-release.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Money"
+  path = "money"
+  type = "float"
+
+  [[save.field]]
+  group = "Money"
+  label = "Highest money"
+  path = "highest_money"
+  type = "float"
+
+  [[save.field]]
+  group = "Money"
+  label = "Current table"
+  path = "current_table"
+  type = "int"
+
+  [[save.field]]
+  group = "Helpers"
+  label = "Helpers bought"
+  path = "purchases.HELPER_NAME"
+  type = "int"
+
+  [[save.field]]
+  group = "Helpers"
+  label = "Helper efficiency level"
+  path = "purchases.HELPER_EFFICIENCY_NAME"
+  type = "int"
+
+  [[save.field]]
+  group = "Options"
+  label = "Game speed"
+  path = "options.game_speed"
+  type = "float"
+
+  [[save.field]]
+  group = "Options"
+  label = "Master volume (0 to 1)"
+  path = "options.master_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Options"
+  label = "Music volume (0 to 1)"
+  path = "options.music_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Options"
+  label = "Sound volume (0 to 1)"
+  path = "options.sound_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Options"
+  label = "Fullscreen"
+  path = "options.fullscreen"
+  type = "bool"
+
+  [[save.field]]
+  group = "Options"
+  label = "Auto flip"
+  path = "options.should_autoflip"
+  type = "bool"

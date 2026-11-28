@@ -9,15 +9,21 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Cuphead | All three save slots |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
+| Gamblers Table | Money (kept as text), table, helpers, options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Hacknet | Account saves: faction standing, your PC's password and security |
 | Hollow Knight | Save slots, decrypted to JSON |
 | Just Shapes & Beats | Save data (obfuscated JSON) |
+| Luck be a Landlord | Run in progress (coins, landlord HP), lifetime stats, settings |
 | Mini Metro | Profile and display settings |
+| Monument Valley | Chapter progress flags (text view) |
 | Nodebuster | Currencies, level, prestige, unlocks, kill stats, options |
+| Nubby's Number Factory | Run in progress (money, lives, round), progression, high score, settings |
+| Pegfinity | Money, board stats, lifetime stats, settings |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
+| Trashy Cashy | Coins, materials, settings |
 | UNDERTALE | file0/file8/file9 as lines (stats, equipment, inventory, phone, kills, plot, room), undertale.ini |
 | Unfair Flips | Money, flips, streak, shop levels |
 

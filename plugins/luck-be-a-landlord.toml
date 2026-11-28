@@ -1,0 +1,129 @@
+id = "luck-be-a-landlord"
+name = "Luck be a Landlord"
+version = "1.0.0"
+description = "Run in progress (coins, landlord HP), lifetime stats and settings."
+min_app_version = "0.1.2"
+steam_app_id = 1404850
+notes = [
+  "LBAL.save is the run in progress: one JSON object per line, one per game object. Fields find the line by its node path.",
+  "Lifetime stats keep two values per entry; the second is the full game, the first the demo.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "run"
+label = "Run in progress"
+paths = ["{appdata}/Godot/app_userdata/Luck be a Landlord/LBAL.save"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  label = "Coins"
+  regex = '\{"coins":(-?\d+),"path":"/root/Main/Coins"'
+  type = "int"
+
+  [[save.field]]
+  label = "Landlord HP"
+  regex = '"hp":(\d+),[^\n]*"path":"/root/Main/Landlord"'
+  type = "int"
+
+  [[save.field]]
+  label = "Landlord max HP"
+  regex = '"max_hp":(\d+),[^\n]*"path":"/root/Main/Landlord"'
+  type = "int"
+
+[[save]]
+id = "stats"
+label = "Stats"
+paths = ["{appdata}/Godot/app_userdata/Luck be a Landlord/LBAL-Stats.save"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  label = "Highest unlocked floor"
+  path = "highest_unlocked_floor"
+  type = "int"
+
+  [[save.field]]
+  label = "Games played"
+  path = "total_games_played[1]"
+  type = "int"
+
+  [[save.field]]
+  label = "Games won"
+  path = "total_games_won[1]"
+  type = "int"
+
+  [[save.field]]
+  label = "Current win streak"
+  path = "current_winstreaks[1]"
+  type = "int"
+
+  [[save.field]]
+  label = "Highest win streak"
+  path = "highest_winstreaks[1]"
+  type = "int"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{appdata}/Godot/app_userdata/Luck be a Landlord/LBAL-Settings.save"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Speed (1 to 5)"
+  label = "Spin speed"
+  path = "spin_speed"
+  type = "int"
+
+  [[save.field]]
+  group = "Speed (1 to 5)"
+  label = "Animation speed"
+  path = "animation_speed"
+  type = "int"
+
+  [[save.field]]
+  group = "Speed (1 to 5)"
+  label = "Counting speed"
+  path = "counting_speed"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Master"
+  path = "master_volume.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Music"
+  path = "music.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Sound effects"
+  path = "sfx.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  path = "fullscreen"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  path = "vsync"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Max FPS"
+  path = "max_fps"
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Scientific notation"
+  path = "scientific_notation"
+  type = "bool"

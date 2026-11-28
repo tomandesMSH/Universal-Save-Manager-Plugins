@@ -1,0 +1,90 @@
+id = "trashy-cashy"
+name = "Trashy Cashy"
+version = "1.0.0"
+description = "Campaign (coins, materials, skill tree) and settings as JSON."
+steam_app_id = 4631110
+notes = [
+  "The skill tree levels are under skill_tree_progress in the text view.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "campaign"
+label = "Campaign"
+paths = ["{appdata}/Godot/app_userdata/Trashy Cashy Full/campaign.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Coins"
+  path = "coins_total"
+  type = "int"
+
+  [[save.field]]
+  group = "Materials"
+  label = "Plasticate"
+  path = "material_totals.plasticate"
+  type = "int"
+
+  [[save.field]]
+  group = "Materials"
+  label = "Mutoplast"
+  path = "material_totals.mutoplast"
+  type = "int"
+
+  [[save.field]]
+  group = "Materials"
+  label = "Cyber amber"
+  path = "material_totals.cyber_amber"
+  type = "int"
+
+  [[save.field]]
+  group = "Materials"
+  label = "Rust mycelium"
+  path = "material_totals.rust_mycelium"
+  type = "int"
+
+  [[save.field]]
+  group = "Materials"
+  label = "Mush"
+  path = "material_totals.mush"
+  type = "int"
+
+  [[save.field]]
+  group = "Materials"
+  label = "Lomonium"
+  path = "material_totals.lomonium"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Packaging destroyed"
+  path = "destroyed_packaging_count"
+  type = "int"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{appdata}/Godot/app_userdata/Trashy Cashy Full/settings.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  label = "Music volume (0 to 1)"
+  path = "music_volume"
+  type = "float"
+
+  [[save.field]]
+  label = "Sound volume (0 to 1)"
+  path = "sfx_volume"
+  type = "float"
+
+  [[save.field]]
+  label = "\"Oh yeah\" sounds"
+  path = "oh_yeah_sounds_enabled"
+  type = "bool"
+
+[[save]]
+id = "achievements"
+label = "Achievement counters"
+paths = ["{appdata}/Godot/app_userdata/Trashy Cashy Full/achievements.json"]
+pipeline = ["utf8", "json"]
