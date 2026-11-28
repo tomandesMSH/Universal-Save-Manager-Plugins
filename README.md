@@ -23,6 +23,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Nubby's Number Factory | Run in progress (money, lives, round), progression, high score, settings |
 | Pegfinity | Money, board stats, lifetime stats, settings |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
+| Risk of Rain 2 | User profiles (name, lunar coins) as XML, game config |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | Trashy Cashy | Coins, materials, settings |
