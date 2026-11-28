@@ -1,0 +1,54 @@
+id = "unfair-flips"
+name = "Unfair Flips"
+version = "1.0.0"
+description = "Money, flips, streak and shop levels as JSON."
+steam_app_id = 3925760
+notes = [
+  "One folder per Steam account. The game keeps save_backup.coin next to the save; it is not tracked.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{locallow}/Heather Flowers/Unfair Flips/*/save.coin"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  label = "Money"
+  path = "playerMoney"
+  type = "int"
+
+  [[save.field]]
+  label = "Flips"
+  path = "flipCount"
+  type = "int"
+
+  [[save.field]]
+  label = "Heads streak"
+  path = "headsStreak"
+  type = "int"
+
+  [[save.field]]
+  group = "Shop levels"
+  label = "Upgrade 1"
+  path = "shopLevels[0]"
+  type = "int"
+
+  [[save.field]]
+  group = "Shop levels"
+  label = "Upgrade 2"
+  path = "shopLevels[1]"
+  type = "int"
+
+  [[save.field]]
+  group = "Shop levels"
+  label = "Upgrade 3"
+  path = "shopLevels[2]"
+  type = "int"
+
+  [[save.field]]
+  group = "Shop levels"
+  label = "Upgrade 4"
+  path = "shopLevels[3]"
+  type = "int"
