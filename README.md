@@ -10,6 +10,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Hollow Knight | Save slots, decrypted to JSON |
 | Just Shapes & Beats | Save data (obfuscated JSON) |
+| UNDERTALE | file0/file8/file9 as lines (stats, equipment, inventory, phone, kills, plot, room), undertale.ini |
 
 ## Adding a game
 

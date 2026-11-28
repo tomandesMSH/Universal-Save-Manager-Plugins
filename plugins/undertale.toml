@@ -1,0 +1,283 @@
+id = "undertale"
+name = "UNDERTALE"
+version = "1.0.0"
+description = "Save files as editable lines: name, LOVE, HP, gold, equipment, inventory, phone, kills, plot, room; plus undertale.ini."
+steam_app_id = 391540
+notes = [
+  "file0 is your SAVE. file9 is a copy the game reloads after a Game Over; file8 appears after Flowey absorbs the six SOULs. Edit file0 and file9 the same way, or the game may load the other one.",
+  "undertale.ini remembers things across resets (Flowey, Sans, endings). Editing it changes what characters remember.",
+  "Close the game before editing or restoring.",
+]
+
+# Line numbers below are 0-based indexes into the file (line 1 = "0").
+# Layout from FloweysTimeMachine's research (crumblingstatue/FloweysTimeMachine,
+# research/savefile.md and main.js), checked against a real save.
+#
+# Item IDs:
+#   0 Empty, 1 Monster Candy, 2 Croquet Roll, 3 Stick, 4 Bandage, 5 Rock Candy,
+#   6 Pumpkin Rings, 7 Spider Donut, 8 Stoic Onion, 9 Ghost Fruit,
+#   10 Spider Cider, 11 Butterscotch Pie, 12 Faded Ribbon, 13 Toy Knife,
+#   14 Tough Glove, 15 Manly Bandana, 16 Snowman Piece, 17 Nice Cream,
+#   18 Puppydough Icecream, 19 Bisicle, 20 Unisicle, 21 Cinnamon Bun,
+#   22 Temmie Flakes, 23 Abandoned Quiche, 24 Old Tutu, 25 Ballet Shoes,
+#   26 Punch Card, 27 Annoying Dog, 28 Dog Salad, 29-34 Dog Residue,
+#   35 Astronaut Food, 36 Instant Noodles, 37 Crab Apple, 38 Hot Dog...?,
+#   39 Hot Cat, 40 Glamburger, 41 Sea Tea, 42 Starfait, 43 Legendary Hero,
+#   44 Cloudy Glasses, 45 Torn Notebook, 46 Stained Apron, 47 Burnt Pan,
+#   48 Cowboy Hat, 49 Empty Gun, 50 Heart Locket, 51 Worn Dagger,
+#   52 Real Knife, 53 The Locket, 54 Bad Memory, 55 Dream,
+#   56 Undyne's Letter, 57 Undyne Letter EX, 58 Potato Chisps, 59 Junk Food,
+#   60 Mystery Key, 61 Face Steak, 62 Hush Puppy, 63 Snail Pie, 64 temy armor
+#
+# Weapons (ID: AT): 3 Stick 0, 13 Toy Knife 3, 14 Tough Glove 5,
+#   25 Ballet Shoes 7, 45 Torn Notebook 2, 47 Burnt Pan 10, 49 Empty Gun 12,
+#   51 Worn Dagger 15, 52 Real Knife 99
+# Armor (ID: DF): 4 Bandage 0, 12 Faded Ribbon 3, 15 Manly Bandana 7,
+#   24 Old Tutu 10, 44 Cloudy Glasses 6, 46 Stained Apron 11,
+#   48 Cowboy Hat 12 (+5 AT), 50 Heart Locket 15, 53 The Locket 99,
+#   64 temy armor 20 (+10 AT)
+# Phone options: 0 Empty, 201 Say Hello, 202 Puzzle Help, 203 About Yourself,
+#   204 Call Her "Mom", 205 Flirt, 206 Toriel's Phone, 210 Papyrus's Phone,
+#   220 Dimensional Box A, 221 Dimensional Box B
+
+[[save]]
+id = "saves"
+label = "Save files"
+paths = ["{localappdata}/UNDERTALE/file?"]
+pipeline = ["utf8", "lines"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Name"
+  path = "0"
+  type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "LOVE (LV)"
+  path = "1"
+  type = "int"
+  warning = "Raising LOVE without the matching EXP and kills can make dialogue and endings behave oddly."
+
+  [[save.field]]
+  group = "Player"
+  label = "HP"
+  path = "2"
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "EXP"
+  path = "9"
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "GOLD"
+  path = "10"
+  type = "int"
+
+  [[save.field]]
+  group = "Equipment"
+  label = "Weapon (item ID)"
+  path = "28"
+  type = "int"
+  warning = "Use a weapon ID (listed at the top of the plugin file) and set Weapon AT to match it."
+
+  [[save.field]]
+  group = "Equipment"
+  label = "Armor (item ID)"
+  path = "29"
+  type = "int"
+  warning = "Use an armor ID (listed at the top of the plugin file) and set Armor DF to match it."
+
+  [[save.field]]
+  group = "Equipment"
+  label = "AT"
+  path = "4"
+  type = "int"
+
+  [[save.field]]
+  group = "Equipment"
+  label = "Weapon AT"
+  path = "5"
+  type = "int"
+
+  [[save.field]]
+  group = "Equipment"
+  label = "DF"
+  path = "6"
+  type = "int"
+
+  [[save.field]]
+  group = "Equipment"
+  label = "Armor DF"
+  path = "7"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory (item IDs, 0 = empty)"
+  label = "Slot 1"
+  path = "12"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory (item IDs, 0 = empty)"
+  label = "Slot 2"
+  path = "14"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory (item IDs, 0 = empty)"
+  label = "Slot 3"
+  path = "16"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory (item IDs, 0 = empty)"
+  label = "Slot 4"
+  path = "18"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory (item IDs, 0 = empty)"
+  label = "Slot 5"
+  path = "20"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory (item IDs, 0 = empty)"
+  label = "Slot 6"
+  path = "22"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory (item IDs, 0 = empty)"
+  label = "Slot 7"
+  path = "24"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory (item IDs, 0 = empty)"
+  label = "Slot 8"
+  path = "26"
+  type = "int"
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Has cell phone (0/1)"
+  path = "545"
+  type = "int"
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Option 1"
+  path = "13"
+  type = "int"
+  warning = "Phone option IDs are 201 and up. An item ID here can be used without ever running out."
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Option 2"
+  path = "15"
+  type = "int"
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Option 3"
+  path = "17"
+  type = "int"
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Option 4"
+  path = "19"
+  type = "int"
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Option 5"
+  path = "21"
+  type = "int"
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Option 6"
+  path = "23"
+  type = "int"
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Option 7"
+  path = "25"
+  type = "int"
+
+  [[save.field]]
+  group = "Cell phone"
+  label = "Option 8"
+  path = "27"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Total kills"
+  path = "11"
+  type = "int"
+  warning = "Kills decide the route (Pacifist, Neutral, Genocide). Changing them can change what happens next."
+
+  [[save.field]]
+  group = "Kills"
+  label = "Ruins"
+  path = "232"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Snowdin"
+  path = "233"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Waterfall"
+  path = "234"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Hotland"
+  path = "235"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Plot value"
+  path = "542"
+  type = "int"
+  warning = "How far the story has gone. A value the game never uses can break events or softlock the run."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Room"
+  path = "547"
+  type = "int"
+  warning = "Room ID you load into. A room the game can't enter from a save may crash or trap you."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Play time (frames, 30 per second)"
+  path = "548"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "FUN"
+  path = "35"
+  type = "int"
+  warning = "FUN picks rare events (Wrong Number Song, Gaster followers...). It is set once when a new game starts."
+
+[[save]]
+id = "ini"
+label = "Persistent data (undertale.ini)"
+paths = ["{localappdata}/UNDERTALE/undertale.ini"]
+pipeline = ["utf8"]

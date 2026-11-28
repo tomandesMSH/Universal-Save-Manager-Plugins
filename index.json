@@ -85,6 +85,19 @@
       "paths": [
         "{steam_userdata}/*/531510/remote/JSBSave_SaveData"
       ]
+    },
+    {
+      "id": "undertale",
+      "name": "UNDERTALE",
+      "version": "1.0.0",
+      "description": "Save files as editable lines: name, LOVE, HP, gold, equipment, inventory, phone, kills, plot, room; plus undertale.ini.",
+      "steam_app_id": 391540,
+      "file": "plugins/undertale.toml",
+      "sha256": "d431f180f654ca81fa5d61a6baf267e973d6baf0ca603cd0abad9c9f40a7a45e",
+      "paths": [
+        "{localappdata}/UNDERTALE/file?",
+        "{localappdata}/UNDERTALE/undertale.ini"
+      ]
     }
   ]
 }
