@@ -322,6 +322,19 @@
       ]
     },
     {
+      "id": "super-glitter-rush",
+      "name": "Super Glitter Rush",
+      "version": "1.0.0",
+      "description": "Save data: best and total chain, defeats, stage, options; unlock lists in the text view.",
+      "steam_app_id": 1338020,
+      "min_app_version": "0.1.2",
+      "file": "plugins/super-glitter-rush.toml",
+      "sha256": "3f20324466389f9187fe1faadcd339304c8f909fe06fbc8afbda22d4ccad9d21",
+      "paths": [
+        "{steam_userdata}/*/1338020/remote/savedata.json"
+      ]
+    },
+    {
       "id": "trashy-cashy",
       "name": "Trashy Cashy",
       "version": "1.0.0",
