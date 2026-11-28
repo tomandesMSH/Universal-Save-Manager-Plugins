@@ -8,6 +8,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Celeste | Save slots (name, assist and variant options, totals), settings |
 | Cuphead | All three save slots |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
+| Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Hacknet | Account saves: faction standing, your PC's password and security |
 | Hollow Knight | Save slots, decrypted to JSON |

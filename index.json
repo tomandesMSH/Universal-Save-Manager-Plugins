@@ -65,6 +65,20 @@
       ]
     },
     {
+      "id": "enter-the-gungeon",
+      "name": "Enter the Gungeon",
+      "version": "1.0.0",
+      "description": "Progress (decrypted to JSON): Hegemony credits and stats per character, run modes; options.",
+      "steam_app_id": 311690,
+      "min_app_version": "0.1.3",
+      "file": "plugins/enter-the-gungeon.toml",
+      "sha256": "0f511ad248e5d4991b09b7a5440a440d759acb98700a10d971399798a55b165f",
+      "paths": [
+        "{locallow}/Dodge Roll/Enter the Gungeon/Slot[A-C].save",
+        "{locallow}/Dodge Roll/Enter the Gungeon/Slot[A-C].options"
+      ]
+    },
+    {
       "id": "geometry-dash",
       "name": "Geometry Dash",
       "version": "1.0.0",
