@@ -1,0 +1,16 @@
+id = "monument-valley"
+name = "Monument Valley"
+version = "1.0.0"
+description = "Chapter progress as JSON, with snapshots before each chapter."
+steam_app_id = 1927720
+notes = [
+  "Progress is a list of flags (<Chapter>_complete and similar) in _intValues: names in _keys, values at the same position in _values. Edit them in the text view.",
+  "Snapshots let you replay a chapter from a clean state and come back.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "user"
+label = "Progress"
+paths = ["{locallow}/ustwo games/Monument Valley/UserData_*/user_data.sav"]
+pipeline = ["utf8", "json"]

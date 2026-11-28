@@ -1,0 +1,99 @@
+id = "nubbys-number-factory"
+name = "Nubby's Number Factory"
+version = "1.0.0"
+description = "Run in progress (money, lives, round), progression, high scores and settings."
+min_app_version = "0.1.1"
+steam_app_id = 3191030
+notes = [
+  "GameMaker writes each file as a one-element JSON array ending in a zero byte; the pipeline keeps both.",
+  "The run in progress is NUBBY_AutoSave_F.save. Progression2 and Progression3 hold unlocks and skins (text view).",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "run"
+label = "Run in progress"
+paths = ["{localappdata}/NNF_FULLVERSION/NUBBY_AutoSave_F.save"]
+pipeline = [{ codec = "skip", bytes = 0, tail = 1 }, "utf8", "json"]
+
+  [[save.field]]
+  label = "Money"
+  path = "0.A_Money"
+  type = "float"
+
+  [[save.field]]
+  label = "Lives"
+  path = "0.A_Lives"
+  type = "float"
+
+  [[save.field]]
+  label = "Max lives"
+  path = "0.A_MaxLives"
+  type = "float"
+
+  [[save.field]]
+  label = "Round"
+  path = "0.A_CurrentRound"
+  type = "float"
+
+  [[save.field]]
+  label = "Goal"
+  path = "0.A_Goal"
+  type = "float"
+
+  [[save.field]]
+  label = "Prestige"
+  path = "0.A_Prestige"
+  type = "float"
+
+[[save]]
+id = "progression"
+label = "Progression"
+paths = [
+  "{localappdata}/NNF_FULLVERSION/NUBBY_Progression_F.save",
+  "{localappdata}/NNF_FULLVERSION/NUBBY_Progression2_F.save",
+  "{localappdata}/NNF_FULLVERSION/NUBBY_Progression3_F.save",
+]
+pipeline = [{ codec = "skip", bytes = 0, tail = 1 }, "utf8", "json"]
+
+  [[save.field]]
+  label = "Prestige"
+  path = "0.SavePrestige"
+  type = "float"
+
+[[save]]
+id = "scores"
+label = "High scores"
+paths = ["{localappdata}/NNF_FULLVERSION/NUBBY_Score_F.save"]
+pipeline = [{ codec = "skip", bytes = 0, tail = 1 }, "utf8", "json"]
+
+  [[save.field]]
+  label = "Best score"
+  path = "0.SaveSV_HS0"
+  type = "float"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = [
+  "{localappdata}/NNF_FULLVERSION/NUBBY_Audio_F.save",
+  "{localappdata}/NNF_FULLVERSION/NUBBY_Fullscreen_F.save",
+  "{localappdata}/NNF_FULLVERSION/NUBBY_Localization_F.save",
+]
+pipeline = [{ codec = "skip", bytes = 0, tail = 1 }, "utf8", "json"]
+
+  [[save.field]]
+  label = "Sound volume (0 to 1)"
+  path = "0.SaveSfxAudio"
+  type = "float"
+
+  [[save.field]]
+  label = "Music volume (0 to 1)"
+  path = "0.SaveMusicAudio"
+  type = "float"
+
+  [[save.field]]
+  label = "Fullscreen"
+  path = "0.SaveFullscreen"
+  type = "choice"
+  options = { 0 = "Windowed", 1 = "Fullscreen" }

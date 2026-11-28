@@ -1,0 +1,135 @@
+id = "pegfinity"
+name = "Pegfinity"
+version = "1.0.0"
+description = "Progress (money, stats, ball and peg settings) and options as JSON."
+steam_app_id = 3947040
+notes = [
+  "Upgrade levels are under unlocks.upgrade_levels in the text view. Player stats such as ball count are what your upgrades bought; changing them skips the shop.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Progress"
+paths = ["{appdata}/Godot/app_userdata/Pegfinity/save_full.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Money"
+  path = "player_stats.player_money"
+  type = "int"
+
+  [[save.field]]
+  group = "Money"
+  label = "Total money earned"
+  path = "player_stats.total_money_earned"
+  type = "int"
+
+  [[save.field]]
+  group = "Money"
+  label = "End-of-run payout multiplier"
+  path = "player_stats.end_run_payout_mult"
+  type = "float"
+
+  [[save.field]]
+  group = "Board"
+  label = "Balls per run"
+  path = "player_stats.ball_count"
+  type = "int"
+
+  [[save.field]]
+  group = "Board"
+  label = "Pegs on the board"
+  path = "player_stats.peg_total"
+  type = "int"
+
+  [[save.field]]
+  group = "Board"
+  label = "Score multiplier"
+  path = "player_stats.score_mult"
+  type = "float"
+
+  [[save.field]]
+  group = "Board"
+  label = "Max combo multiplier"
+  path = "player_stats.combo_max_multiplier"
+  type = "float"
+
+  [[save.field]]
+  group = "Board"
+  label = "Relic drop chance (0 to 1)"
+  path = "player_stats.relic_drop_chance"
+  type = "float"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Highest score"
+  path = "player_stats.highest_score"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Runs played"
+  path = "player_stats.total_runs_played"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Balls shot"
+  path = "player_stats.total_balls_shot"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Pegs hit"
+  path = "player_stats.total_pegs_hit"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Play time (seconds)"
+  path = "player_stats.total_play_time_seconds"
+  type = "float"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{appdata}/Godot/app_userdata/Pegfinity/settings_full.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Audio (decibels, 0 is full)"
+  label = "Music"
+  path = "music_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (decibels, 0 is full)"
+  label = "Sound effects"
+  path = "sfx_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  path = "fullscreen_enabled"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  path = "vsync_enabled"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "CRT effect"
+  path = "crt_effect_enabled"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Screen shake"
+  path = "screen_shake_enabled"
+  type = "bool"
