@@ -7,6 +7,7 @@
       "version": "1.0.0",
       "description": "Profile progress, run in progress and settings for every Steam account and profile.",
       "steam_app_id": 1942280,
+      "min_app_version": null,
       "file": "plugins/brotato.toml",
       "sha256": "0ffc560912c16757aa5f209167d47974c4d838ab40c0b5f9882c8cb00759792f",
       "paths": [
@@ -21,6 +22,7 @@
       "version": "1.0.0",
       "description": "All three save slots: money, expert mode, filters and the full JSON.",
       "steam_app_id": 268910,
+      "min_app_version": null,
       "file": "plugins/cuphead.toml",
       "sha256": "9ed620e87dc114a66e94ec6186a921b28e0a6069a565bcef891160fbff0104a0",
       "paths": [
@@ -33,6 +35,7 @@
       "version": "1.1.0",
       "description": "Save slots for chapters 1 to 5: name, money, party stats, Light World stats, plot and play time; settings and key config.",
       "steam_app_id": 1671210,
+      "min_app_version": null,
       "file": "plugins/deltarune.toml",
       "sha256": "60f87a262edefb719d34a3a825c93e8476b400a371003ddcb1fda11da517d4d4",
       "paths": [
@@ -53,6 +56,7 @@
       "version": "1.0.0",
       "description": "CCGameManager and CCLocalLevels decoded to their XML plists.",
       "steam_app_id": 322170,
+      "min_app_version": null,
       "file": "plugins/geometry-dash.toml",
       "sha256": "f13a3e83b529f0e4c28a0cc09e0018043077f27ad05011f8df79739838d1f307",
       "paths": [
@@ -68,6 +72,7 @@
       "version": "1.0.0",
       "description": "Save slots decrypted to JSON: geo, masks, soul, charms, completion.",
       "steam_app_id": 367520,
+      "min_app_version": null,
       "file": "plugins/hollow-knight.toml",
       "sha256": "d92fa72dd8edf0e1f41342dd28d3b2c053b1e3ebc3de4d60e45d31bd11bc1d82",
       "paths": [
@@ -80,6 +85,7 @@
       "version": "1.0.0",
       "description": "Save data: Beat Points, stats, story progress. Obfuscated JSON with a .NET length prefix.",
       "steam_app_id": 531510,
+      "min_app_version": null,
       "file": "plugins/jsab.toml",
       "sha256": "2f8e05e45e861bd97dc45d3fadc05e8f5f48fb3cebf93c43a45ed108088e3ddb",
       "paths": [
@@ -89,11 +95,12 @@
     {
       "id": "undertale",
       "name": "UNDERTALE",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Save files as editable lines: name, LOVE, HP, gold, equipment, inventory, phone, kills, plot, room; plus undertale.ini.",
       "steam_app_id": 391540,
+      "min_app_version": "0.1.1",
       "file": "plugins/undertale.toml",
-      "sha256": "d431f180f654ca81fa5d61a6baf267e973d6baf0ca603cd0abad9c9f40a7a45e",
+      "sha256": "f46581c29ccf000f1ca0b32f39a2aa82f683f9f77478837716d9526b67860e6c",
       "paths": [
         "{localappdata}/UNDERTALE/file?",
         "{localappdata}/UNDERTALE/undertale.ini"

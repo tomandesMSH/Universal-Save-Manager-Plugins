@@ -24,6 +24,7 @@ CODECS = {
     "utf8", "latin1", "json", "lines", "dotnet_string", "jsab_json", "base64",
     "zlib", "gzip", "xor", "aes_ecb", "skip", "struct",
 }
+FIELD_TYPES = {"int", "float", "bool", "string", "json", "choice"}
 PLACEHOLDERS = {
     "steam", "steam_userdata", "appdata", "localappdata", "locallow",
     "documents", "savedgames", "home",
@@ -61,6 +62,15 @@ def check(path: pathlib.Path, m: dict) -> list[str]:
             name = stage if isinstance(stage, str) else stage.get("codec")
             if name not in CODECS:
                 errs.append(f"save `{sid}`: unknown codec `{name}`")
+        for f in s.get("field", []):
+            label = f.get("label", "?")
+            ftype = f.get("type", "string")
+            if ftype not in FIELD_TYPES:
+                errs.append(f"field `{label}`: unknown type `{ftype}`")
+            if (ftype == "choice") != bool(f.get("options")):
+                errs.append(f"field `{label}`: `options` goes with type = \"choice\" and only with it")
+            if ftype == "choice" and not m.get("min_app_version"):
+                errs.append(f"field `{label}`: choice fields need min_app_version = \"0.1.1\" or later")
     return errs
 
 
@@ -80,6 +90,7 @@ def build() -> tuple[dict, list[str]]:
             "version": m.get("version"),
             "description": m.get("description"),
             "steam_app_id": m.get("steam_app_id"),
+            "min_app_version": m.get("min_app_version"),
             "file": f"plugins/{path.name}",
             "sha256": hashlib.sha256(raw).hexdigest(),
             "paths": [p for s in m.get("save", []) for p in s.get("paths", [])],

@@ -41,9 +41,17 @@ pipeline = ["utf8", "base64", "zlib", { codec = "xor", key = "secret" }, "utf8",
   group = "Player"
   label = "Gold"
   path = "player.gold"        # or player.items[0].count
-  type = "int"                # int, float, bool, string, json
+  type = "int"                # int, float, bool, string, json, choice
   warning = "Optional caution shown on edit"
+
+  [[save.field]]
+  label = "Weapon"
+  path = "player.weapon"
+  type = "choice"             # a dropdown; needs min_app_version = "0.1.1"
+  options = { 3 = "Stick", 13 = "Toy Knife" }
 ```
+
+`min_app_version` (optional, top level) names the oldest app version that can load the plugin. Set it when you use something newer apps added, such as `choice` fields (0.1.1). Older apps then show "Requires app 0.1.1" instead of failing on install.
 
 Path placeholders: `{steam}`, `{steam_userdata}`, `{appdata}`, `{localappdata}`, `{locallow}`, `{documents}`, `{savedgames}`, `{home}`.
 
