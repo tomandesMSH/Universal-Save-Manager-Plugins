@@ -134,6 +134,20 @@
       ]
     },
     {
+      "id": "idle-gumball-machine",
+      "name": "Idle Gumball Machine",
+      "version": "1.0.0",
+      "description": "Gold, gum, ascensions and story chapter, plus settings, from Godot text resources.",
+      "steam_app_id": 3724490,
+      "min_app_version": "0.1.2",
+      "file": "plugins/idle-gumball-machine.toml",
+      "sha256": "249c2f4b3447bacb542377c3f5a5022403ec327e1e856c74b15a5ad558ac8c6e",
+      "paths": [
+        "{appdata}/Godot/app_userdata/Idle Gumball Machine/save_data.tres",
+        "{appdata}/Godot/app_userdata/Idle Gumball Machine/settings.tres"
+      ]
+    },
+    {
       "id": "jsab",
       "name": "Just Shapes & Beats",
       "version": "1.0.0",
