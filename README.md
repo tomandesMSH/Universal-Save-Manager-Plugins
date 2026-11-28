@@ -6,6 +6,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 |---|---|
 | Brotato | Profile progress, run in progress, settings |
 | Celeste | Save slots (name, assist and variant options, totals), settings |
+| Cookie Clicker | Steam save: cookies, clicks, heavenly chips, sugar lumps, bakery name |
 | Cuphead | All three save slots |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |

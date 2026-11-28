@@ -1,0 +1,91 @@
+id = "cookie-clicker"
+name = "Cookie Clicker"
+version = "1.0.0"
+description = "Steam save: cookies, clicks, heavenly chips, sugar lumps and the bakery name."
+min_app_version = "0.1.2"
+steam_app_id = 1454400
+notes = [
+  "This is the Steam version's save (Steam Cloud keeps it in your userdata folder). The browser version keeps its save in the browser instead.",
+  "The save is base64 text ending in %21END%21; the app decodes it to the plain save string, which you also see in the text view.",
+  "Cookie Clicker has a shadow achievement for editing your save (Cheated cookies taste awful).",
+  "Close the game before editing or restoring, or it writes its own save over yours.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{steam_userdata}/*/1454400/remote/save.txt"]
+# base64 of the save string, followed by the URL-encoded marker "!END!"
+pipeline = [{ codec = "skip", tail = 9 }, "utf8", "base64", "utf8"]
+
+  [[save.field]]
+  group = "Bakery"
+  label = "Bakery name"
+  regex = '^(?:[^|]*\|){2}(?:[^;|]*;){3}([^;|]*)'
+  type = "string"
+
+  [[save.field]]
+  group = "Cookies"
+  label = "Cookies in bank"
+  regex = '^(?:[^|]*\|){4}([^;|]*)'
+  type = "float"
+
+  [[save.field]]
+  group = "Cookies"
+  label = "Cookies baked this ascension"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){1}([^;|]*)'
+  type = "float"
+
+  [[save.field]]
+  group = "Cookies"
+  label = "Cookies baked in past ascensions"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){8}([^;|]*)'
+  type = "float"
+
+  [[save.field]]
+  group = "Clicks"
+  label = "Cookie clicks"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){2}([^;|]*)'
+  type = "int"
+
+  [[save.field]]
+  group = "Clicks"
+  label = "Golden cookie clicks"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){3}([^;|]*)'
+  type = "int"
+
+  [[save.field]]
+  group = "Clicks"
+  label = "Cookies made by clicking"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){4}([^;|]*)'
+  type = "float"
+
+  [[save.field]]
+  group = "Ascension"
+  label = "Ascensions"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){14}([^;|]*)'
+  type = "int"
+
+  [[save.field]]
+  group = "Ascension"
+  label = "Prestige level"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){25}([^;|]*)'
+  type = "float"
+
+  [[save.field]]
+  group = "Ascension"
+  label = "Heavenly chips"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){26}([^;|]*)'
+  type = "float"
+
+  [[save.field]]
+  group = "Ascension"
+  label = "Heavenly chips spent"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){27}([^;|]*)'
+  type = "float"
+
+  [[save.field]]
+  group = "Sugar lumps"
+  label = "Sugar lumps"
+  regex = '^(?:[^|]*\|){4}(?:[^;|]*;){42}([^;|]*)'
+  type = "int"

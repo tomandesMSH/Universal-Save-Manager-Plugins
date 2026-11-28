@@ -31,6 +31,19 @@
       ]
     },
     {
+      "id": "cookie-clicker",
+      "name": "Cookie Clicker",
+      "version": "1.0.0",
+      "description": "Steam save: cookies, clicks, heavenly chips, sugar lumps and the bakery name.",
+      "steam_app_id": 1454400,
+      "min_app_version": "0.1.2",
+      "file": "plugins/cookie-clicker.toml",
+      "sha256": "2ba92bd858430968bea929eb5879e577f6396ca201f8e9ba72246424d4e6d0b4",
+      "paths": [
+        "{steam_userdata}/*/1454400/remote/save.txt"
+      ]
+    },
+    {
       "id": "cuphead",
       "name": "Cuphead",
       "version": "1.0.0",
