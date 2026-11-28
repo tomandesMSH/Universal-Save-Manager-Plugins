@@ -1,0 +1,72 @@
+id = "risk-of-rain-2"
+name = "Risk of Rain 2"
+version = "1.0.0"
+description = "User profile (name, lunar coins) as XML, and the game config."
+min_app_version = "0.1.2"
+steam_app_id = 632360
+notes = [
+  "Profiles live in Steam Cloud (userdata/<account>/632360/remote/UserProfiles); the game may also keep lunar coins on the server for online play.",
+  "Unlocks, achievements and stats are in the text view as space-separated lists.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "profiles"
+label = "User profiles"
+paths = ["{steam_userdata}/*/632360/remote/UserProfiles/*.xml"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Profile"
+  label = "Name"
+  regex = '<name>([^<&]*)</name>'
+  type = "string"
+
+  [[save.field]]
+  group = "Lunar coins"
+  label = "Lunar coins"
+  regex = '<coins>(\d+)</coins>'
+  type = "int"
+
+  [[save.field]]
+  group = "Lunar coins"
+  label = "Total lunar coins collected"
+  regex = '<totalCollectedCoins>(\d+)</totalCollectedCoins>'
+  type = "int"
+
+[[save]]
+id = "config"
+label = "Config"
+paths = ["{steam_userdata}/*/632360/remote/UserProfiles/config.cfg"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Master"
+  regex = '(?m)^volume_master (\d+);'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Sound effects"
+  regex = '(?m)^volume_sfx (\d+);'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Music"
+  regex = '(?m)^volume_music (\d+);'
+  type = "int"
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Skip intro"
+  regex = '(?m)^intro_skip (\d);'
+  type = "choice"
+  options = { 0 = "No", 1 = "Yes" }
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Max corpses"
+  regex = '(?m)^corpses_max (\d+);'
+  type = "int"
