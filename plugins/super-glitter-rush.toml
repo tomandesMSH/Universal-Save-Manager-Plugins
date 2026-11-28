@@ -1,0 +1,85 @@
+id = "super-glitter-rush"
+name = "Super Glitter Rush"
+version = "1.0.0"
+description = "Save data: best and total chain, defeats, stage, options; unlock lists in the text view."
+min_app_version = "0.1.2"
+steam_app_id = 1338020
+notes = [
+  "GameMaker stores every number as a decimal (5.0); whole numbers you type are fine too.",
+  "Unlock lists (character_progress, palette_progress, boss_progress) hold 1.0 for unlocked and 0.0 for locked; edit them in the text view.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "savedata"
+label = "Save data"
+paths = ["{steam_userdata}/*/1338020/remote/savedata.json"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Score"
+  label = "Best chain"
+  regex = '"overall_maxchain": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"
+
+  [[save.field]]
+  group = "Score"
+  label = "Total chain"
+  regex = '"totalchain": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"
+
+  [[save.field]]
+  group = "Score"
+  label = "Defeats"
+  regex = '"defeat_num": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"
+
+  [[save.field]]
+  group = "Score"
+  label = "Stars (total)"
+  regex = '"maxstar_total": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Current level"
+  regex = '"level_id": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Character"
+  regex = '"chara_id": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"
+
+  [[save.field]]
+  group = "Progress"
+  label = "CRT mode unlocked"
+  regex = '"crtmode_unlocked": ([01]\.0)[ ,}]'
+  type = "choice"
+  options = { "0.0" = "No", "1.0" = "Yes" }
+
+  [[save.field]]
+  group = "Options"
+  label = "Sound"
+  regex = '"option_sound": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"
+
+  [[save.field]]
+  group = "Options"
+  label = "Music"
+  regex = '"option_music": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "CRT filter"
+  regex = '"crt_enabled": ([01]\.0)[ ,}]'
+  type = "choice"
+  options = { "0.0" = "No", "1.0" = "Yes" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Pixel size"
+  regex = '"screen_pixel_size": (-?\d+(?:\.\d+)?)[ ,}]'
+  type = "float"

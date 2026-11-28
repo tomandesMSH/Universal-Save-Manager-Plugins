@@ -26,6 +26,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Risk of Rain 2 | User profiles (name, lunar coins) as XML, game config |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
+| Super Glitter Rush | Best and total chain, defeats, stage, options |
 | Trashy Cashy | Coins, materials, settings |
 | UNDERTALE | file0/file8/file9 as lines (stats, equipment, inventory, phone, kills, plot, room), undertale.ini |
 | Unfair Flips | Money, flips, streak, shop levels |
