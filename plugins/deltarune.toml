@@ -1,23 +1,923 @@
 id = "deltarune"
 name = "DELTARUNE"
-version = "1.0.0"
-description = "Chapter save slots as editable lines, plus settings and key config."
+version = "1.1.0"
+description = "Save slots for chapters 1 to 5: name, money, party stats, Light World stats, plot and play time; settings and key config."
 steam_app_id = 1671210
 notes = [
-  "filech<chapter>_<slot>: one value per line. Slots 0 to 2 are the three save files; higher numbers are written by the game at chapter ends.",
-  "The JSON view shows the file as a list of lines; the diff names changed lines by number.",
+  "Files are filech<chapter>_<n>: 0 to 2 are your three SAVE slots, 3 to 5 their Completion FILEs, 9 the Game Over file.",
+  "Each line of a save holds one value. The JSON view shows them all as a list; the diff names changed lines by number.",
+  "Close the game before editing or restoring.",
 ]
 
 [[save]]
-id = "slots"
-label = "Chapter saves"
-paths = ["{localappdata}/DELTARUNE/filech*_*"]
+id = "chapter1"
+label = "Chapter 1"
+paths = ["{localappdata}/DELTARUNE/filech1_*"]
 pipeline = ["utf8", "lines"]
 
   [[save.field]]
-  label = "Name (line 1)"
+  group = "Player"
+  label = "Name"
   path = "0"
   type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "Dark Dollars (D$)"
+  path = "10"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "HP"
+  path = "70"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Max HP"
+  path = "71"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Attack"
+  path = "72"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Defense"
+  path = "73"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Magic"
+  path = "74"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "HP"
+  path = "124"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Max HP"
+  path = "125"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Attack"
+  path = "126"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Defense"
+  path = "127"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Magic"
+  path = "128"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "HP"
+  path = "178"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Max HP"
+  path = "179"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Attack"
+  path = "180"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Defense"
+  path = "181"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Magic"
+  path = "182"
+  type = "int"
+
+  [[save.field]]
+  group = "Party"
+  label = "TP"
+  path = "287"
+  type = "float"
+  warning = "Tension points, 0 to Max TP."
+
+  [[save.field]]
+  group = "Party"
+  label = "Max TP"
+  path = "288"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "LV"
+  path = "292"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Money ($)"
+  path = "293"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "HP"
+  path = "294"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Max HP"
+  path = "295"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Plot value"
+  path = "10315"
+  type = "int"
+  warning = "How far the story has gone. Setting it to a value the game never uses can break events or softlock the chapter."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Play time (frames, 30 per second)"
+  path = "10317"
+  type = "int"
+
+[[save]]
+id = "chapter2"
+label = "Chapter 2"
+paths = ["{localappdata}/DELTARUNE/filech2_*"]
+pipeline = ["utf8", "lines"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Name"
+  path = "0"
+  type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "Dark Dollars (D$)"
+  path = "10"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "HP"
+  path = "78"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Max HP"
+  path = "79"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Attack"
+  path = "80"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Defense"
+  path = "81"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Magic"
+  path = "82"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "HP"
+  path = "140"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Max HP"
+  path = "141"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Attack"
+  path = "142"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Defense"
+  path = "143"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Magic"
+  path = "144"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "HP"
+  path = "202"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Max HP"
+  path = "203"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Attack"
+  path = "204"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Defense"
+  path = "205"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Magic"
+  path = "206"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "HP"
+  path = "264"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Max HP"
+  path = "265"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Attack"
+  path = "266"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Defense"
+  path = "267"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Magic"
+  path = "268"
+  type = "int"
+
+  [[save.field]]
+  group = "Party"
+  label = "TP"
+  path = "523"
+  type = "float"
+  warning = "Tension points, 0 to Max TP."
+
+  [[save.field]]
+  group = "Party"
+  label = "Max TP"
+  path = "524"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "LV"
+  path = "528"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Money ($)"
+  path = "529"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "HP"
+  path = "530"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Max HP"
+  path = "531"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Plot value"
+  path = "3052"
+  type = "int"
+  warning = "How far the story has gone. Setting it to a value the game never uses can break events or softlock the chapter."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Play time (frames, 30 per second)"
+  path = "3054"
+  type = "int"
+
+[[save]]
+id = "chapter3"
+label = "Chapter 3"
+paths = ["{localappdata}/DELTARUNE/filech3_*"]
+pipeline = ["utf8", "lines"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Name"
+  path = "0"
+  type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "Dark Dollars (D$)"
+  path = "10"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "HP"
+  path = "78"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Max HP"
+  path = "79"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Attack"
+  path = "80"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Defense"
+  path = "81"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Magic"
+  path = "82"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "HP"
+  path = "140"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Max HP"
+  path = "141"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Attack"
+  path = "142"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Defense"
+  path = "143"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Magic"
+  path = "144"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "HP"
+  path = "202"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Max HP"
+  path = "203"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Attack"
+  path = "204"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Defense"
+  path = "205"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Magic"
+  path = "206"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "HP"
+  path = "264"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Max HP"
+  path = "265"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Attack"
+  path = "266"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Defense"
+  path = "267"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Magic"
+  path = "268"
+  type = "int"
+
+  [[save.field]]
+  group = "Party"
+  label = "TP"
+  path = "523"
+  type = "float"
+  warning = "Tension points, 0 to Max TP."
+
+  [[save.field]]
+  group = "Party"
+  label = "Max TP"
+  path = "524"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "LV"
+  path = "528"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Money ($)"
+  path = "529"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "HP"
+  path = "530"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Max HP"
+  path = "531"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Plot value"
+  path = "3052"
+  type = "int"
+  warning = "How far the story has gone. Setting it to a value the game never uses can break events or softlock the chapter."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Play time (frames, 30 per second)"
+  path = "3054"
+  type = "int"
+
+[[save]]
+id = "chapter4"
+label = "Chapter 4"
+paths = ["{localappdata}/DELTARUNE/filech4_*"]
+pipeline = ["utf8", "lines"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Name"
+  path = "0"
+  type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "Dark Dollars (D$)"
+  path = "10"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "HP"
+  path = "78"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Max HP"
+  path = "79"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Attack"
+  path = "80"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Defense"
+  path = "81"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Magic"
+  path = "82"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "HP"
+  path = "140"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Max HP"
+  path = "141"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Attack"
+  path = "142"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Defense"
+  path = "143"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Magic"
+  path = "144"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "HP"
+  path = "202"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Max HP"
+  path = "203"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Attack"
+  path = "204"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Defense"
+  path = "205"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Magic"
+  path = "206"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "HP"
+  path = "264"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Max HP"
+  path = "265"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Attack"
+  path = "266"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Defense"
+  path = "267"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Magic"
+  path = "268"
+  type = "int"
+
+  [[save.field]]
+  group = "Party"
+  label = "TP"
+  path = "523"
+  type = "float"
+  warning = "Tension points, 0 to Max TP."
+
+  [[save.field]]
+  group = "Party"
+  label = "Max TP"
+  path = "524"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "LV"
+  path = "528"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Money ($)"
+  path = "529"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "HP"
+  path = "530"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Max HP"
+  path = "531"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Plot value"
+  path = "3052"
+  type = "int"
+  warning = "How far the story has gone. Setting it to a value the game never uses can break events or softlock the chapter."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Play time (frames, 30 per second)"
+  path = "3054"
+  type = "int"
+
+[[save]]
+id = "chapter5"
+label = "Chapter 5"
+paths = ["{localappdata}/DELTARUNE/filech5_*"]
+pipeline = ["utf8", "lines"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Name"
+  path = "0"
+  type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "Dark Dollars (D$)"
+  path = "10"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "HP"
+  path = "78"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Max HP"
+  path = "79"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Attack"
+  path = "80"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Defense"
+  path = "81"
+  type = "int"
+
+  [[save.field]]
+  group = "Kris"
+  label = "Magic"
+  path = "82"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "HP"
+  path = "140"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Max HP"
+  path = "141"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Attack"
+  path = "142"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Defense"
+  path = "143"
+  type = "int"
+
+  [[save.field]]
+  group = "Susie"
+  label = "Magic"
+  path = "144"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "HP"
+  path = "202"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Max HP"
+  path = "203"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Attack"
+  path = "204"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Defense"
+  path = "205"
+  type = "int"
+
+  [[save.field]]
+  group = "Ralsei"
+  label = "Magic"
+  path = "206"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "HP"
+  path = "264"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Max HP"
+  path = "265"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Attack"
+  path = "266"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Defense"
+  path = "267"
+  type = "int"
+
+  [[save.field]]
+  group = "Noelle"
+  label = "Magic"
+  path = "268"
+  type = "int"
+
+  [[save.field]]
+  group = "Party"
+  label = "TP"
+  path = "523"
+  type = "float"
+  warning = "Tension points, 0 to Max TP."
+
+  [[save.field]]
+  group = "Party"
+  label = "Max TP"
+  path = "524"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "LV"
+  path = "528"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Money ($)"
+  path = "529"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "HP"
+  path = "530"
+  type = "int"
+
+  [[save.field]]
+  group = "Light World"
+  label = "Max HP"
+  path = "531"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Plot value"
+  path = "3052"
+  type = "int"
+  warning = "How far the story has gone. Setting it to a value the game never uses can break events or softlock the chapter."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Play time (frames, 30 per second)"
+  path = "3054"
+  type = "int"
 
 [[save]]
 id = "settings"
