@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "brotato",
+      "name": "Brotato",
+      "version": "1.0.0",
+      "description": "Profile progress, run in progress and settings for every Steam account and profile.",
+      "steam_app_id": 1942280,
+      "file": "plugins/brotato.toml",
+      "sha256": "0ffc560912c16757aa5f209167d47974c4d838ab40c0b5f9882c8cb00759792f",
+      "paths": [
+        "{appdata}/Brotato/*/save_v3_*.json",
+        "{appdata}/Brotato/*/run_v3_*.json",
+        "{appdata}/Brotato/*/settings.json"
+      ]
+    },
+    {
+      "id": "cuphead",
+      "name": "Cuphead",
+      "version": "1.0.0",
+      "description": "All three save slots: money, expert mode, filters and the full JSON.",
+      "steam_app_id": 268910,
+      "file": "plugins/cuphead.toml",
+      "sha256": "9ed620e87dc114a66e94ec6186a921b28e0a6069a565bcef891160fbff0104a0",
+      "paths": [
+        "{appdata}/Cuphead/cuphead_player_data_v1_slot_*.sav"
+      ]
+    },
+    {
+      "id": "deltarune",
+      "name": "DELTARUNE",
+      "version": "1.0.0",
+      "description": "Chapter save slots as editable lines, plus settings and key config.",
+      "steam_app_id": 1671210,
+      "file": "plugins/deltarune.toml",
+      "sha256": "2953c058ecf011abdca8d226955731330796318357f766c7b9fa0e2613f2e614",
+      "paths": [
+        "{localappdata}/DELTARUNE/filech*_*",
+        "{localappdata}/DELTARUNE/dr.ini",
+        "{localappdata}/DELTARUNE/config_*.ini",
+        "{localappdata}/DELTARUNE/keyconfig_*.ini",
+        "{localappdata}/DELTARUNE/true_config.ini"
+      ]
+    },
+    {
+      "id": "geometry-dash",
+      "name": "Geometry Dash",
+      "version": "1.0.0",
+      "description": "CCGameManager and CCLocalLevels decoded to their XML plists.",
+      "steam_app_id": 322170,
+      "file": "plugins/geometry-dash.toml",
+      "sha256": "f13a3e83b529f0e4c28a0cc09e0018043077f27ad05011f8df79739838d1f307",
+      "paths": [
+        "{localappdata}/GeometryDash/CCGameManager.dat",
+        "{localappdata}/GeometryDash/CCGameManager2.dat",
+        "{localappdata}/GeometryDash/CCLocalLevels.dat",
+        "{localappdata}/GeometryDash/CCLocalLevels2.dat"
+      ]
+    },
+    {
+      "id": "hollow-knight",
+      "name": "Hollow Knight",
+      "version": "1.0.0",
+      "description": "Save slots decrypted to JSON: geo, masks, soul, charms, completion.",
+      "steam_app_id": 367520,
+      "file": "plugins/hollow-knight.toml",
+      "sha256": "d92fa72dd8edf0e1f41342dd28d3b2c053b1e3ebc3de4d60e45d31bd11bc1d82",
+      "paths": [
+        "{locallow}/Team Cherry/Hollow Knight/user?.dat"
+      ]
+    },
+    {
+      "id": "jsab",
+      "name": "Just Shapes & Beats",
+      "version": "1.0.0",
+      "description": "Save data: Beat Points, stats, story progress. Obfuscated JSON with a .NET length prefix.",
+      "steam_app_id": 531510,
+      "file": "plugins/jsab.toml",
+      "sha256": "2f8e05e45e861bd97dc45d3fadc05e8f5f48fb3cebf93c43a45ed108088e3ddb",
+      "paths": [
+        "{steam_userdata}/*/531510/remote/JSBSave_SaveData"
+      ]
+    }
+  ]
+}

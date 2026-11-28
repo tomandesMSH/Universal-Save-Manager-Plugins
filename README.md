@@ -1,0 +1,72 @@
+# Universal Save Manager: game plugins
+
+Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/Universal-Save-Manager). In the app, click **+** to browse this catalog and add the games you play.
+
+| Game | What it handles |
+|---|---|
+| Brotato | Profile progress, run in progress, settings |
+| Cuphead | All three save slots |
+| DELTARUNE | Chapter save slots (as lines), settings and key config |
+| Geometry Dash | CCGameManager and CCLocalLevels as XML |
+| Hollow Knight | Save slots, decrypted to JSON |
+| Just Shapes & Beats | Save data (obfuscated JSON) |
+
+## Adding a game
+
+1. Find where the game keeps its saves and how they are encoded.
+2. Write `plugins/<id>.toml` (format below). The file name must match the `id`.
+3. Test it: copy the file to `%APPDATA%\Universal Save Manager\plugins\` and click *Reload plugins* in the app. The editor shows **Round-trip exact** when your pipeline reproduces the file byte for byte.
+4. Run `python scripts/build_index.py` to update `index.json`, then open a pull request.
+
+Bump `version` whenever you change a plugin; installed copies get an Update button.
+
+## Format
+
+```toml
+id = "mygame"
+name = "My Game"
+version = "1.0.0"
+description = "One line shown in the catalog."
+steam_app_id = 123456          # optional, enables "Snapshot & launch"
+notes = ["Shown above the editor: Steam Cloud, quirks, warnings."]
+
+[[save]]
+id = "main"
+label = "Save slots"
+paths = ["{locallow}/Studio/MyGame/slot*.sav"]   # globs; several allowed
+pipeline = ["utf8", "base64", "zlib", { codec = "xor", key = "secret" }, "utf8", "json"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Gold"
+  path = "player.gold"        # or player.items[0].count
+  type = "int"                # int, float, bool, string, json
+  warning = "Optional caution shown on edit"
+```
+
+Path placeholders: `{steam}`, `{steam_userdata}`, `{appdata}`, `{localappdata}`, `{locallow}`, `{documents}`, `{savedgames}`, `{home}`.
+
+A save without a pipeline is still useful: snapshots, restore, hex view and byte diffs all work.
+
+### Codecs
+
+Listed in decode order; encoding runs the pipeline backwards and puts back what decoding stripped.
+
+| codec | from → to | notes |
+|---|---|---|
+| `utf8` | bytes → text | keeps a BOM |
+| `latin1` | bytes → text | one char per byte, always lossless; for files that aren't valid UTF-8 |
+| `json` | text → json | keeps compact/pretty form, indent and exponent style; numbers kept verbatim |
+| `lines` | text → json | array of lines, keeps line endings; for line-based saves (GameMaker) |
+| `base64` | text → bytes | `url_safe = true` for the `-_` alphabet; padding kept as found |
+| `zlib`, `gzip` | bytes → bytes | content round-trips exactly, compressed bytes may differ from the game's |
+| `xor` | bytes → bytes | `key = "..."` or `key_hex = "..."` |
+| `aes_ecb` | bytes → bytes | AES-128/192/256 ECB, PKCS#7; `key` or `key_hex` |
+| `skip` | bytes → bytes | `bytes = N` header, `tail = N` trailer, both put back on encode |
+| `dotnet_string` | bytes → bytes | .NET BinaryWriter 7-bit length prefix |
+| `struct` | bytes → json | `fields = [{ name, offset, type = "u32", big_endian = false }]`, patches the original bytes |
+| `jsab_json` | text → json | Just Shapes & Beats obfuscation |
+
+## How the app uses this repository
+
+The app downloads `index.json` from the `main` branch. Each entry lists the plugin file, its SHA-256 and its save paths (to show which games are on the user's PC). A plugin is only installed when its hash matches and it loads. CI rejects pull requests whose `index.json` is out of date or whose plugins use unknown codecs or placeholders.
