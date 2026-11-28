@@ -123,12 +123,12 @@
     {
       "id": "stardew-valley",
       "name": "Stardew Valley",
-      "version": "1.0.0",
-      "description": "Every farm's save and load-screen info as text, with snapshots and diffs; each farm is its own file.",
+      "version": "1.1.0",
+      "description": "Every farm's save as text with quick fields (money, names, skills, date), load-screen info and game options.",
       "steam_app_id": 413150,
-      "min_app_version": null,
+      "min_app_version": "0.1.2",
       "file": "plugins/stardew-valley.toml",
-      "sha256": "1376b6c1b1e0f92a5cdf559aeaab5012edd14755437d0c4da68872bc5b4709cf",
+      "sha256": "11a5a742e9a5870c378b41d8a2acf20daa3e40bc6955d39c6626e96911703708",
       "paths": [
         "{appdata}/StardewValley/Saves/*/*_*[0-9]",
         "{appdata}/StardewValley/Saves/*/SaveGameInfo",

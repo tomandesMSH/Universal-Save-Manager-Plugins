@@ -71,7 +71,26 @@ def check(path: pathlib.Path, m: dict) -> list[str]:
                 errs.append(f"field `{label}`: `options` goes with type = \"choice\" and only with it")
             if ftype == "choice" and not m.get("min_app_version"):
                 errs.append(f"field `{label}`: choice fields need min_app_version = \"0.1.1\" or later")
+            rx = f.get("regex")
+            if rx is not None and f.get("path"):
+                errs.append(f"field `{label}`: use `path` or `regex`, not both")
+            elif rx is None and not f.get("path"):
+                errs.append(f"field `{label}`: needs `path` or `regex`")
+            if rx is not None:
+                try:
+                    if re.compile(rx).groups < 1:
+                        errs.append(f"field `{label}`: the regex needs a capture group around the value")
+                except re.error as e:
+                    errs.append(f"field `{label}`: bad regex: {e}")
+                if version_tuple(m.get("min_app_version")) < (0, 1, 2):
+                    errs.append(f"field `{label}`: regex fields need min_app_version = \"0.1.2\" or later")
     return errs
+
+
+def version_tuple(v) -> tuple:
+    if not isinstance(v, str) or not VERSION.match(v):
+        return ()
+    return tuple(int(x) for x in v.split("."))
 
 
 def build() -> tuple[dict, list[str]]:
