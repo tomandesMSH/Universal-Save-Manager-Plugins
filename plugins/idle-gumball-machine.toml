@@ -1,0 +1,87 @@
+id = "idle-gumball-machine"
+name = "Idle Gumball Machine"
+version = "1.0.0"
+description = "Gold, gum, ascensions and story chapter, plus settings, from Godot text resources."
+min_app_version = "0.1.2"
+steam_app_id = 3724490
+notes = [
+  "Gold and gum are big numbers written as mantissa and exponent, for example 2.5e12.",
+  "Upgrade levels are sub resources further down in the text view.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{appdata}/Godot/app_userdata/Idle Gumball Machine/save_data.tres"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Currency"
+  label = "Gold"
+  regex = '(?m)^gold = "(\d+(?:\.\d+)?e\d+)"$'
+  type = "string"
+  warning = "Write it as mantissa e exponent, for example 1.0e6 for a million."
+
+  [[save.field]]
+  group = "Currency"
+  label = "Gum"
+  regex = '(?m)^gum = "(\d+(?:\.\d+)?e\d+)"$'
+  type = "string"
+  warning = "Write it as mantissa e exponent, for example 1.0e6 for a million."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Times ascended"
+  regex = '(?m)^times_ascended = (\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Story chapter"
+  regex = '(?m)^story_chapter = (\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Purchased story chapter"
+  regex = '(?m)^purchased_story_chapter = (\d+)$'
+  type = "int"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{appdata}/Godot/app_userdata/Idle Gumball Machine/settings.tres"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Master"
+  regex = '(?m)^master_vol = (\d+(?:\.\d+)?)$'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Music"
+  regex = '(?m)^music_vol = (\d+(?:\.\d+)?)$'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Sound effects"
+  regex = '(?m)^sfx_vol = (\d+(?:\.\d+)?)$'
+  type = "float"
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Show maxed upgrades"
+  regex = '(?m)^show_maxed_upgrades = (true|false)$'
+  type = "choice"
+  options = { true = "Yes", false = "No" }
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Auto fire"
+  regex = '(?m)^auto_fire = (true|false)$'
+  type = "choice"
+  options = { true = "Yes", false = "No" }
