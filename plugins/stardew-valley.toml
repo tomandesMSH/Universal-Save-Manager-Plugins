@@ -1,0 +1,29 @@
+id = "stardew-valley"
+name = "Stardew Valley"
+version = "1.0.0"
+description = "Every farm's save and load-screen info as text, with snapshots and diffs; each farm is its own file."
+steam_app_id = 413150
+notes = [
+  "Each farm is a folder in Saves: <Name>_<id> is the farm, SaveGameInfo what the load screen shows. The *_old files are the game's own backups and are not tracked.",
+  "A farm is XML on one line of up to several MB; the text view can take a moment to open.",
+  "Multiplayer farms hold every farmhand too. Close the game, and for co-op farms make sure nobody else is hosting it.",
+]
+
+[[save]]
+id = "farms"
+label = "Farms"
+# <Name>_<numbers>: the farm file, not SaveGameInfo or the *_old backups
+paths = ["{appdata}/StardewValley/Saves/*/*_*[0-9]"]
+pipeline = ["utf8"]
+
+[[save]]
+id = "info"
+label = "Load screen info"
+paths = ["{appdata}/StardewValley/Saves/*/SaveGameInfo"]
+pipeline = ["utf8"]
+
+[[save]]
+id = "options"
+label = "Game options"
+paths = ["{appdata}/StardewValley/default_options", "{appdata}/StardewValley/startup_preferences"]
+pipeline = ["utf8"]

@@ -93,6 +93,50 @@
       ]
     },
     {
+      "id": "mini-metro",
+      "name": "Mini Metro",
+      "version": "1.0.0",
+      "description": "Profile (unlocked cities, upgrades, settings) and display settings as JSON.",
+      "steam_app_id": 287980,
+      "min_app_version": null,
+      "file": "plugins/mini-metro.toml",
+      "sha256": "239d2258e332fbef1270255366c3954b08b146c21aa249a95cd07cc84e735765",
+      "paths": [
+        "{locallow}/Dinosaur Polo Club/Mini Metro/profile.json",
+        "{locallow}/Dinosaur Polo Club/Mini Metro/localProfile.json"
+      ]
+    },
+    {
+      "id": "rift-of-the-necrodancer",
+      "name": "Rift of the NecroDancer",
+      "version": "1.0.0",
+      "description": "Settings (volumes, latency calibration, video) and accessibility options; progress is snapshotted but not edited.",
+      "steam_app_id": 2073250,
+      "min_app_version": null,
+      "file": "plugins/rift-of-the-necrodancer.toml",
+      "sha256": "46134d1a3b7554db9361b84d688cae6ee889e65638dd5ee1a7e5434f21106892",
+      "paths": [
+        "{locallow}/Brace Yourself Games/Rift of the NecroDancer/Saves/User*[0-9].riftsave",
+        "{locallow}/Brace Yourself Games/Rift of the NecroDancer/Settings/Device.riftsave"
+      ]
+    },
+    {
+      "id": "stardew-valley",
+      "name": "Stardew Valley",
+      "version": "1.0.0",
+      "description": "Every farm's save and load-screen info as text, with snapshots and diffs; each farm is its own file.",
+      "steam_app_id": 413150,
+      "min_app_version": null,
+      "file": "plugins/stardew-valley.toml",
+      "sha256": "1376b6c1b1e0f92a5cdf559aeaab5012edd14755437d0c4da68872bc5b4709cf",
+      "paths": [
+        "{appdata}/StardewValley/Saves/*/*_*[0-9]",
+        "{appdata}/StardewValley/Saves/*/SaveGameInfo",
+        "{appdata}/StardewValley/default_options",
+        "{appdata}/StardewValley/startup_preferences"
+      ]
+    },
+    {
       "id": "undertale",
       "name": "UNDERTALE",
       "version": "1.1.0",

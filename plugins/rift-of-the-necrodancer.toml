@@ -1,0 +1,115 @@
+id = "rift-of-the-necrodancer"
+name = "Rift of the NecroDancer"
+version = "1.0.0"
+description = "Settings (volumes, latency calibration, video) and accessibility options; progress is snapshotted but not edited."
+steam_app_id = 2073250
+notes = [
+  "Scores feed online leaderboards and daily challenges, so this plugin offers no score fields. Snapshots still back up your progress.",
+  "The game keeps its own *_backup copies next to each save; they are not tracked.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "user"
+label = "Progress and preferences"
+# User<Steam ID>.riftsave; the pattern skips the game's *_backup copies
+paths = ["{locallow}/Brace Yourself Games/Rift of the NecroDancer/Saves/User*[0-9].riftsave"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Preferences"
+  label = "Show tutorials"
+  path = "Preferences.ShowTutorials"
+  type = "bool"
+
+  [[save.field]]
+  group = "Preferences"
+  label = "Pause when unfocused"
+  path = "Preferences.PauseOnUnfocus"
+  type = "bool"
+
+  [[save.field]]
+  group = "Preferences"
+  label = "Mute when unfocused"
+  path = "Preferences.MuteOnUnfocus"
+  type = "bool"
+
+  [[save.field]]
+  group = "Accessibility"
+  label = "Show early/late hits"
+  path = "Accessibility.ShowEarlyLateHits"
+  type = "bool"
+
+  [[save.field]]
+  group = "Accessibility"
+  label = "Show accuracy bar"
+  path = "Accessibility.ShowAccuracyBar"
+  type = "bool"
+
+  [[save.field]]
+  group = "Accessibility"
+  label = "Reduced rift effects"
+  path = "Accessibility.ShowReducedRiftVfx"
+  type = "bool"
+
+  [[save.field]]
+  group = "Accessibility"
+  label = "Static portraits"
+  path = "Accessibility.ShowStaticPortraits"
+  type = "bool"
+
+[[save]]
+id = "device"
+label = "Device settings"
+paths = ["{locallow}/Brace Yourself Games/Rift of the NecroDancer/Settings/Device.riftsave"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Latency calibration"
+  label = "Audio latency (seconds)"
+  path = "Latency.Audio"
+  type = "float"
+  warning = "Set by the calibration screen. Wrong values put every note off the beat."
+
+  [[save.field]]
+  group = "Latency calibration"
+  label = "Video latency (seconds)"
+  path = "Latency.Video"
+  type = "float"
+  warning = "Set by the calibration screen. Wrong values put every note off the beat."
+
+  [[save.field]]
+  group = "Volume (0 to 1)"
+  label = "Master"
+  path = "Audio.Volumes.Master"
+  type = "float"
+
+  [[save.field]]
+  group = "Volume (0 to 1)"
+  label = "Music"
+  path = "Audio.Volumes.Music"
+  type = "float"
+
+  [[save.field]]
+  group = "Volume (0 to 1)"
+  label = "Sound effects"
+  path = "Audio.Volumes.SFX"
+  type = "float"
+
+  [[save.field]]
+  group = "Volume (0 to 1)"
+  label = "Voice"
+  path = "Audio.Volumes.Voice"
+  type = "float"
+
+  [[save.field]]
+  group = "Video"
+  label = "VSync"
+  path = "Video.VerticalSync"
+  type = "bool"
+
+  [[save.field]]
+  group = "Video"
+  label = "Frame rate limit (0 = none)"
+  path = "Video.FramerateLimit"
+  type = "int"

@@ -1,0 +1,57 @@
+id = "mini-metro"
+name = "Mini Metro"
+version = "1.0.0"
+description = "Profile (unlocked cities, upgrades, settings) and display settings as JSON."
+steam_app_id = 287980
+notes = [
+  "profile.json holds unlocked cities, upgrades and achievements as well as settings. Unlocking cities by hand skips the challenge of earning them.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "profile"
+label = "Profile"
+paths = ["{locallow}/Dinosaur Polo Club/Mini Metro/profile.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Display"
+  label = "Night mode"
+  path = "nightMode"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Colorblind mode"
+  path = "colorblindMode"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Skip transitions"
+  path = "skippingTransitions"
+  type = "bool"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Sound"
+  path = "audio"
+  type = "bool"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Minimal audio"
+  path = "audioMinimal"
+  type = "bool"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Volume (0 to 1)"
+  path = "volume"
+  type = "float"
+
+[[save]]
+id = "local"
+label = "Display settings"
+paths = ["{locallow}/Dinosaur Polo Club/Mini Metro/localProfile.json"]
+pipeline = ["utf8", "json"]

@@ -10,6 +10,9 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Hollow Knight | Save slots, decrypted to JSON |
 | Just Shapes & Beats | Save data (obfuscated JSON) |
+| Mini Metro | Profile and display settings |
+| Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
+| Stardew Valley | Every farm and its load-screen info as text, game options |
 | UNDERTALE | file0/file8/file9 as lines (stats, equipment, inventory, phone, kills, plot, room), undertale.ini |
 
 ## Adding a game
