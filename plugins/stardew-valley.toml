@@ -1,10 +1,12 @@
 id = "stardew-valley"
 name = "Stardew Valley"
-version = "1.0.0"
-description = "Every farm's save and load-screen info as text, with snapshots and diffs; each farm is its own file."
+version = "1.1.0"
+description = "Every farm's save as text with quick fields (money, names, skills, date), load-screen info and game options."
+min_app_version = "0.1.2"
 steam_app_id = 413150
 notes = [
   "Each farm is a folder in Saves: <Name>_<id> is the farm, SaveGameInfo what the load screen shows. The *_old files are the game's own backups and are not tracked.",
+  "Fields edit the host farmer (the first <player> in the file). The load screen reads SaveGameInfo, so it shows the old money and name until you next save in game, or edit them there too.",
   "A farm is XML on one line of up to several MB; the text view can take a moment to open.",
   "Multiplayer farms hold every farmhand too. Close the game, and for co-op farms make sure nobody else is hosting it.",
 ]
@@ -16,14 +18,232 @@ label = "Farms"
 paths = ["{appdata}/StardewValley/Saves/*/*_*[0-9]"]
 pipeline = ["utf8"]
 
+  [[save.field]]
+  group = "Farmer"
+  label = "Name"
+  regex = '<player><name>([^<&]*)</name>'
+  type = "string"
+
+  [[save.field]]
+  group = "Farmer"
+  label = "Farm name"
+  regex = '<farmName>([^<&]*)</farmName>'
+  type = "string"
+
+  [[save.field]]
+  group = "Farmer"
+  label = "Favorite thing"
+  regex = '<favoriteThing>([^<&]*)</favoriteThing>'
+  type = "string"
+
+  [[save.field]]
+  group = "Money"
+  label = "Gold"
+  regex = '<money>(\d+)</money>'
+  type = "int"
+
+  [[save.field]]
+  group = "Money"
+  label = "Total earned"
+  regex = '<totalMoneyEarned>(\d+)</totalMoneyEarned>'
+  type = "int"
+  warning = "Counts toward achievements and Grandpa's evaluation."
+
+  [[save.field]]
+  group = "Money"
+  label = "Qi gems"
+  regex = '<qiGems>(\d+)</qiGems>'
+  type = "int"
+
+  [[save.field]]
+  group = "Money"
+  label = "Casino club coins"
+  regex = '<clubCoins>(\d+)</clubCoins>'
+  type = "int"
+
+  [[save.field]]
+  group = "Money"
+  label = "Golden walnuts"
+  regex = '<goldenWalnuts>(\d+)</goldenWalnuts>'
+  type = "int"
+
+  [[save.field]]
+  group = "Body"
+  label = "Max energy"
+  regex = '<maxStamina>(\d+)</maxStamina>'
+  type = "int"
+  warning = "Normally 270, +34 per Stardrop."
+
+  [[save.field]]
+  group = "Body"
+  label = "Max health"
+  regex = '<maxHealth>(\d+)</maxHealth>'
+  type = "int"
+
+  [[save.field]]
+  group = "Body"
+  label = "Backpack"
+  regex = '<maxItems>(\d+)</maxItems>'
+  type = "choice"
+  options = { 12 = "Starter (12 slots)", 24 = "Large Pack (24 slots)", 36 = "Deluxe Pack (36 slots)" }
+
+  [[save.field]]
+  group = "Skills (level 0 to 10)"
+  label = "Farming"
+  regex = '<farmingLevel>(\d+)</farmingLevel>'
+  type = "int"
+  warning = "Levels don't change experience or grant professions; the game may reset them on level-up."
+
+  [[save.field]]
+  group = "Skills (level 0 to 10)"
+  label = "Mining"
+  regex = '<miningLevel>(\d+)</miningLevel>'
+  type = "int"
+  warning = "Levels don't change experience or grant professions; the game may reset them on level-up."
+
+  [[save.field]]
+  group = "Skills (level 0 to 10)"
+  label = "Combat"
+  regex = '<combatLevel>(\d+)</combatLevel>'
+  type = "int"
+  warning = "Levels don't change experience or grant professions; the game may reset them on level-up."
+
+  [[save.field]]
+  group = "Skills (level 0 to 10)"
+  label = "Foraging"
+  regex = '<foragingLevel>(\d+)</foragingLevel>'
+  type = "int"
+  warning = "Levels don't change experience or grant professions; the game may reset them on level-up."
+
+  [[save.field]]
+  group = "Skills (level 0 to 10)"
+  label = "Fishing"
+  regex = '<fishingLevel>(\d+)</fishingLevel>'
+  type = "int"
+  warning = "Levels don't change experience or grant professions; the game may reset them on level-up."
+
+  [[save.field]]
+  group = "Farm"
+  label = "House"
+  regex = '<houseUpgradeLevel>(\d+)</houseUpgradeLevel>'
+  type = "choice"
+  options = { 0 = "Cabin", 1 = "Kitchen", 2 = "Nursery", 3 = "Cellar" }
+  warning = "Changes the house layout; furniture may end up in walls."
+
+  [[save.field]]
+  group = "Farm"
+  label = "Mine level reached"
+  regex = '<deepestMineLevel>(\d+)</deepestMineLevel>'
+  type = "int"
+
+  [[save.field]]
+  group = "Date"
+  label = "Day (1 to 28)"
+  regex = '<dayOfMonth>(\d+)</dayOfMonth>'
+  type = "int"
+
+  [[save.field]]
+  group = "Date"
+  label = "Season"
+  regex = '<currentSeason>(\w+)</currentSeason>'
+  type = "choice"
+  options = { spring = "Spring", summer = "Summer", fall = "Fall", winter = "Winter" }
+
+  [[save.field]]
+  group = "Date"
+  label = "Year"
+  regex = '<year>(\d+)</year>'
+  type = "int"
+
 [[save]]
 id = "info"
 label = "Load screen info"
 paths = ["{appdata}/StardewValley/Saves/*/SaveGameInfo"]
 pipeline = ["utf8"]
 
+  [[save.field]]
+  label = "Name"
+  regex = '<Farmer [^>]*><name>([^<&]*)</name>'
+  type = "string"
+
+  [[save.field]]
+  label = "Farm name"
+  regex = '<farmName>([^<&]*)</farmName>'
+  type = "string"
+
+  [[save.field]]
+  label = "Gold"
+  regex = '<money>(\d+)</money>'
+  type = "int"
+
 [[save]]
 id = "options"
 label = "Game options"
 paths = ["{appdata}/StardewValley/default_options", "{appdata}/StardewValley/startup_preferences"]
 pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Music"
+  regex = '<musicVolumeLevel>([\d.]+)</musicVolumeLevel>'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Sound"
+  regex = '<soundVolumeLevel>([\d.]+)</soundVolumeLevel>'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Footsteps"
+  regex = '<footstepVolumeLevel>([\d.]+)</footstepVolumeLevel>'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Ambient"
+  regex = '<ambientVolumeLevel>([\d.]+)</ambientVolumeLevel>'
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  regex = '<fullscreen>(true|false)</fullscreen>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Borderless window"
+  regex = '<windowedBorderlessFullscreen>(true|false)</windowedBorderlessFullscreen>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  regex = '<vsyncEnabled>(true|false)</vsyncEnabled>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Zoom"
+  regex = '<zoomLevel>([\d.]+)</zoomLevel>'
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "UI scale"
+  regex = '<uiScale>([\d.]+)</uiScale>'
+  type = "float"
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Auto run"
+  regex = '<autoRun>(true|false)</autoRun>'
+  type = "bool"
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Pause when unfocused"
+  regex = '<pauseWhenOutOfFocus>(true|false)</pauseWhenOutOfFocus>'
+  type = "bool"

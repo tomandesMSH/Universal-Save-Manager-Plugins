@@ -12,7 +12,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Just Shapes & Beats | Save data (obfuscated JSON) |
 | Mini Metro | Profile and display settings |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
-| Stardew Valley | Every farm and its load-screen info as text, game options |
+| Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | UNDERTALE | file0/file8/file9 as lines (stats, equipment, inventory, phone, kills, plot, room), undertale.ini |
 
 ## Adding a game
@@ -52,9 +52,22 @@ pipeline = ["utf8", "base64", "zlib", { codec = "xor", key = "secret" }, "utf8",
   path = "player.weapon"
   type = "choice"             # a dropdown; needs min_app_version = "0.1.1"
   options = { 3 = "Stick", 13 = "Toy Knife" }
+
+[[save]]
+id = "farm"
+label = "Farm (XML)"
+paths = ["{appdata}/MyGame/farm.xml"]
+pipeline = ["utf8"]           # ends in text: fields use `regex` instead of `path`
+
+  [[save.field]]
+  label = "Money"
+  regex = '<money>(\d+)</money>'   # group 1 of the first match; needs min_app_version = "0.1.2"
+  type = "int"
 ```
 
-`min_app_version` (optional, top level) names the oldest app version that can load the plugin. Set it when you use something newer apps added, such as `choice` fields (0.1.1). Older apps then show "Requires app 0.1.1" instead of failing on install.
+A `regex` field edits the first match in a save that decodes to text (XML, ini). Write the capture group so it only matches valid values, such as `([^<&]*)` for XML text: the app re-runs the regex after an edit and refuses a value it no longer matches. Use single quotes in TOML so backslashes stay literal.
+
+`min_app_version` (optional, top level) names the oldest app version that can load the plugin. Set it when you use something newer apps added, such as `choice` fields (0.1.1) or `regex` fields (0.1.2). Older apps then show "Requires app 0.1.1" instead of failing on install.
 
 Path placeholders: `{steam}`, `{steam_userdata}`, `{appdata}`, `{localappdata}`, `{locallow}`, `{documents}`, `{savedgames}`, `{home}`.
 
