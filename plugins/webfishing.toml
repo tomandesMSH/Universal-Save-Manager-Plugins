@@ -1,0 +1,192 @@
+id = "webfishing"
+name = "WEBFISHING"
+version = "1.0.0"
+description = "Save slots (money, level, rod upgrades, bait, loan) and options, decoded from Godot's binary format."
+min_app_version = "0.1.4"
+steam_app_id = 3146520
+notes = [
+  "The files are Godot binary variants; the app shows them as JSON and writes them back in the same format.",
+  "WEBFISHING is played in online lobbies. Editing your own save is up to you, but other players see your cosmetics and catches.",
+  "The game keeps a .backup copy of each slot next to it; it is snapshotted too.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = [
+  "{appdata}/Godot/app_userdata/webfishing_2_newver/webfishing_save_slot_*.sav",
+  "{appdata}/Godot/app_userdata/webfishing_2_newver/webfishing_backup_save_slot_*.backup",
+]
+pipeline = [{ codec = "godot_variant", version = 3, length_prefix = true }]
+
+  [[save.field]]
+  group = "Money"
+  label = "Money"
+  path = "money"
+  type = "int"
+
+  [[save.field]]
+  group = "Money"
+  label = "Total cash earned"
+  path = "cash_total"
+  type = "int"
+
+  [[save.field]]
+  group = "Money"
+  label = "Loan left"
+  path = "loan_left"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Level"
+  path = "level"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "XP"
+  path = "xp"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Fish caught"
+  path = "fish_caught"
+  type = "int"
+
+  [[save.field]]
+  group = "Rod upgrades"
+  label = "Power"
+  path = "rod_power"
+  type = "int"
+
+  [[save.field]]
+  group = "Rod upgrades"
+  label = "Speed"
+  path = "rod_speed"
+  type = "int"
+
+  [[save.field]]
+  group = "Rod upgrades"
+  label = "Chance"
+  path = "rod_chance"
+  type = "int"
+
+  [[save.field]]
+  group = "Rod upgrades"
+  label = "Luck"
+  path = "rod_luck"
+  type = "int"
+
+  [[save.field]]
+  group = "Bait"
+  label = "Max bait"
+  path = "max_bait"
+  type = "int"
+
+  [[save.field]]
+  group = "Bait"
+  label = "Worms"
+  path = "bait_inv.worms"
+  type = "int"
+
+  [[save.field]]
+  group = "Bait"
+  label = "Crickets"
+  path = "bait_inv.cricket"
+  type = "int"
+
+  [[save.field]]
+  group = "Bait"
+  label = "Leeches"
+  path = "bait_inv.leech"
+  type = "int"
+
+  [[save.field]]
+  group = "Bait"
+  label = "Minnows"
+  path = "bait_inv.minnow"
+  type = "int"
+
+  [[save.field]]
+  group = "Bait"
+  label = "Squid"
+  path = "bait_inv.squid"
+  type = "int"
+
+  [[save.field]]
+  group = "Bait"
+  label = "Nautiluses"
+  path = "bait_inv.nautilus"
+  type = "int"
+
+  [[save.field]]
+  group = "Voice"
+  label = "Pitch"
+  path = "voice_pitch"
+  type = "float"
+
+  [[save.field]]
+  group = "Voice"
+  label = "Speed"
+  path = "voice_speed"
+  type = "int"
+
+[[save]]
+id = "options"
+label = "Options"
+paths = ["{appdata}/Godot/app_userdata/webfishing_2_newver/webfishing_general_data.sav"]
+pipeline = [{ codec = "godot_variant", version = 3, length_prefix = true }]
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Main"
+  path = "player_options.main_vol"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Sound effects"
+  path = "player_options.sfx_vol"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Music"
+  path = "player_options.music_vol"
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "Window mode (0 = windowed)"
+  path = "player_options.fullscreen"
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  path = "player_options.vsync"
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Pixel filter"
+  path = "player_options.pixel"
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Controls"
+  label = "Mouse sensitivity"
+  path = "player_options.mouse_sens"
+  type = "float"
+
+  [[save.field]]
+  group = "Controls"
+  label = "Sprint toggle"
+  path = "player_options.sprint_toggle"
+  type = "choice"
+  options = { 0 = "Hold", 1 = "Toggle" }
