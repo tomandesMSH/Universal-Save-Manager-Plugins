@@ -1,0 +1,20 @@
+id = "polda-7"
+name = "Polda 7"
+version = "1.0.0"
+description = "Save slots, checkpoints and settings, for snapshots."
+steam_app_id = 1917920
+notes = [
+  "Saves are compressed binary files (PSE savegame).",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves"
+paths = ["{appdata}/Polda 7/Polda7Save*.sav", "{appdata}/Polda 7/SaveCheckPoint_*.sav"]
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{appdata}/Polda 7/Settings.sav"]
