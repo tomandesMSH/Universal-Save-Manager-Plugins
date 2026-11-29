@@ -1,0 +1,15 @@
+id = "the-last-of-us-part-1"
+name = "The Last of Us Part I"
+version = "1.0.0"
+description = "Save slots (data, preview and title), for snapshots."
+steam_app_id = 1888930
+notes = [
+  "Each slot folder (SAVEFILE0A, ...) has USR-DATA (the save), params.json (the title shown in the menu) and ICN-ID.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{savedgames}/The Last of Us Part I/users/*/savedata/*/USR-DATA", "{savedgames}/The Last of Us Part I/users/*/savedata/*/params.json", "{savedgames}/The Last of Us Part I/users/*/savedata/*/ICN-ID"]

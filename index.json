@@ -991,6 +991,21 @@
       ]
     },
     {
+      "id": "the-last-of-us-part-1",
+      "name": "The Last of Us Part I",
+      "version": "1.0.0",
+      "description": "Save slots (data, preview and title), for snapshots.",
+      "steam_app_id": 1888930,
+      "min_app_version": null,
+      "file": "plugins/the-last-of-us-part-1.toml",
+      "sha256": "a45dff5e0f6c4b2bb8225a01b8754365485ed082de6bb85bd1ffdb4e34af4f87",
+      "paths": [
+        "{savedgames}/The Last of Us Part I/users/*/savedata/*/USR-DATA",
+        "{savedgames}/The Last of Us Part I/users/*/savedata/*/params.json",
+        "{savedgames}/The Last of Us Part I/users/*/savedata/*/ICN-ID"
+      ]
+    },
+    {
       "id": "trashy-cashy",
       "name": "Trashy Cashy",
       "version": "1.0.0",

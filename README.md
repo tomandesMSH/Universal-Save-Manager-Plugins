@@ -73,6 +73,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Super Meat Boy Forever | Save slot and status (snapshots) |
 | The Binding of Isaac: Rebirth | Repentance and Repentance+ progress files, checksum kept valid |
 | The Forest | World save snapshots, slot stats (BinaryFormatter) |
+| The Last of Us Part I | Save slots with title and preview (snapshots) |
 | Trashy Cashy | Coins, materials, settings |
 | Turnip Boy Commits Tax Evasion | Hearts, tickets, keys, speedrun timer, equipped hat (BinaryFormatter) |
 | ULTRAKILL | Money, weapon variants, level ranks, difficulty progress, Cyber Grind (BinaryFormatter) |
