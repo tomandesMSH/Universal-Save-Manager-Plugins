@@ -818,6 +818,19 @@
       ]
     },
     {
+      "id": "resident-evil-2",
+      "name": "RESIDENT EVIL 2",
+      "version": "1.0.0",
+      "description": "Save slots and system data, for snapshots.",
+      "steam_app_id": 883710,
+      "min_app_version": null,
+      "file": "plugins/resident-evil-2.toml",
+      "sha256": "73b5d6df56c43332f9c46f16e9cef9ff2077a1a3bc6ef0f7225a3f4d5e71c708",
+      "paths": [
+        "{steam_userdata}/*/883710/remote/win64_save/*.bin"
+      ]
+    },
+    {
       "id": "rift-of-the-necrodancer",
       "name": "Rift of the NecroDancer",
       "version": "1.0.0",
