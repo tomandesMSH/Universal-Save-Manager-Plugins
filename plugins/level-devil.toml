@@ -1,15 +1,77 @@
 id = "level-devil"
 name = "Level Devil"
-version = "1.0.0"
-description = "Save and its backup, for snapshots."
+version = "2.0.0"
+description = "Deaths, last played level, achievements, beaten levels per chapter and settings, decoded from the Defold save."
+min_app_version = "0.1.12"
 steam_app_id = 3242750
 notes = [
-  "The save is a binary key/value file.",
-  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
-  "Close the game before restoring.",
+  "The save is a Defold sys.save table; the app shows it as JSON and writes it back the same way. savebackup is the game's own copy.",
+  "progression holds each chapter (#1, #2, ...) and its levels, with conquered = true for beaten ones.",
+  "Close the game before editing or restoring.",
 ]
 
 [[save]]
 id = "save"
 label = "Save"
 paths = ["{appdata}/leveldevil/save", "{appdata}/leveldevil/savebackup"]
+pipeline = ["defold_table"]
+
+  [[save.field]]
+  group = "Stats"
+  label = "Deaths"
+  path = "table.stats.deaths"
+  type = "float"
+
+  [[save.field]]
+  group = "Last played"
+  label = "Chapter"
+  path = "table.stats.last_played_level.chapter"
+  type = "float"
+
+  [[save.field]]
+  group = "Last played"
+  label = "Level"
+  path = "table.stats.last_played_level.level"
+  type = "float"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Music volume"
+  path = "table.settings.v_music"
+  type = "float"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Sound volume"
+  path = "table.settings.v_sfx"
+  type = "float"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Language"
+  path = "table.settings.language"
+  type = "string"
+
+  [[save.field]]
+  group = "Achievements"
+  label = "First ending"
+  path = "table.achievements.first_ending"
+  type = "bool"
+
+  [[save.field]]
+  group = "Achievements"
+  label = "Second ending"
+  path = "table.achievements.second_ending"
+  type = "bool"
+
+  [[save.field]]
+  group = "Achievements"
+  label = "Secret level"
+  path = "table.achievements.secret_level"
+  type = "bool"
+
+  [[save.field]]
+  group = "Achievements"
+  label = "All coins"
+  path = "table.achievements.all_coins"
+  type = "bool"
