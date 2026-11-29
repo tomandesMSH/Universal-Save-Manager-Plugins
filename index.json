@@ -716,6 +716,19 @@
       ]
     },
     {
+      "id": "persona-3-reload",
+      "name": "Persona 3 Reload",
+      "version": "1.0.0",
+      "description": "Every save slot and the system data, for snapshots.",
+      "steam_app_id": 2161700,
+      "min_app_version": null,
+      "file": "plugins/persona-3-reload.toml",
+      "sha256": "00bd1db1c3666bdff3f20afde82428418c2b5da1ca0bdfad5d70eaa24932520d",
+      "paths": [
+        "{appdata}/SEGA/P3R/Steam/*/SaveData*.sav"
+      ]
+    },
+    {
       "id": "pikuniku",
       "name": "Pikuniku",
       "version": "1.0.0",

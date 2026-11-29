@@ -54,6 +54,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Overcooked! 2 | Campaign slots and options (AES keyed to the Steam ID, CRC trailer) |
 | Pegfinity | Money, board stats, lifetime stats, settings |
 | Persona 3 Portable | Save slots with their .BINslot files (snapshots) |
+| Persona 3 Reload | Save slots (snapshots) |
 | Pikuniku | Whole save as JSON for snapshots (BinaryFormatter) |
 | R.E.P.O. | Run saves and cosmetics (Easy Save 3 encrypted), settings |
 | RACCOIN: Coin Pusher Roguelike | Run in progress (tickets, round, points), lifetime stats, settings |
