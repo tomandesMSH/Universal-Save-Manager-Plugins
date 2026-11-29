@@ -1,0 +1,76 @@
+id = "dave-the-diver"
+name = "DAVE THE DIVER"
+version = "1.0.0"
+description = "Gold, Bei, chef flames, research and trust points, dive records; decodes the XOR-scrambled JSON saves."
+steam_app_id = 1868140
+notes = [
+  "Each save type is JSON XORed with its own key (GameData, UserOption, PhotoData); the app undoes that and puts it back.",
+  "GameSave_NN_GD is the game for slot NN, UO the options, PZ the photo data.",
+  "Close the game before editing or restoring; Steam Cloud syncs this folder.",
+]
+
+[[save]]
+id = "game"
+label = "Game slots"
+paths = ["{locallow}/nexon/DAVE THE DIVER/SteamSData/*/GameSave_*_GD.sav"]
+pipeline = [{ codec = "xor", key = "GameData" }, "utf8", "json"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Gold"
+  path = "PlayerInfo.m_Gold"
+  type = "int"
+
+  [[save.field]]
+  group = "Money"
+  label = "Bei"
+  path = "PlayerInfo.m_Bei"
+  type = "int"
+
+  [[save.field]]
+  group = "Sushi bar"
+  label = "Chef flames"
+  path = "PlayerInfo.m_ChefFlame"
+  type = "int"
+
+  [[save.field]]
+  group = "Points"
+  label = "Research points"
+  path = "PlayerInfo.m_researchPoint"
+  type = "int"
+
+  [[save.field]]
+  group = "Points"
+  label = "Trust points"
+  path = "PlayerInfo.m_trustPoint"
+  type = "int"
+
+  [[save.field]]
+  group = "Records"
+  label = "Deepest dive (m)"
+  path = "PlayerInfo.m_BestReachDepth"
+  type = "float"
+
+  [[save.field]]
+  group = "Records"
+  label = "Most fish in one dive"
+  path = "PlayerInfo.m_BestCatchFish"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Chapter"
+  path = "Chapter.currentChapter"
+  type = "int"
+
+[[save]]
+id = "options"
+label = "Options"
+paths = ["{locallow}/nexon/DAVE THE DIVER/SteamSData/*/GameSave_*_UO.sav"]
+pipeline = [{ codec = "xor", key = "UserOption" }, "utf8", "json"]
+
+[[save]]
+id = "photos"
+label = "Photo data"
+paths = ["{locallow}/nexon/DAVE THE DIVER/SteamSData/*/GameSave_*_PZ.sav"]
+pipeline = [{ codec = "xor", key = "PhotoData" }, "utf8", "json"]
