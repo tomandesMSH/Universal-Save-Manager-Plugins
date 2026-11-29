@@ -1,0 +1,100 @@
+id = "bots-are-stupid"
+name = "Bots Are Stupid"
+version = "1.0.0"
+description = "Settings and campaign progress from the base64 key=value data file."
+min_app_version = "0.1.2"
+steam_app_id = 1578160
+notes = [
+  "The data file is base64 text holding key=value lines; the app decodes it and writes it back the same way.",
+  "It also holds your online account key (authkey); don't share snapshots or exports of this save.",
+  "Your bot scripts are separate .bas files in Scripts/ and are not touched.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "data"
+label = "Settings and progress"
+paths = ["{appdata}/BotsAreStupid/UserData/*/data"]
+pipeline = ["utf8", "base64", "utf8"]
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Master"
+  regex = '(?m)^mastervolume=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Sound effects"
+  regex = '(?m)^sfxvolume=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Music"
+  regex = '(?m)^musicvolume=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Ambient"
+  regex = '(?m)^ambientvolume=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Campaign"
+  label = "Campaign 1: levels finished"
+  regex = '(?m)^finishedcampaign0=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Campaign"
+  label = "Campaign 2: levels finished"
+  regex = '(?m)^finishedcampaign1=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Campaign"
+  label = "Campaign 3: levels finished"
+  regex = '(?m)^finishedcampaign2=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Campaign"
+  label = "Campaign 4: levels finished"
+  regex = '(?m)^finishedcampaign3=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Spike deaths"
+  regex = '(?m)^spikedeathcount=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  regex = '(?m)^fullscreen=(True|False)$'
+  type = "choice"
+  options = { True = "On", False = "Off" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Show hitboxes"
+  regex = '(?m)^showhitboxes=(True|False)$'
+  type = "choice"
+  options = { True = "On", False = "Off" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Show velocity vector"
+  regex = '(?m)^showvelocityvector=(True|False)$'
+  type = "choice"
+  options = { True = "On", False = "Off" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Show hook preview"
+  regex = '(?m)^showhookpreview=(True|False)$'
+  type = "choice"
+  options = { True = "On", False = "Off" }

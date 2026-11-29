@@ -5,6 +5,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Game | What it handles |
 |---|---|
 | BOMMY | Level, XP, unlock coins (Godot encrypted, keyed to the Steam ID), settings |
+| Bots Are Stupid | Audio, campaign progress, display options (base64 key=value) |
 | Brotato | Profile progress, run in progress, settings |
 | Buckshot Roulette | Double or Nothing stats (cash, rounds), options (Godot binary) |
 | Celeste | Save slots (name, assist and variant options, totals), settings |
