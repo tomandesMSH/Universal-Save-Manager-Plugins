@@ -1,0 +1,15 @@
+id = "mewgenics"
+name = "Mewgenics"
+version = "1.0.0"
+description = "Campaign saves per Steam account, for snapshots."
+steam_app_id = 686060
+notes = [
+  "Saves are SQLite databases; each Steam account has its own folder.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "campaigns"
+label = "Campaigns"
+paths = ["{appdata}/Glaiel Games/Mewgenics/*/saves/*.sav"]
