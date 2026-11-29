@@ -338,6 +338,20 @@
       ]
     },
     {
+      "id": "overcooked-2",
+      "name": "Overcooked! 2",
+      "version": "1.0.0",
+      "description": "Campaign progress (stars per level) and options; decrypts the saves, which are keyed to your Steam ID.",
+      "steam_app_id": 728880,
+      "min_app_version": "0.1.5",
+      "file": "plugins/overcooked-2.toml",
+      "sha256": "ce5624b60beaa63791861242aa235ed3a6851dc0daf06b87991741244cc31e5e",
+      "paths": [
+        "{locallow}/Team17/Overcooked2/*/CoopSlot_SaveFile_*.save",
+        "{locallow}/Team17/Overcooked2/*/Meta_SaveFile.save"
+      ]
+    },
+    {
       "id": "pegfinity",
       "name": "Pegfinity",
       "version": "1.0.0",

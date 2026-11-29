@@ -1,0 +1,33 @@
+id = "overcooked-2"
+name = "Overcooked! 2"
+version = "1.0.0"
+description = "Campaign progress (stars per level) and options; decrypts the saves, which are keyed to your Steam ID."
+min_app_version = "0.1.5"
+steam_app_id = 728880
+notes = [
+  "Saves are AES encrypted with your Steam ID (the folder name) as the password, plus a checksum; the app decrypts them and writes both back.",
+  "Each key in m_Keys has its value at the same place in m_Entries; levels are Level_<n> with stars and scores.",
+  "Close the game before editing or restoring; Steam Cloud syncs these files.",
+]
+
+[[save]]
+id = "campaign"
+label = "Campaign slots"
+paths = ["{locallow}/Team17/Overcooked2/*/CoopSlot_SaveFile_*.save"]
+pipeline = [
+  { codec = "crc32", poly = 1491524015, init = 3605721660, xor_out = 0, no_shift = true },
+  { codec = "dotnet_aes", password = "{folder}", salt = "jjo+Ffqil5bdpo5VG82kLj8Ng1sK7L/rCqFTa39Zkom2/baqf5j9HMmsuCr0ipjYsPrsaNIOESWy7bDDGYWx1eA==", iterations = 2 },
+  "utf8",
+  "json",
+]
+
+[[save]]
+id = "meta"
+label = "Options and unlocks"
+paths = ["{locallow}/Team17/Overcooked2/*/Meta_SaveFile.save"]
+pipeline = [
+  { codec = "crc32", poly = 1491524015, init = 3605721660, xor_out = 0, no_shift = true },
+  { codec = "dotnet_aes", password = "{folder}", salt = "jjo+Ffqil5bdpo5VG82kLj8Ng1sK7L/rCqFTa39Zkom2/baqf5j9HMmsuCr0ipjYsPrsaNIOESWy7bDDGYWx1eA==", iterations = 2 },
+  "utf8",
+  "json",
+]
