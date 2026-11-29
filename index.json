@@ -352,6 +352,22 @@
       ]
     },
     {
+      "id": "repo",
+      "name": "R.E.P.O.",
+      "version": "1.0.0",
+      "description": "Run saves and cosmetics (decrypts Easy Save 3), plus settings.",
+      "steam_app_id": 3241660,
+      "min_app_version": "0.1.5",
+      "file": "plugins/repo.toml",
+      "sha256": "c79720ebecb42d3fa48562763a10d8ea6a7ce331be8b54909af0711a4612786f",
+      "paths": [
+        "{locallow}/semiwork/Repo/saves/*/*.es3",
+        "{locallow}/semiwork/Repo/MetaSave.es3",
+        "{locallow}/semiwork/Repo/MetaSave.bak",
+        "{locallow}/semiwork/Repo/SettingsData.es3"
+      ]
+    },
+    {
       "id": "raccoin",
       "name": "RACCOIN: Coin Pusher Roguelike",
       "version": "1.0.0",
