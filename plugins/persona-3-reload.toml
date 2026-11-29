@@ -1,0 +1,15 @@
+id = "persona-3-reload"
+name = "Persona 3 Reload"
+version = "1.0.0"
+description = "Every save slot and the system data, for snapshots."
+steam_app_id = 2161700
+notes = [
+  "Slots are SaveDataNNN.sav (Unreal save data, encrypted).",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{appdata}/SEGA/P3R/Steam/*/SaveData*.sav"]
