@@ -1,0 +1,15 @@
+id = "detroit-become-human"
+name = "Detroit: Become Human"
+version = "1.0.0"
+description = "Chapter saves, checkpoints and options, for snapshots."
+steam_app_id = 1222140
+notes = [
+  "Saves are .qdsav files under Saved Games/Quantic Dream, one tree per Steam account.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves"
+paths = ["{savedgames}/Quantic Dream/Detroit Become Human/S/*/R/**/*.qdsav"]

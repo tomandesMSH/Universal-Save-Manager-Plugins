@@ -232,6 +232,19 @@
       ]
     },
     {
+      "id": "detroit-become-human",
+      "name": "Detroit: Become Human",
+      "version": "1.0.0",
+      "description": "Chapter saves, checkpoints and options, for snapshots.",
+      "steam_app_id": 1222140,
+      "min_app_version": null,
+      "file": "plugins/detroit-become-human.toml",
+      "sha256": "cccd87d6b19dfe26728337825e6dc8b5cc480deb65b270e7b7cc83e0a8ff9ba5",
+      "paths": [
+        "{savedgames}/Quantic Dream/Detroit Become Human/S/*/R/**/*.qdsav"
+      ]
+    },
+    {
       "id": "donut-county",
       "name": "Donut County",
       "version": "1.0.0",
