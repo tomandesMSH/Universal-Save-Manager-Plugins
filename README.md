@@ -12,6 +12,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Buckshot Roulette | Double or Nothing stats (cash, rounds), options (Godot binary) |
 | Bzzzt | Save slots, deaths and self-destruct counters (BinaryFormatter) |
 | Celeste | Save slots (name, assist and variant options, totals), settings |
+| Chants of Sennaar | Journal, places and save slots, MD5 header kept valid |
 | Cookie Clicker | Steam save: cookies, clicks, heavenly chips, sugar lumps, bakery name |
 | Cube Escape Collection | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Cube Escape: Paradox | Puzzle state and inventory (Flash AMF3 as JSON) |
@@ -140,6 +141,7 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `dotnet_aes` | bytes → bytes | .NET RijndaelManaged CBC with a PasswordDeriveBytes key: `password`, `salt`, `iterations = 100`, `key_size = 256`; app 0.1.5 |
 | `crc32` | bytes → bytes | checks and rewrites a 4-byte CRC-32 trailer: `poly`, `init`, `xor_out`, `no_shift`; app 0.1.5 |
 | `amf3` | bytes → json | Flash / AIR AMF3 value (Rusty Lake saves); app 0.1.5 |
+| `hash_prefix` | text → text | header starting with the hex hash of the data after `separator`; `hash = "md5"` (or sha1, sha256), `uppercase = true`, `ascii` hashes like .NET Encoding.ASCII; app 0.1.8 |
 | `nrbf` | bytes → json | .NET BinaryFormatter (Unity `BinaryFormatter.Serialize`), shown record by record; fields use paths like `records.1.members.money`; app 0.1.7 |
 
 Passwords may contain `{folder}` (the name of the folder holding the save; Overcooked 2 keys its saves to the Steam ID folder) and, from app 0.1.6, `{file_digits}` (the last run of digits in the file name). Either can XOR a number first: `{file_digits^2025}`.

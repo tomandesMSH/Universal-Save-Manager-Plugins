@@ -1,0 +1,18 @@
+id = "chants-of-sennaar"
+name = "Chants of Sennaar"
+version = "1.0.0"
+description = "Journal (the glyph meanings you wrote), places and the rest of each save slot, with the MD5 check kept valid."
+min_app_version = "0.1.8"
+steam_app_id = 1931770
+notes = [
+  "Each file starts with an MD5 of its data; the app checks it and writes a fresh one when you edit, so the game still accepts the save.",
+  "journal_N holds your guesses for each glyph; places_N the state of every room. N is the save slot.",
+  "The game keeps _backup copies next to each file; they are snapshotted too.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{locallow}/Rundisc/Chants Of Sennaar/*/*.cos"]
+pipeline = ["utf8", { codec = "hash_prefix", hash = "md5", separator = "@", ascii = true }]
