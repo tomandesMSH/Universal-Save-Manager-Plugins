@@ -662,6 +662,27 @@
       ]
     },
     {
+      "id": "the-forest",
+      "name": "The Forest",
+      "version": "1.0.0",
+      "description": "Snapshots of single and multiplayer world saves, and the slot stats (day, trees cut, kills, food) from BinaryFormatter.",
+      "steam_app_id": 242760,
+      "min_app_version": "0.1.7",
+      "file": "plugins/the-forest.toml",
+      "sha256": "c632305d72b54bd8865f12230cf097599997bc18b2e1e833609f8d4641ee511d",
+      "paths": [
+        "{locallow}/SKS/TheForest/*/*/Slot*/__RESUME__",
+        "{locallow}/SKS/TheForest/*/*/Slot*/__RESUME__prev",
+        "{locallow}/SKS/TheForest/*/*/Slot*/difficulty",
+        "{locallow}/SKS/TheForest/*/*/Slot*/guid",
+        "{steam_userdata}/*/242760/remote/*_Slot*___RESUME__",
+        "{steam_userdata}/*/242760/remote/*_Slot*_difficulty",
+        "{steam_userdata}/*/242760/remote/*_Slot*_guid",
+        "{locallow}/SKS/TheForest/*/*/Slot*/info",
+        "{steam_userdata}/*/242760/remote/*_Slot*_info"
+      ]
+    },
+    {
       "id": "trashy-cashy",
       "name": "Trashy Cashy",
       "version": "1.0.0",
