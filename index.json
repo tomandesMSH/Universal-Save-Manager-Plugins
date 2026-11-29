@@ -467,6 +467,19 @@
       ]
     },
     {
+      "id": "rusty-lake-hotel",
+      "name": "Rusty Lake Hotel",
+      "version": "1.0.0",
+      "description": "Guest progress, stars per guest, puzzle state and inventory. Flash AMF3 save shown as JSON.",
+      "steam_app_id": null,
+      "min_app_version": "0.1.5",
+      "file": "plugins/rusty-lake-hotel.toml",
+      "sha256": "1b09652714ea5b4a58503f4f77b8d845a02bc6b460a4fde94214f97257fbb755",
+      "paths": [
+        "{documents}/Rusty Lake/Hotel/saveGame.sav"
+      ]
+    },
+    {
       "id": "scritchy-scratchy",
       "name": "Scritchy Scratchy",
       "version": "1.0.0",
