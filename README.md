@@ -57,7 +57,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Persona 3 Reload | Save slots (snapshots) |
 | Persona 4 Golden | Save slots with their .binslot files (snapshots) |
 | Pikuniku | Whole save as JSON for snapshots (BinaryFormatter) |
-| Polda 7 | Save slots, checkpoints, settings (snapshots) |
+| Polda 7 | Save slots and checkpoints (items, hints, story flags) and settings, decoded from PSE savegame files |
 | R.E.P.O. | Run saves and cosmetics (Easy Save 3 encrypted), settings |
 | RACCOIN: Coin Pusher Roguelike | Run in progress (tickets, round, points), lifetime stats, settings |
 | Rayman Legends | Save slots per profile (snapshots) |
@@ -167,6 +167,8 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `crc32` | bytes → bytes | checks and rewrites a 4-byte CRC-32 trailer: `poly`, `init`, `xor_out`, `no_shift`; app 0.1.5; from app 0.1.9 also `table = [256 entries]` and `skip = N` (unhashed header) |
 | `amf3` | bytes → json | Flash / AIR AMF3 value (Rusty Lake saves); app 0.1.5 |
 | `hash_prefix` | text → text | header starting with the hex hash of the data after `separator`; `hash = "md5"` (or sha1, sha256), `uppercase = true`, `ascii` hashes like .NET Encoding.ASCII; app 0.1.8 |
+| `pse_savegame` | bytes → bytes | "PSE savegame" container (Polda 7): header with sizes, zlib, XOR 0x6A; sizes rewritten on save; app 0.1.10 |
+| `pse_entries` | bytes → json | the `[size][name ][value]` entries inside it; single varints as numbers, other values as `{"$hex"}`; app 0.1.10 |
 | `nrbf` | bytes → json | .NET BinaryFormatter (Unity `BinaryFormatter.Serialize`), shown record by record; fields use paths like `records.1.members.money`; app 0.1.7 |
 
 Passwords may contain `{folder}` (the name of the folder holding the save; Overcooked 2 keys its saves to the Steam ID folder) and, from app 0.1.6, `{file_digits}` (the last run of digits in the file name). Either can XOR a number first: `{file_digits^2025}`.

@@ -1,20 +1,66 @@
 id = "polda-7"
 name = "Polda 7"
-version = "1.0.0"
-description = "Save slots, checkpoints and settings, for snapshots."
+version = "2.0.0"
+description = "Save slots and checkpoints (items, hints, every location's story flags) and settings, decoded from PSE savegame files."
+min_app_version = "0.1.10"
 steam_app_id = 1917920
 notes = [
-  "Saves are compressed binary files (PSE savegame).",
-  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
-  "Close the game before restoring.",
+  "Saves are PSE savegame files: a header, zlib and an XOR; the app decodes them into named entries and writes them back the same way, fixing the sizes in the header.",
+  "Entries are named by kind: I.It_* items you carry, L.<place>.* story flags and states per location, H.Hint* hints, G.* game state. Values that are one number show as numbers, the rest as hex.",
+  "Changing story flags can put the game in a state it never expects; take a snapshot first (the app does) and change one thing at a time.",
+  "Close the game before editing or restoring.",
 ]
 
 [[save]]
 id = "saves"
 label = "Saves"
 paths = ["{appdata}/Polda 7/Polda7Save*.sav", "{appdata}/Polda 7/SaveCheckPoint_*.sav"]
+pipeline = ["pse_savegame", "pse_entries"]
+
+  [[save.field]]
+  label = "Tutorial step"
+  path = "[G.Tutorial]"
+  type = "int"
 
 [[save]]
 id = "settings"
 label = "Settings"
 paths = ["{appdata}/Polda 7/Settings.sav"]
+pipeline = ["pse_savegame", "pse_entries"]
+
+  [[save.field]]
+  group = "Audio and text"
+  label = "Music volume (0 to 100)"
+  path = "MusicVol"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio and text"
+  label = "Subtitles"
+  path = "SubtitlesEnabled"
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Character speed"
+  path = "CharSpeedCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Window"
+  label = "Width"
+  path = "WinSizeX"
+  type = "int"
+
+  [[save.field]]
+  group = "Window"
+  label = "Height"
+  path = "WinSizeY"
+  type = "int"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Steps walked"
+  path = "WalkedStep"
+  type = "int"
