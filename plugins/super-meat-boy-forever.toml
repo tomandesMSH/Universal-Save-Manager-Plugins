@@ -1,0 +1,15 @@
+id = "super-meat-boy-forever"
+name = "Super Meat Boy Forever"
+version = "1.0.0"
+description = "Save slot and status file, for snapshots."
+steam_app_id = 581660
+notes = [
+  "Saves are binary files in Documents/My Games/Super Meat Boy Forever/Save.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves"
+paths = ["{documents}/My Games/Super Meat Boy Forever/Save/SAVESLOT*", "{documents}/My Games/Super Meat Boy Forever/Save/STATUS"]

@@ -70,6 +70,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | South Park: The Stick of Truth | Save slots and checkpoints (snapshots) |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | Super Glitter Rush | Best and total chain, defeats, stage, options |
+| Super Meat Boy Forever | Save slot and status (snapshots) |
 | The Binding of Isaac: Rebirth | Repentance and Repentance+ progress files, checksum kept valid |
 | The Forest | World save snapshots, slot stats (BinaryFormatter) |
 | Trashy Cashy | Coins, materials, settings |

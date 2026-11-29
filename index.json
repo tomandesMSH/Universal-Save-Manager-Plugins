@@ -941,6 +941,20 @@
       ]
     },
     {
+      "id": "super-meat-boy-forever",
+      "name": "Super Meat Boy Forever",
+      "version": "1.0.0",
+      "description": "Save slot and status file, for snapshots.",
+      "steam_app_id": 581660,
+      "min_app_version": null,
+      "file": "plugins/super-meat-boy-forever.toml",
+      "sha256": "48fbdb021b7c54ee5eee6eb45edcb4187da79887606fe9a40be80cf8ad854e8c",
+      "paths": [
+        "{documents}/My Games/Super Meat Boy Forever/Save/SAVESLOT*",
+        "{documents}/My Games/Super Meat Boy Forever/Save/STATUS"
+      ]
+    },
+    {
       "id": "binding-of-isaac-rebirth",
       "name": "The Binding of Isaac: Rebirth",
       "version": "1.0.0",
