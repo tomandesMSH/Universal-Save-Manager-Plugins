@@ -31,7 +31,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Gamblers Table | Money (kept as text), table, helpers, options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Hacknet | Account saves: faction standing, your PC's password and security |
-| Hades | Profiles, temp saves and the game's backups (snapshots) |
+| Hades | Darkness, Gemstones, Chthonic Keys, Nectar, Diamonds, Titan Blood, Ambrosia, current run Obols and health (LZ4 Lua state) |
 | Hollow Knight | Save slots, decrypted to JSON |
 | Hue | Cloud save (snapshots) |
 | Idle Gumball Machine | Gold, gum, ascensions, story chapter, settings (Godot text resources) |
@@ -171,6 +171,7 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `pse_entries` | bytes → json | the `[size][name ][value]` entries inside it; single varints as numbers, other values as `{"$hex"}`; app 0.1.10 |
 | `forager_cin` | bytes → json | Forager `.cin`: chunk container, key table and typed records; arrays as `{type, items}`, bitsets as strings of 0 and 1; app 0.1.11 |
 | `defold_table` | bytes → json | Defold `sys.save` Lua table ("HDTB"); integer keys as `#n`; app 0.1.12 |
+| `hades_sav` | bytes → json | Hades `.sav`: SGB1 header with adler32, LZ4 block of luabins Lua state; number keys as `#n`, boolean keys as `!true`/`!false`; app 0.1.13 |
 | `nrbf` | bytes → json | .NET BinaryFormatter (Unity `BinaryFormatter.Serialize`), shown record by record; fields use paths like `records.1.members.money`; app 0.1.7 |
 
 Passwords may contain `{folder}` (the name of the folder holding the save; Overcooked 2 keys its saves to the Steam ID folder) and, from app 0.1.6, `{file_digits}` (the last run of digits in the file name). Either can XOR a number first: `{file_digits^2025}`.

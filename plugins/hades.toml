@@ -1,18 +1,99 @@
 id = "hades"
 name = "Hades"
-version = "1.0.0"
-description = "Profiles, their temp saves and the game's own .bak rotations, for snapshots."
+version = "2.0.0"
+description = "Darkness, Gemstones, Chthonic Keys, Nectar, Diamonds, Titan Blood, Ambrosia, the current run's Obols and health, decoded from the profile saves."
+min_app_version = "0.1.13"
 steam_app_id = 1145360
 notes = [
-  "Profile saves are compressed Lua state with a checksum; the app snapshots them so a run or a profile can be put back.",
-  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
-  "Close the game before restoring.",
+  "ProfileN.sav is the house, ProfileN_Temp.sav the run in progress. The app decodes the LZ4-packed Lua state to JSON, packs it again the way the game does and redoes the checksum.",
+  "In the JSON, lua.0.GameState holds the profile (Resources, unlocks, records) and lua.0.CurrentRun the current run. Number keys are #1, #2, ...",
+  "A resource you have never had is missing from Resources; get one in game first, then edit it.",
+  "The run count and Darkness at the top of the JSON only feed the profile list; edit the ones under GameState.",
+  "Close the game before editing or restoring.",
 ]
 
 [[save]]
 id = "profiles"
 label = "Profiles"
-paths = ["{documents}/Saved Games/Hades/Profile*.sav", "{documents}/Saved Games/Hades/Profile*.sjson", "{documents}/Saved Games/Hades/Profile*.ctrls", "{documents}/Saved Games/Hades/activeProfile"]
+paths = ["{documents}/Saved Games/Hades/Profile?.sav", "{documents}/Saved Games/Hades/Profile?_Temp.sav"]
+pipeline = ["hades_sav"]
+
+  [[save.field]]
+  group = "Resources"
+  label = "Darkness"
+  path = "lua.0.GameState.Resources.MetaPoints"
+  type = "float"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Gemstones"
+  path = "lua.0.GameState.Resources.Gems"
+  type = "float"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Chthonic Keys"
+  path = "lua.0.GameState.Resources.LockKeys"
+  type = "float"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Nectar"
+  path = "lua.0.GameState.Resources.GiftPoints"
+  type = "float"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Diamonds"
+  path = "lua.0.GameState.Resources.SuperGems"
+  type = "float"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Titan Blood"
+  path = "lua.0.GameState.Resources.SuperLockKeys"
+  type = "float"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Ambrosia"
+  path = "lua.0.GameState.Resources.SuperGiftPoints"
+  type = "float"
+
+  [[save.field]]
+  group = "Current run"
+  label = "Obols"
+  path = "lua.0.CurrentRun.Money"
+  type = "float"
+
+  [[save.field]]
+  group = "Current run"
+  label = "Health"
+  path = "lua.0.CurrentRun.Hero.Health"
+  type = "float"
+
+  [[save.field]]
+  group = "Current run"
+  label = "Max health"
+  path = "lua.0.CurrentRun.Hero.MaxHealth"
+  type = "float"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Escape attempts"
+  path = "lua.0.GameState.CompletedRunsCache"
+  type = "float"
+
+  [[save.field]]
+  group = "Stats"
+  label = "Cerberus pettings"
+  path = "lua.0.GameState.NumCerberusPettings"
+  type = "float"
+
+[[save]]
+id = "profile_extras"
+label = "Settings and profile list"
+paths = ["{documents}/Saved Games/Hades/Profile?.sjson", "{documents}/Saved Games/Hades/Profile?.ctrls", "{documents}/Saved Games/Hades/Profile?.v.sav", "{documents}/Saved Games/Hades/activeProfile"]
 
 [[save]]
 id = "backups"
