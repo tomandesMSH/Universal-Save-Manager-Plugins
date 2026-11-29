@@ -529,6 +529,19 @@
       ]
     },
     {
+      "id": "machinarium",
+      "name": "Machinarium",
+      "version": "1.0.0",
+      "description": "Save and its backup, for snapshots.",
+      "steam_app_id": 40700,
+      "min_app_version": null,
+      "file": "plugins/machinarium.toml",
+      "sha256": "ae92c4ad6a923a71e1f2811b4f4efa0849c3878e5a25495f9cfc9e67659b2bd0",
+      "paths": [
+        "{appdata}/Amanita-Design.Machinarium/Machinarium_*.dat"
+      ]
+    },
+    {
       "id": "mini-metro",
       "name": "Mini Metro",
       "version": "1.0.0",
