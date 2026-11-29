@@ -1,0 +1,48 @@
+id = "bommy"
+name = "BOMMY"
+version = "1.0.0"
+description = "Player level, XP, unlock coins and skin unlocks; decrypts the Godot encrypted save, plus settings."
+min_app_version = "0.1.6"
+steam_app_id = 4365450
+notes = [
+  "The save is a Godot encrypted ConfigFile keyed to your Steam ID; the app decrypts it and writes it back with the same key.",
+  "The game keeps a _backup.sav next to it, snapshotted too.",
+  "Skin unlocks are lists of ids under [unlocks] in the text view.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "progress"
+label = "Progress"
+paths = ["{appdata}/Godot/app_userdata/BOMMY/saves/bommy_steam_*.sav"]
+pipeline = [{ codec = "godot_encrypted", password = "{file_digits^2025}" }, "utf8"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Level"
+  regex = '(?m)^player_level=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "XP"
+  regex = '(?m)^experience=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Unlock coins"
+  regex = '(?m)^unlock_coins=(\d+)$'
+  type = "int"
+
+[[save]]
+id = "offline"
+label = "Offline progress"
+paths = ["{appdata}/Godot/app_userdata/BOMMY/saves/bommy_offline*.sav"]
+pipeline = [{ codec = "godot_encrypted", password = "第一回林檎班大会の模様" }, "utf8"]
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{appdata}/Godot/app_userdata/BOMMY/settings.cfg"]
+pipeline = ["utf8"]

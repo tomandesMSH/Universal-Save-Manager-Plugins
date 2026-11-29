@@ -2,6 +2,21 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "bommy",
+      "name": "BOMMY",
+      "version": "1.0.0",
+      "description": "Player level, XP, unlock coins and skin unlocks; decrypts the Godot encrypted save, plus settings.",
+      "steam_app_id": 4365450,
+      "min_app_version": "0.1.6",
+      "file": "plugins/bommy.toml",
+      "sha256": "4c0870caefc9a29210c84b615c0565ee4ba30bbe50cbb84c911d0e1210fdcc14",
+      "paths": [
+        "{appdata}/Godot/app_userdata/BOMMY/saves/bommy_steam_*.sav",
+        "{appdata}/Godot/app_userdata/BOMMY/saves/bommy_offline*.sav",
+        "{appdata}/Godot/app_userdata/BOMMY/settings.cfg"
+      ]
+    },
+    {
       "id": "brotato",
       "name": "Brotato",
       "version": "1.0.0",

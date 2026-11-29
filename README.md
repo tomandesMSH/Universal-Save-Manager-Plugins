@@ -4,6 +4,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 
 | Game | What it handles |
 |---|---|
+| BOMMY | Level, XP, unlock coins (Godot encrypted, keyed to the Steam ID), settings |
 | Brotato | Profile progress, run in progress, settings |
 | Buckshot Roulette | Double or Nothing stats (cash, rounds), options (Godot binary) |
 | Celeste | Save slots (name, assist and variant options, totals), settings |
@@ -131,7 +132,7 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `crc32` | bytes → bytes | checks and rewrites a 4-byte CRC-32 trailer: `poly`, `init`, `xor_out`, `no_shift`; app 0.1.5 |
 | `amf3` | bytes → json | Flash / AIR AMF3 value (Rusty Lake saves); app 0.1.5 |
 
-Passwords may contain `{folder}`, which the app replaces with the name of the folder holding the save (Overcooked 2 keys its saves to the Steam ID folder).
+Passwords may contain `{folder}` (the name of the folder holding the save; Overcooked 2 keys its saves to the Steam ID folder) and, from app 0.1.6, `{file_digits}` (the last run of digits in the file name). Either can XOR a number first: `{file_digits^2025}`.
 
 ## How the app uses this repository
 
