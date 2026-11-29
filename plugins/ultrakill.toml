@@ -1,0 +1,232 @@
+id = "ultrakill"
+name = "ULTRAKILL"
+version = "1.0.0"
+description = "Money, weapon variants, level ranks and challenges, difficulty progress and Cyber Grind scores, from BinaryFormatter saves."
+min_app_version = "0.1.7"
+steam_app_id = 1229490
+notes = [
+  "Saves live in the game folder (steamapps/common/ULTRAKILL/Saves/Slot1 to Slot5); if your Steam library is on another drive the plugin won't find them.",
+  "The files are .NET BinaryFormatter data; the app shows them record by record as JSON and writes them back the same way.",
+  "Weapon variants: 1 means owned, 0 not owned (rev = revolver, sho = shotgun, nai = nailgun, rai = railcannon, rock = rocket launcher, arm = arms).",
+  "Level ranks are per difficulty from Harmless to Brutal and UKMD; -1 means not played.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "general"
+label = "Money and gear"
+paths = ["{steam}/steamapps/common/ULTRAKILL/Saves/Slot*/generalprogress.bepis"]
+pipeline = ["nrbf"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Money (P)"
+  path = "records.1.members.money"
+  type = "int"
+
+  [[save.field]]
+  group = "Revolver"
+  label = "Piercer (blue)"
+  path = "records.1.members.rev0"
+  type = "int"
+
+  [[save.field]]
+  group = "Revolver"
+  label = "Sharpshooter (red)"
+  path = "records.1.members.rev2"
+  type = "int"
+
+  [[save.field]]
+  group = "Revolver"
+  label = "Marksman (green)"
+  path = "records.1.members.rev1"
+  type = "int"
+
+  [[save.field]]
+  group = "Revolver"
+  label = "Alternate revolver"
+  path = "records.1.members.revalt"
+  type = "int"
+
+  [[save.field]]
+  group = "Shotgun"
+  label = "Core Eject (blue)"
+  path = "records.1.members.sho0"
+  type = "int"
+
+  [[save.field]]
+  group = "Shotgun"
+  label = "Pump Charge (green)"
+  path = "records.1.members.sho1"
+  type = "int"
+
+  [[save.field]]
+  group = "Shotgun"
+  label = "Sawed-on (red)"
+  path = "records.1.members.sho2"
+  type = "int"
+
+  [[save.field]]
+  group = "Shotgun"
+  label = "Alternate shotgun"
+  path = "records.1.members.shoalt"
+  type = "int"
+
+  [[save.field]]
+  group = "Nailgun"
+  label = "Attractor (blue)"
+  path = "records.1.members.nai0"
+  type = "int"
+
+  [[save.field]]
+  group = "Nailgun"
+  label = "Overheat (green)"
+  path = "records.1.members.nai1"
+  type = "int"
+
+  [[save.field]]
+  group = "Nailgun"
+  label = "Jumpstart (red)"
+  path = "records.1.members.nai2"
+  type = "int"
+
+  [[save.field]]
+  group = "Nailgun"
+  label = "Alternate nailgun"
+  path = "records.1.members.naialt"
+  type = "int"
+
+  [[save.field]]
+  group = "Railcannon"
+  label = "Electric (blue)"
+  path = "records.1.members.rai0"
+  type = "int"
+
+  [[save.field]]
+  group = "Railcannon"
+  label = "Screwdriver (green)"
+  path = "records.1.members.rai1"
+  type = "int"
+
+  [[save.field]]
+  group = "Railcannon"
+  label = "Malicious (red)"
+  path = "records.1.members.rai2"
+  type = "int"
+
+  [[save.field]]
+  group = "Rocket launcher"
+  label = "Freezeframe (blue)"
+  path = "records.1.members.rock0"
+  type = "int"
+
+  [[save.field]]
+  group = "Rocket launcher"
+  label = "S.R.S. Cannon (green)"
+  path = "records.1.members.rock1"
+  type = "int"
+
+  [[save.field]]
+  group = "Rocket launcher"
+  label = "Firestarter (red)"
+  path = "records.1.members.rock2"
+  type = "int"
+
+  [[save.field]]
+  group = "Arms"
+  label = "Knuckleblaster"
+  path = "records.1.members.arm1"
+  type = "int"
+
+  [[save.field]]
+  group = "Arms"
+  label = "Whiplash"
+  path = "records.1.members.arm2"
+  type = "int"
+
+  [[save.field]]
+  group = "Modes"
+  label = "Intro seen"
+  path = "records.1.members.introSeen"
+  type = "bool"
+
+  [[save.field]]
+  group = "Modes"
+  label = "Tutorial beaten"
+  path = "records.1.members.tutorialBeat"
+  type = "bool"
+
+  [[save.field]]
+  group = "Modes"
+  label = "Clash mode unlocked"
+  path = "records.1.members.clashModeUnlocked"
+  type = "bool"
+
+[[save]]
+id = "levels"
+label = "Level ranks"
+paths = ["{steam}/steamapps/common/ULTRAKILL/Saves/Slot*/lvl*progress.bepis"]
+pipeline = ["nrbf"]
+
+  [[save.field]]
+  group = "Level"
+  label = "Challenge done"
+  path = "records.1.members.challenge"
+  type = "bool"
+
+  [[save.field]]
+  group = "Rank per difficulty (-1 = not played)"
+  label = "Harmless"
+  path = "records.2.values.0"
+  type = "int"
+
+  [[save.field]]
+  group = "Rank per difficulty (-1 = not played)"
+  label = "Lenient"
+  path = "records.2.values.1"
+  type = "int"
+
+  [[save.field]]
+  group = "Rank per difficulty (-1 = not played)"
+  label = "Standard"
+  path = "records.2.values.2"
+  type = "int"
+
+  [[save.field]]
+  group = "Rank per difficulty (-1 = not played)"
+  label = "Violent"
+  path = "records.2.values.3"
+  type = "int"
+
+  [[save.field]]
+  group = "Rank per difficulty (-1 = not played)"
+  label = "Brutal"
+  path = "records.2.values.4"
+  type = "int"
+
+[[save]]
+id = "difficulty"
+label = "Campaign progress per difficulty"
+paths = ["{steam}/steamapps/common/ULTRAKILL/Saves/Slot*/difficulty*progress.bepis"]
+pipeline = ["nrbf"]
+
+  [[save.field]]
+  label = "Furthest level"
+  path = "records.1.members.levelNum"
+  type = "int"
+
+  [[save.field]]
+  label = "Encores"
+  path = "records.1.members.encores"
+  type = "int"
+
+[[save]]
+id = "cybergrind"
+label = "Cyber Grind"
+paths = ["{steam}/steamapps/common/ULTRAKILL/Saves/Slot*/cybergrindhighscore.bepis"]
+pipeline = ["nrbf"]
+
+  [[save.field]]
+  label = "Best wave"
+  path = "records.1.members.wave"
+  type = "int"

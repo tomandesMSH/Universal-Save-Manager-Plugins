@@ -622,6 +622,22 @@
       ]
     },
     {
+      "id": "ultrakill",
+      "name": "ULTRAKILL",
+      "version": "1.0.0",
+      "description": "Money, weapon variants, level ranks and challenges, difficulty progress and Cyber Grind scores, from BinaryFormatter saves.",
+      "steam_app_id": 1229490,
+      "min_app_version": "0.1.7",
+      "file": "plugins/ultrakill.toml",
+      "sha256": "f798663de9036f68ccc8c5db7493b24cb948fc81185b47fbe660f0fdf4413376",
+      "paths": [
+        "{steam}/steamapps/common/ULTRAKILL/Saves/Slot*/generalprogress.bepis",
+        "{steam}/steamapps/common/ULTRAKILL/Saves/Slot*/lvl*progress.bepis",
+        "{steam}/steamapps/common/ULTRAKILL/Saves/Slot*/difficulty*progress.bepis",
+        "{steam}/steamapps/common/ULTRAKILL/Saves/Slot*/cybergrindhighscore.bepis"
+      ]
+    },
+    {
       "id": "underground-blossom",
       "name": "Underground Blossom",
       "version": "1.0.0",
