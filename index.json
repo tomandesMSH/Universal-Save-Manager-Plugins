@@ -17,6 +17,19 @@
       ]
     },
     {
+      "id": "bots-are-stupid",
+      "name": "Bots Are Stupid",
+      "version": "1.0.0",
+      "description": "Settings and campaign progress from the base64 key=value data file.",
+      "steam_app_id": 1578160,
+      "min_app_version": "0.1.2",
+      "file": "plugins/bots-are-stupid.toml",
+      "sha256": "da5dedaf3423dcdb077d4d680ecf5a0db21d13f1ba5c657e5fb443bc45828162",
+      "paths": [
+        "{appdata}/BotsAreStupid/UserData/*/data"
+      ]
+    },
+    {
       "id": "brotato",
       "name": "Brotato",
       "version": "1.0.0",
