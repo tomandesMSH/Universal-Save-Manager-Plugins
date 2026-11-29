@@ -1,0 +1,45 @@
+id = "emily-is-away-3"
+name = "Emily is Away <3"
+version = "1.0.0"
+description = "Settings and story flags from Player.json, plus each save slot's chapter chats as JSON."
+steam_app_id = 978460
+notes = [
+  "Player.json holds settings, endings seen and secrets; SlotNChapterM.json are the chats and choices of each chapter in slot N.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "player"
+label = "Player"
+paths = ["{locallow}/KyleSeeley/Facenook - Welcome to Facenook/Player.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Ambient"
+  path = "ambientVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Effects"
+  path = "effectsVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Typing assist"
+  path = "typeAssist"
+  type = "bool"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Game beaten"
+  path = "didBeatGame"
+  type = "bool"
+
+[[save]]
+id = "slots"
+label = "Chapter chats"
+paths = ["{locallow}/KyleSeeley/Facenook - Welcome to Facenook/Slot*Chapter*.json"]
+pipeline = ["utf8", "json"]
