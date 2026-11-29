@@ -758,12 +758,12 @@
     {
       "id": "polda-7",
       "name": "Polda 7",
-      "version": "1.0.0",
-      "description": "Save slots, checkpoints and settings, for snapshots.",
+      "version": "2.0.0",
+      "description": "Save slots and checkpoints (items, hints, every location's story flags) and settings, decoded from PSE savegame files.",
       "steam_app_id": 1917920,
-      "min_app_version": null,
+      "min_app_version": "0.1.10",
       "file": "plugins/polda-7.toml",
-      "sha256": "19f580519a6d83960c273a28f76aaa27107951f0e81aea3c98e99bf67f35d17f",
+      "sha256": "b178ff6fd677fd4e7977bb5046736ffc5bd9eab306a47f1874f6b3162d69a873",
       "paths": [
         "{appdata}/Polda 7/Polda7Save*.sav",
         "{appdata}/Polda 7/SaveCheckPoint_*.sav",
