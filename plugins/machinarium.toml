@@ -1,0 +1,15 @@
+id = "machinarium"
+name = "Machinarium"
+version = "1.0.0"
+description = "Save and its backup, for snapshots."
+steam_app_id = 40700
+notes = [
+  "The save is a binary .dat with a backup copy next to it.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{appdata}/Amanita-Design.Machinarium/Machinarium_*.dat"]

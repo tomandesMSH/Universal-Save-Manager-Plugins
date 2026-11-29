@@ -41,6 +41,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Just Shapes & Beats | Save data (obfuscated JSON) |
 | Level Devil | Save and backup (snapshots) |
 | Luck be a Landlord | Run in progress (coins, landlord HP), lifetime stats, settings |
+| Machinarium | Save and backup (snapshots) |
 | Mini Metro | Profile and display settings |
 | Monument Valley | Chapter progress flags (text view) |
 | MyVoiceZoo | Gold, camps, areas, costumes, settings (XOR-scrambled JSON) |
