@@ -1,0 +1,69 @@
+id = "idle-slayer"
+name = "Idle Slayer"
+version = "1.0.0"
+description = "Coins, souls, slayer and divinity points, jewels; decodes the XOR-scrambled JSON save."
+min_app_version = "0.1.2"
+steam_app_id = 1353300
+notes = [
+  "The save is JSON XORed with a key the developer left for players who find it; the app undoes that and puts it back.",
+  "Big numbers are written like 3.04E+41; keep that form.",
+  "Everything else is under StringData / IntData as Key and Value pairs in the text view.",
+  "Close the game before editing or restoring; it saves often.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = [
+  "{locallow}/Pablo Leban/Idle Slayer/savedata.sav",
+  "{locallow}/Pablo Leban/Idle Slayer/backup.sav",
+]
+pipeline = [{ codec = "xor", key = "If you manage to get this string you are allowed to hack the game all you want" }, "utf8"]
+
+  [[save.field]]
+  group = "Currency"
+  label = "Coins"
+  regex = '"Key":"Coins","Value":"(\d[0-9.E+-]*)"'
+  type = "string"
+
+  [[save.field]]
+  group = "Currency"
+  label = "Souls"
+  regex = '"Key":"Souls Left","Value":"(\d[0-9.E+-]*)"'
+  type = "string"
+
+  [[save.field]]
+  group = "Currency"
+  label = "Jewels of Soul"
+  regex = '"Key":"Jewels of Soul","Value":"(\d[0-9.E+-]*)"'
+  type = "string"
+
+  [[save.field]]
+  group = "Ascension"
+  label = "Slayer points"
+  regex = '"Key":"Slayer Points","Value":"(\d[0-9.E+-]*)"'
+  type = "string"
+
+  [[save.field]]
+  group = "Ascension"
+  label = "Divinity points"
+  regex = '"Key":"Divinity Points","Value":"(\d[0-9.E+-]*)"'
+  type = "string"
+
+  [[save.field]]
+  group = "Ascension"
+  label = "Ultra slayer points"
+  regex = '"Key":"Ultra Slayer Points","Value":"(\d[0-9.E+-]*)"'
+  type = "string"
+
+  [[save.field]]
+  group = "Records"
+  label = "Lifetime coins"
+  regex = '"Key":"Lifetime Coins","Value":"(\d[0-9.E+-]*)"'
+  type = "string"
+
+  [[save.field]]
+  group = "Records"
+  label = "Coins record"
+  regex = '"Key":"Coins Record","Value":"(\d[0-9.E+-]*)"'
+  type = "string"
