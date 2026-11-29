@@ -107,6 +107,22 @@
       ]
     },
     {
+      "id": "dungeons-and-degenerate-gamblers",
+      "name": "Dungeons & Degenerate Gamblers",
+      "version": "1.0.0",
+      "description": "Run in progress (chips, HP, floor), meta progression and settings; decrypts the Godot encrypted saves.",
+      "steam_app_id": 2400510,
+      "min_app_version": "0.1.5",
+      "file": "plugins/dungeons-and-degenerate-gamblers.toml",
+      "sha256": "5b95ca2b08fd13217e13e1fcc18eaebacc7316c9c32ad9fcfe60daf3a25cde0c",
+      "paths": [
+        "{appdata}/Godot/app_userdata/Dungeons & Degenerate Gamblers/[01]/save_game.cfg",
+        "{appdata}/Godot/app_userdata/Dungeons & Degenerate Gamblers/[01]/meta_progression.cfg",
+        "{appdata}/Godot/app_userdata/Dungeons & Degenerate Gamblers/[01]/backups/meta_progression_*.cfg",
+        "{appdata}/Godot/app_userdata/Dungeons & Degenerate Gamblers/player_settings.cfg"
+      ]
+    },
+    {
       "id": "enter-the-gungeon",
       "name": "Enter the Gungeon",
       "version": "1.0.0",
