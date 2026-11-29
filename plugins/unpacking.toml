@@ -1,0 +1,28 @@
+id = "unpacking"
+name = "Unpacking"
+version = "1.0.0"
+description = "Progress (stickers, unlocks, resume point) and the per-level room layouts, from BinaryFormatter saves."
+min_app_version = "0.1.7"
+steam_app_id = 1135690
+notes = [
+  "The saves are .NET BinaryFormatter data shown as JSON; save0.sav holds where every item was placed in each level.",
+  "Steam Cloud keeps these files in your userdata folder.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "main"
+label = "Progress"
+paths = ["{steam_userdata}/*/1135690/remote/main.sav"]
+pipeline = ["nrbf"]
+
+  [[save.field]]
+  label = "Resume level (-1 = none)"
+  path = "records.1.members.resume"
+  type = "int"
+
+[[save]]
+id = "levels"
+label = "Level layouts"
+paths = ["{steam_userdata}/*/1135690/remote/save[0-9]*.sav"]
+pipeline = ["nrbf"]
