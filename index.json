@@ -392,7 +392,7 @@
       "steam_app_id": 1145360,
       "min_app_version": "0.1.13",
       "file": "plugins/hades.toml",
-      "sha256": "d72d0e9db1b5830897091fb15359077a9201b622736e6a90635d04820e049371",
+      "sha256": "add8e881dcadc245e47f13065464cbff0a6cc8aa89965867f0d9000e3a3069bd",
       "paths": [
         "{documents}/Saved Games/Hades/Profile?.sav",
         "{documents}/Saved Games/Hades/Profile?_Temp.sav",
