@@ -59,6 +59,19 @@
       ]
     },
     {
+      "id": "cube-escape-collection",
+      "name": "Cube Escape Collection",
+      "version": "1.0.0",
+      "description": "Puzzle state of all nine Cube Escape chapters (levelArray) and inventory. Flash AMF3 save shown as JSON.",
+      "steam_app_id": 1292940,
+      "min_app_version": "0.1.5",
+      "file": "plugins/cube-escape-collection.toml",
+      "sha256": "70489327917b760ea4508f472f83af478eb6a3f645703a21ea71e985c336a40b",
+      "paths": [
+        "{documents}/Rusty Lake/CubeEscapeCollection/saveGame.sav"
+      ]
+    },
+    {
       "id": "cuphead",
       "name": "Cuphead",
       "version": "1.0.0",
