@@ -2,6 +2,20 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "gnorp-apologue",
+      "name": "(the) Gnorp Apologue",
+      "version": "1.0.0",
+      "description": "Options (audio, video, autosave) and hat unlocks from options.ron; save slots for snapshots.",
+      "steam_app_id": 1473350,
+      "min_app_version": "0.1.2",
+      "file": "plugins/gnorp-apologue.toml",
+      "sha256": "089660d0f1b69830e8e2764b2c5edcf323f1a7a80ac43f0af28039d4a7cb5693",
+      "paths": [
+        "{appdata}/Gnorp/Apologue/options.ron",
+        "{appdata}/Gnorp/Apologue/Saves/save*.gnorp"
+      ]
+    },
+    {
       "id": "bommy",
       "name": "BOMMY",
       "version": "1.0.0",
