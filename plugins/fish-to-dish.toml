@@ -1,0 +1,48 @@
+id = "fish-to-dish"
+name = "Fish to Dish: Idle Sushi"
+version = "1.0.0"
+description = "Money, cooking level, bait and caught fish; decodes the XOR-scrambled JSON save."
+min_app_version = "0.1.5"
+steam_app_id = 3399960
+notes = [
+  "The save is JSON with the start of each hundredth of the file XORed with a fixed key; the app undoes that and puts it back.",
+  "It is an idle game that saves every few seconds: close it completely (also from the tray) before editing or restoring.",
+  "Steam Cloud keeps this file; the game folder in userdata is per Steam account.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{steam_userdata}/*/3399960/remote/Gamer.bytes"]
+pipeline = [{ codec = "xor", key = "N4IUGJSKDNGI9UWERUNVNSI94R79W", blocks = 100 }, "utf8", "json"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Money"
+  path = "totalMoneyStr"
+  type = "string"
+  warning = "Digits only; the game keeps this big number as text."
+
+  [[save.field]]
+  group = "Cooking"
+  label = "Cook level"
+  path = "cookController.level"
+  type = "int"
+
+  [[save.field]]
+  group = "Cooking"
+  label = "Cook XP"
+  path = "cookController.exp"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Current scene"
+  path = "sceneId"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Boat"
+  path = "boatId"
+  type = "int"
