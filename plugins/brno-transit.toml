@@ -1,0 +1,113 @@
+id = "brno-transit"
+name = "Brno Transit"
+version = "1.0.0"
+description = "Game settings from krtek.cfg; the save (ulozenka) for snapshots."
+min_app_version = "0.1.2"
+steam_app_id = 3476880
+notes = [
+  "ulozenka is a small binary save shown as hex; snapshots and restore work on it.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "config"
+label = "Settings"
+paths = ["{appdata}/Brno Transit/krtek.cfg"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Master"
+  regex = '(?m)^master_volume=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Sound"
+  regex = '(?m)^sound_volume=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Music"
+  regex = '(?m)^music_volume=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Controls"
+  label = "Mouse sensitivity"
+  regex = '(?m)^sensitivity=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Controls"
+  label = "Invert X"
+  regex = '(?m)^inverseX=([01])\r?$'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Controls"
+  label = "Invert Y"
+  regex = '(?m)^inverseY=([01])\r?$'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Controls"
+  label = "Raw input"
+  regex = '(?m)^raw_input=([01])\r?$'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  regex = '(?m)^fullscreen=([01])\r?$'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  regex = '(?m)^vsync=([01])\r?$'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Low quality"
+  regex = '(?m)^low=([01])\r?$'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Head bob"
+  regex = '(?m)^headbob=([01])\r?$'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Gamma"
+  regex = '(?m)^gamma=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Game"
+  label = "Difficulty"
+  regex = '(?m)^difficulty=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Game"
+  label = "Puritan mode"
+  regex = '(?m)^puritan_mode=([01])\r?$'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{appdata}/Brno Transit/ulozenka"]
