@@ -1,0 +1,15 @@
+id = "persona-3-portable"
+name = "Persona 3 Portable"
+version = "1.0.0"
+description = "Save slots with their .BINslot companions, for snapshots."
+steam_app_id = 1809700
+notes = [
+  "Each P3PSAVEnnnn.BIN has a .BINslot next to it that holds its hash and preview; both are snapshotted together.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{steam_userdata}/*/1809700/remote/P3PSAVE*.BIN", "{steam_userdata}/*/1809700/remote/P3PSAVE*.BINslot"]
