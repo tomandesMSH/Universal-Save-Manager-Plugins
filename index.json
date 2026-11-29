@@ -329,6 +329,20 @@
       ]
     },
     {
+      "id": "forager",
+      "name": "Forager",
+      "version": "1.0.0",
+      "description": "Save slots (data and every zone), for snapshots.",
+      "steam_app_id": 751780,
+      "min_app_version": null,
+      "file": "plugins/forager.toml",
+      "sha256": "5eff5d1fd928101b17c247b976a0265d26bb11ad7eec9cba5a426475eaaeea03",
+      "paths": [
+        "{localappdata}/Forager/saveData*/Data.cin",
+        "{localappdata}/Forager/saveData*/Zones/*.cin"
+      ]
+    },
+    {
       "id": "gamblers-table",
       "name": "Gamblers Table",
       "version": "1.0.0",
