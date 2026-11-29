@@ -718,6 +718,20 @@
       ]
     },
     {
+      "id": "unpacking",
+      "name": "Unpacking",
+      "version": "1.0.0",
+      "description": "Progress (stickers, unlocks, resume point) and the per-level room layouts, from BinaryFormatter saves.",
+      "steam_app_id": 1135690,
+      "min_app_version": "0.1.7",
+      "file": "plugins/unpacking.toml",
+      "sha256": "338f17a019ba6c5779ee0b3028a6953dc80e2ebd720fe58f65111c538dea3748",
+      "paths": [
+        "{steam_userdata}/*/1135690/remote/main.sav",
+        "{steam_userdata}/*/1135690/remote/save[0-9]*.sav"
+      ]
+    },
+    {
       "id": "vvvvvv",
       "name": "VVVVVV",
       "version": "1.0.0",

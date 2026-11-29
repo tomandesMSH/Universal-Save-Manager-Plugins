@@ -54,6 +54,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Underground Blossom | Puzzle state and inventory (Flash AMF3 as JSON) |
 | UNDERTALE | file0/file8/file9 as lines (stats, equipment, inventory, phone, kills, plot, room), undertale.ini |
 | Unfair Flips | Money, flips, streak, shop levels |
+| Unpacking | Progress and level layouts (BinaryFormatter) |
 | VVVVVV | Teleporter and quick saves (trinkets, deaths, flips, time), records, settings (XML) |
 | WEBFISHING | Save slots (money, level, rod upgrades, bait, loan), options (Godot binary) |
 
