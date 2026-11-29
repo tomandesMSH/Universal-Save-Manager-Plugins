@@ -1,0 +1,155 @@
+id = "vvvvvv"
+name = "VVVVVV"
+version = "1.0.0"
+description = "Teleporter and quick saves (trinkets, deaths, flips, time), records and settings, as XML."
+min_app_version = "0.1.2"
+steam_app_id = 70300
+notes = [
+  "tsave.vvv is the teleporter save and qsave.vvv the quick save (if you have one).",
+  "The trinket count is the number shown in game; which trinkets you hold is the <collect> list in the text view.",
+  "Settings are in settings.vvv; unlock.vvv keeps an older copy of them for old versions of the game.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves"
+paths = ["{documents}/VVVVVV/saves/tsave.vvv", "{documents}/VVVVVV/saves/qsave.vvv"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Progress"
+  label = "Trinkets"
+  regex = '<trinkets>(\d+)</trinkets>'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Deaths"
+  regex = '<deathcounts>(\d+)</deathcounts>'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Flips"
+  regex = '<totalflips>(\d+)</totalflips>'
+  type = "int"
+
+  [[save.field]]
+  group = "Time"
+  label = "Hours"
+  regex = '<hours>(\d+)</hours>'
+  type = "int"
+
+  [[save.field]]
+  group = "Time"
+  label = "Minutes"
+  regex = '<minutes>(\d+)</minutes>'
+  type = "int"
+
+  [[save.field]]
+  group = "Time"
+  label = "Seconds"
+  regex = '<seconds>(\d+)</seconds>'
+  type = "int"
+
+  [[save.field]]
+  group = "Hardest room"
+  label = "Name"
+  regex = '<hardestroom>([^<&]*)</hardestroom>'
+  type = "string"
+
+  [[save.field]]
+  group = "Hardest room"
+  label = "Deaths there"
+  regex = '<hardestroomdeaths>(\d+)</hardestroomdeaths>'
+  type = "int"
+
+[[save]]
+id = "records"
+label = "Records"
+paths = ["{documents}/VVVVVV/saves/unlock.vvv"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Records"
+  label = "Trinkets found (best)"
+  regex = '<stat_trinkets>(\d+)</stat_trinkets>'
+  type = "int"
+
+  [[save.field]]
+  group = "Records"
+  label = "Fewest deaths in a full game"
+  regex = '<bestgamedeaths>(\d+)</bestgamedeaths>'
+  type = "int"
+
+  [[save.field]]
+  group = "Super Gravitron"
+  label = "Record (frames, 30 per second)"
+  regex = '<swnrecord>(\d+)</swnrecord>'
+  type = "int"
+
+  [[save.field]]
+  group = "Super Gravitron"
+  label = "Best rank"
+  regex = '<swnbestrank>(\d+)</swnbestrank>'
+  type = "int"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{documents}/VVVVVV/saves/settings.vvv"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Audio"
+  label = "Music"
+  regex = '<musicvolume>(\d+)</musicvolume>'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Sound"
+  regex = '<soundvolume>(\d+)</soundvolume>'
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  regex = '<fullscreen>([01])</fullscreen>'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  regex = '<vsync>([01])</vsync>'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Display"
+  label = "In-game timer"
+  regex = '<showingametimer>([01])</showingametimer>'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Accessibility"
+  label = "Invincibility"
+  regex = '<invincibility>([01])</invincibility>'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
+
+  [[save.field]]
+  group = "Accessibility"
+  label = "Game speed (30 is normal)"
+  regex = '<slowdown>(\d+)</slowdown>'
+  type = "int"
+
+  [[save.field]]
+  group = "Accessibility"
+  label = "No flashing"
+  regex = '<noflashingmode>([01])</noflashingmode>'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }
