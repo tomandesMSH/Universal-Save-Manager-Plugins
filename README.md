@@ -33,6 +33,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Hacknet | Account saves: faction standing, your PC's password and security |
 | Hades | Profiles, temp saves and the game's backups (snapshots) |
 | Hollow Knight | Save slots, decrypted to JSON |
+| Hue | Cloud save (snapshots) |
 | Idle Gumball Machine | Gold, gum, ascensions, story chapter, settings (Godot text resources) |
 | Idle Slayer | Coins, souls, slayer and divinity points, jewels (XOR-scrambled JSON) |
 | Is This Seat Taken? | Level progress, achievement counters, graphics settings |

@@ -1,0 +1,15 @@
+id = "hue"
+name = "Hue"
+version = "1.0.0"
+description = "Cloud save, for snapshots."
+steam_app_id = 383270
+notes = [
+  "The save is a binary file in Steam Cloud.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{steam_userdata}/*/383270/remote/cloudsave.bin"]

@@ -418,6 +418,19 @@
       ]
     },
     {
+      "id": "hue",
+      "name": "Hue",
+      "version": "1.0.0",
+      "description": "Cloud save, for snapshots.",
+      "steam_app_id": 383270,
+      "min_app_version": null,
+      "file": "plugins/hue.toml",
+      "sha256": "907cf037e3e5f6b595064a502d5ba141e460be112bf7aaffffae15d443bba20b",
+      "paths": [
+        "{steam_userdata}/*/383270/remote/cloudsave.bin"
+      ]
+    },
+    {
       "id": "idle-gumball-machine",
       "name": "Idle Gumball Machine",
       "version": "1.0.0",
