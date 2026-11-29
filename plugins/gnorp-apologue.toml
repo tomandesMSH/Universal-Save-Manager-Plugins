@@ -1,0 +1,233 @@
+id = "gnorp-apologue"
+name = "(the) Gnorp Apologue"
+version = "1.0.0"
+description = "Options (audio, video, autosave) and hat unlocks from options.ron; save slots for snapshots."
+min_app_version = "0.1.2"
+steam_app_id = 1473350
+notes = [
+  "options.ron is Rust RON text; the hats list there holds which hats are unlocked.",
+  "The save slots (save0.gnorp ...) are binary and shown as hex; snapshots and restore work on them.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "options"
+label = "Options and hats"
+paths = ["{appdata}/Gnorp/Apologue/options.ron"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Global"
+  regex = '(?m)^\s+global: (\d+(?:\.\d+)?),\r?$'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Music"
+  regex = '(?m)^\s+music: (\d+(?:\.\d+)?),\r?$'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Sound effects"
+  regex = '(?m)^\s+sfx: (\d+(?:\.\d+)?),\r?$'
+  type = "float"
+
+  [[save.field]]
+  group = "Video"
+  label = "FPS cap"
+  regex = '(?m)^\s+cap: (\d+(?:\.\d+)?),\r?$'
+  type = "float"
+
+  [[save.field]]
+  group = "Video"
+  label = "VSync"
+  regex = '(?m)^\s+vsync: (true|false),\r?$'
+  type = "choice"
+  options = { true = "On", false = "Off" }
+
+  [[save.field]]
+  group = "General"
+  label = "UI scale"
+  regex = '(?m)^\s+scale: (\d+(?:\.\d+)?),\r?$'
+  type = "float"
+
+  [[save.field]]
+  group = "General"
+  label = "Autosave interval (frames)"
+  regex = '(?m)^\s+interval: (\d+),\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Hats"
+  label = "Dented"
+  regex = '(?m)^\s+Dented: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Sunglasses"
+  regex = '(?m)^\s+Sunglasses: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Crown"
+  regex = '(?m)^\s+Crown: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Gnome"
+  regex = '(?m)^\s+Gnome: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Bandana"
+  regex = '(?m)^\s+Bandana: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Snail"
+  regex = '(?m)^\s+Snail: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Bundle"
+  regex = '(?m)^\s+Bundle: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "DroneGnorp"
+  regex = '(?m)^\s+DroneGnorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Allseer"
+  regex = '(?m)^\s+Allseer: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "GnorpDay"
+  regex = '(?m)^\s+GnorpDay: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "RobinHood"
+  regex = '(?m)^\s+RobinHood: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Lei"
+  regex = '(?m)^\s+Lei: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Dorp"
+  regex = '(?m)^\s+Dorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "CyberGnorp"
+  regex = '(?m)^\s+CyberGnorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "RockGnorp"
+  regex = '(?m)^\s+RockGnorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "MugGnorp"
+  regex = '(?m)^\s+MugGnorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Hooded"
+  regex = '(?m)^\s+Hooded: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "TheUnfortunateOne"
+  regex = '(?m)^\s+TheUnfortunateOne: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "FrogGnorp"
+  regex = '(?m)^\s+FrogGnorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "FoxGnorp"
+  regex = '(?m)^\s+FoxGnorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "BunnyGnorp"
+  regex = '(?m)^\s+BunnyGnorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "AnglerGnorp"
+  regex = '(?m)^\s+AnglerGnorp: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Drill"
+  regex = '(?m)^\s+Drill: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+  [[save.field]]
+  group = "Hats"
+  label = "Rain"
+  regex = '(?m)^\s+Rain: (true|false),\r?$'
+  type = "choice"
+  options = { true = "Unlocked", false = "Locked" }
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{appdata}/Gnorp/Apologue/Saves/save*.gnorp"]

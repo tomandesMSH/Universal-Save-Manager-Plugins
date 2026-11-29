@@ -4,6 +4,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 
 | Game | What it handles |
 |---|---|
+| (the) Gnorp Apologue | Options and hat unlocks (RON), save slots for snapshots |
 | BOMMY | Level, XP, unlock coins (Godot encrypted, keyed to the Steam ID), settings |
 | Bots Are Stupid | Audio, campaign progress, display options (base64 key=value) |
 | Brotato | Profile progress, run in progress, settings |
