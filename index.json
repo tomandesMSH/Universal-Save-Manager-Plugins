@@ -175,6 +175,21 @@
       ]
     },
     {
+      "id": "is-this-seat-taken",
+      "name": "Is This Seat Taken?",
+      "version": "1.0.0",
+      "description": "Level progress (scores, perfected, unlocked), achievement counters and graphics settings as JSON.",
+      "steam_app_id": 3035120,
+      "min_app_version": null,
+      "file": "plugins/is-this-seat-taken.toml",
+      "sha256": "2feebc8e6d7ff2d38842c132d3c9618ecb8fb8ee3abd3c144ff39bcffb856449",
+      "paths": [
+        "{locallow}/PotiPoti/Is This Seat Taken/LevelProgress.data",
+        "{locallow}/PotiPoti/Is This Seat Taken/Misc.data",
+        "{locallow}/PotiPoti/Is This Seat Taken/GraphicSettings.save"
+      ]
+    },
+    {
       "id": "jsab",
       "name": "Just Shapes & Beats",
       "version": "1.0.0",
