@@ -702,6 +702,20 @@
       ]
     },
     {
+      "id": "persona-3-portable",
+      "name": "Persona 3 Portable",
+      "version": "1.0.0",
+      "description": "Save slots with their .BINslot companions, for snapshots.",
+      "steam_app_id": 1809700,
+      "min_app_version": null,
+      "file": "plugins/persona-3-portable.toml",
+      "sha256": "b6d57254a8498ef833c59c91af73bf23fddce4a529f2c42140db1346868978bf",
+      "paths": [
+        "{steam_userdata}/*/1809700/remote/P3PSAVE*.BIN",
+        "{steam_userdata}/*/1809700/remote/P3PSAVE*.BINslot"
+      ]
+    },
+    {
       "id": "pikuniku",
       "name": "Pikuniku",
       "version": "1.0.0",
