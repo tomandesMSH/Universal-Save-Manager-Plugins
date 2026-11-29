@@ -116,6 +116,19 @@
       ]
     },
     {
+      "id": "chants-of-sennaar",
+      "name": "Chants of Sennaar",
+      "version": "1.0.0",
+      "description": "Journal (the glyph meanings you wrote), places and the rest of each save slot, with the MD5 check kept valid.",
+      "steam_app_id": 1931770,
+      "min_app_version": "0.1.8",
+      "file": "plugins/chants-of-sennaar.toml",
+      "sha256": "52cc373ef51b755b29d345fa7cb5d99df7e33755381d0b578d287d248f57cf25",
+      "paths": [
+        "{locallow}/Rundisc/Chants Of Sennaar/*/*.cos"
+      ]
+    },
+    {
       "id": "cookie-clicker",
       "name": "Cookie Clicker",
       "version": "1.0.0",
