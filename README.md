@@ -39,7 +39,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Incredicer | Game save and settings (snapshots) |
 | Is This Seat Taken? | Level progress, achievement counters, graphics settings |
 | Just Shapes & Beats | Save data (obfuscated JSON) |
-| Level Devil | Save and backup (snapshots) |
+| Level Devil | Deaths, last played level, achievements, beaten levels, settings (Defold save) |
 | Luck be a Landlord | Run in progress (coins, landlord HP), lifetime stats, settings |
 | Machinarium | Save and backup (snapshots) |
 | Megabonk | Progression, stats, controller config (snapshots) |
