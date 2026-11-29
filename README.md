@@ -37,6 +37,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | One Hand Clapping | Global settings and progress (Easy Save 3 JSON), save slots as text |
 | Overcooked! 2 | Campaign slots and options (AES keyed to the Steam ID, CRC trailer) |
 | Pegfinity | Money, board stats, lifetime stats, settings |
+| Pikuniku | Whole save as JSON for snapshots (BinaryFormatter) |
 | R.E.P.O. | Run saves and cosmetics (Easy Save 3 encrypted), settings |
 | RACCOIN: Coin Pusher Roguelike | Run in progress (tickets, round, points), lifetime stats, settings |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |

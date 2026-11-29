@@ -476,6 +476,19 @@
       ]
     },
     {
+      "id": "pikuniku",
+      "name": "Pikuniku",
+      "version": "1.0.0",
+      "description": "Snapshots of the whole save (settings, slot, inventory, quests, every area), read from BinaryFormatter.",
+      "steam_app_id": 572890,
+      "min_app_version": "0.1.7",
+      "file": "plugins/pikuniku.toml",
+      "sha256": "1c221c43070b717a3a65ae18d5e285b9818e94af9019433910e9156d80c6e1c4",
+      "paths": [
+        "{steam_userdata}/*/572890/remote/PikunikuSaveFile"
+      ]
+    },
+    {
       "id": "repo",
       "name": "R.E.P.O.",
       "version": "1.0.0",

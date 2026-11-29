@@ -1,0 +1,17 @@
+id = "pikuniku"
+name = "Pikuniku"
+version = "1.0.0"
+description = "Snapshots of the whole save (settings, slot, inventory, quests, every area), read from BinaryFormatter."
+min_app_version = "0.1.7"
+steam_app_id = 572890
+notes = [
+  "Pikuniku keeps one BinaryFormatter dictionary; each entry (Settings, Slot, Inventory, Quest, one per area) is another BinaryFormatter file stored as base64 text, so the useful part is snapshots and the JSON view.",
+  "Steam Cloud keeps this file in your userdata folder.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{steam_userdata}/*/572890/remote/PikunikuSaveFile"]
+pipeline = ["nrbf"]
