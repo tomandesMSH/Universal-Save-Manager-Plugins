@@ -113,6 +113,21 @@
       ]
     },
     {
+      "id": "dave-the-diver",
+      "name": "DAVE THE DIVER",
+      "version": "1.0.0",
+      "description": "Gold, Bei, chef flames, research and trust points, dive records; decodes the XOR-scrambled JSON saves.",
+      "steam_app_id": 1868140,
+      "min_app_version": null,
+      "file": "plugins/dave-the-diver.toml",
+      "sha256": "25596b45b107b290663b8d198686fc58b942bd3db58188036c5d8f766f054f69",
+      "paths": [
+        "{locallow}/nexon/DAVE THE DIVER/SteamSData/*/GameSave_*_GD.sav",
+        "{locallow}/nexon/DAVE THE DIVER/SteamSData/*/GameSave_*_UO.sav",
+        "{locallow}/nexon/DAVE THE DIVER/SteamSData/*/GameSave_*_PZ.sav"
+      ]
+    },
+    {
       "id": "deltarune",
       "name": "DELTARUNE",
       "version": "1.1.0",
