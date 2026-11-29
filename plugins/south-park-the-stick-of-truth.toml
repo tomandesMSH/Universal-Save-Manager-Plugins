@@ -1,0 +1,15 @@
+id = "south-park-the-stick-of-truth"
+name = "South Park: The Stick of Truth"
+version = "1.0.0"
+description = "Save slots and checkpoints, for snapshots."
+steam_app_id = 213670
+notes = [
+  "Saves are binary .sav files in Documents/My Games.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves"
+paths = ["{documents}/My Games/South Park - The Stick of Truth/save/*.sav"]
