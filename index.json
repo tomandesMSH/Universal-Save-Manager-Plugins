@@ -559,6 +559,19 @@
       ]
     },
     {
+      "id": "mewgenics",
+      "name": "Mewgenics",
+      "version": "1.0.0",
+      "description": "Campaign saves per Steam account, for snapshots.",
+      "steam_app_id": 686060,
+      "min_app_version": null,
+      "file": "plugins/mewgenics.toml",
+      "sha256": "899260b5f284938d07dcfc7b577fa51faef119d458f83a967b0369dde4fe0309",
+      "paths": [
+        "{appdata}/Glaiel Games/Mewgenics/*/saves/*.sav"
+      ]
+    },
+    {
       "id": "mini-metro",
       "name": "Mini Metro",
       "version": "1.0.0",

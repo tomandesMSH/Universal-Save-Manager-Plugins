@@ -43,6 +43,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Luck be a Landlord | Run in progress (coins, landlord HP), lifetime stats, settings |
 | Machinarium | Save and backup (snapshots) |
 | Megabonk | Progression, stats, controller config (snapshots) |
+| Mewgenics | Campaign saves per account (snapshots) |
 | Mini Metro | Profile and display settings |
 | Monument Valley | Chapter progress flags (text view) |
 | MyVoiceZoo | Gold, camps, areas, costumes, settings (XOR-scrambled JSON) |
