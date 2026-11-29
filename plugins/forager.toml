@@ -1,0 +1,15 @@
+id = "forager"
+name = "Forager"
+version = "1.0.0"
+description = "Save slots (data and every zone), for snapshots."
+steam_app_id = 751780
+notes = [
+  "Saves are compressed .cin containers, one saveDataN folder per slot.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{localappdata}/Forager/saveData*/Data.cin", "{localappdata}/Forager/saveData*/Zones/*.cin"]

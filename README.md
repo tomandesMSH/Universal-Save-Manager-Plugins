@@ -27,6 +27,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Emily is Away Too | Name, screen name, icon, colors, chapter progress, settings |
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
 | Fish to Dish: Idle Sushi | Money, cook level and XP (block XOR scrambled JSON) |
+| Forager | Save slots and zones (snapshots) |
 | Gamblers Table | Money (kept as text), table, helpers, options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Hacknet | Account saves: faction standing, your PC's password and security |
