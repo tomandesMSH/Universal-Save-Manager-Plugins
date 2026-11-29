@@ -264,6 +264,24 @@
       ]
     },
     {
+      "id": "raccoin",
+      "name": "RACCOIN: Coin Pusher Roguelike",
+      "version": "1.0.0",
+      "description": "Run in progress (tickets, round, coins), lifetime stats and settings as JSON.",
+      "steam_app_id": 3784030,
+      "min_app_version": null,
+      "file": "plugins/raccoin.toml",
+      "sha256": "160fed6699c84fb4ead81bc0a3f093e136ed465f5e2ae8cae77684c900f247e3",
+      "paths": [
+        "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/gameplayData_*.json",
+        "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/gameplayData_*.json.bak",
+        "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/gameplayStats_*.json",
+        "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/gameplayStats_*.json.bak",
+        "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/commonData.json",
+        "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/commonData.json.bak"
+      ]
+    },
+    {
       "id": "rift-of-the-necrodancer",
       "name": "Rift of the NecroDancer",
       "version": "1.0.0",

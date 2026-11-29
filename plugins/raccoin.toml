@@ -1,0 +1,165 @@
+id = "raccoin"
+name = "RACCOIN: Coin Pusher Roguelike"
+version = "1.0.0"
+description = "Run in progress (tickets, round, coins), lifetime stats and settings as JSON."
+steam_app_id = 3784030
+notes = [
+  "Each Steam account has its own folder; profile 0 is the first profile.",
+  "Big scores are stored as mantissa and exponent (7.3 and 3 mean 7300).",
+  "The game keeps a .bak copy of each file; restore puts back both.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "run"
+label = "Run in progress"
+paths = [
+  "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/gameplayData_*.json",
+  "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/gameplayData_*.json.bak",
+]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Run"
+  label = "Tickets"
+  path = "curTicket"
+  type = "int"
+
+  [[save.field]]
+  group = "Run"
+  label = "Coins"
+  path = "curCoin"
+  type = "int"
+
+  [[save.field]]
+  group = "Run"
+  label = "Round"
+  path = "curRound"
+  type = "int"
+
+  [[save.field]]
+  group = "Run"
+  label = "Shop rerolls this round"
+  path = "shopRerollCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Run"
+  label = "Points (mantissa)"
+  path = "curPt.mantissa"
+  type = "float"
+
+  [[save.field]]
+  group = "Run"
+  label = "Points (exponent)"
+  path = "curPt.exponent"
+  type = "int"
+
+  [[save.field]]
+  group = "Run"
+  label = "Target points (mantissa)"
+  path = "targetPt.mantissa"
+  type = "float"
+
+  [[save.field]]
+  group = "Run"
+  label = "Target points (exponent)"
+  path = "targetPt.exponent"
+  type = "int"
+
+[[save]]
+id = "stats"
+label = "Lifetime stats"
+paths = [
+  "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/gameplayStats_*.json",
+  "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/gameplayStats_*.json.bak",
+]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  label = "Highest round"
+  path = "highestRound"
+  type = "int"
+
+  [[save.field]]
+  label = "Best combo"
+  path = "bestCombo"
+  type = "int"
+
+  [[save.field]]
+  label = "Tickets spent"
+  path = "spendTicket"
+  type = "int"
+
+  [[save.field]]
+  label = "Coins settled"
+  path = "settleCoinNum"
+  type = "int"
+
+  [[save.field]]
+  label = "Lucky wheel spins"
+  path = "luckyWheelCount"
+  type = "int"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = [
+  "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/commonData.json",
+  "{locallow}/DoraccoonGames/RACCOIN/SaveData/*/commonData.json.bak",
+]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Main"
+  path = "settingData.mainVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Music"
+  path = "settingData.musicVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Coins"
+  path = "settingData.coinVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio (0 to 100)"
+  label = "Effects"
+  path = "settingData.effectVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Pixelization level"
+  path = "settingData.pixelizationLevel"
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "VSync"
+  path = "settingData.needVSync"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Frame rate limit"
+  path = "settingData.targetFrameRate"
+  type = "int"
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Simplified physics"
+  path = "settingData.simplifiedPhysics"
+  type = "bool"
+
+  [[save.field]]
+  group = "Gameplay"
+  label = "Auto round end"
+  path = "settingData.autoRoundEnd"
+  type = "bool"

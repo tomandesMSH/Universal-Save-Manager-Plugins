@@ -22,6 +22,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Nodebuster | Currencies, level, prestige, unlocks, kill stats, options |
 | Nubby's Number Factory | Run in progress (money, lives, round), progression, high score, settings |
 | Pegfinity | Money, board stats, lifetime stats, settings |
+| RACCOIN: Coin Pusher Roguelike | Run in progress (tickets, round, points), lifetime stats, settings |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
 | Risk of Rain 2 | User profiles (name, lunar coins) as XML, game config |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
