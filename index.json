@@ -385,6 +385,26 @@
       ]
     },
     {
+      "id": "hades",
+      "name": "Hades",
+      "version": "1.0.0",
+      "description": "Profiles, their temp saves and the game's own .bak rotations, for snapshots.",
+      "steam_app_id": 1145360,
+      "min_app_version": null,
+      "file": "plugins/hades.toml",
+      "sha256": "07b0354b432d1df23ab1eb018237772c999350e898d19d2349c07e968b64b794",
+      "paths": [
+        "{documents}/Saved Games/Hades/Profile*.sav",
+        "{documents}/Saved Games/Hades/Profile*.sjson",
+        "{documents}/Saved Games/Hades/Profile*.ctrls",
+        "{documents}/Saved Games/Hades/activeProfile",
+        "{documents}/Saved Games/Hades/Profile*.sav.bak*",
+        "{documents}/Saved Games/Hades/Profile*.sjson.bak",
+        "{documents}/Saved Games/Hades/Profile*.ctrls.bak",
+        "{documents}/Saved Games/Hades/activeProfile.bak"
+      ]
+    },
+    {
       "id": "hollow-knight",
       "name": "Hollow Knight",
       "version": "1.0.0",
