@@ -805,6 +805,19 @@
       ]
     },
     {
+      "id": "rayman-legends",
+      "name": "Rayman Legends",
+      "version": "1.0.0",
+      "description": "Save slots per profile, for snapshots.",
+      "steam_app_id": 242550,
+      "min_app_version": null,
+      "file": "plugins/rayman-legends.toml",
+      "sha256": "96524271e4ed8bffed45920f104ca0a186500f6dd16940b6595c00dea0ea734d",
+      "paths": [
+        "{documents}/Rayman Legends/*/RaymanSave_*"
+      ]
+    },
+    {
       "id": "rift-of-the-necrodancer",
       "name": "Rift of the NecroDancer",
       "version": "1.0.0",
