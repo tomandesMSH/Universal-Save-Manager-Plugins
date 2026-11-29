@@ -1,0 +1,16 @@
+id = "rusty-lake-hotel"
+name = "Rusty Lake Hotel"
+version = "1.0.0"
+description = "Guest progress, stars per guest, puzzle state and inventory. Flash AMF3 save shown as JSON."
+min_app_version = "0.1.5"
+notes = [
+  "The save is one Flash (AMF3) object; the app shows it as JSON and writes it back in the same format.",
+  "Rusty Lake stores puzzle state as nested lists of numbers per room; snapshots are the safe way to go back to a point in the story.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{documents}/Rusty Lake/Hotel/saveGame.sav"]
+pipeline = ["amf3"]
