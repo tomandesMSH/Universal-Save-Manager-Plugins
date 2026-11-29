@@ -1,0 +1,20 @@
+id = "need-for-speed-heat"
+name = "Need for Speed Heat"
+version = "1.0.0"
+description = "Career save and profile options, for snapshots."
+steam_app_id = 1222680
+notes = [
+  "NFS Heat has online features; snapshots are for your own offline backups, editing isn't offered.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "career"
+label = "Career"
+paths = ["{documents}/Need for Speed Heat/SaveGame/savegame/*"]
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{documents}/Need for Speed Heat/settings/PROFILEOPTIONS*"]
