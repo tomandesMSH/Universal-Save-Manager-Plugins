@@ -1,0 +1,93 @@
+id = "buckshot-roulette"
+name = "Buckshot Roulette"
+version = "1.0.0"
+description = "Double or Nothing stats (cash, rounds, shots) and options, decoded from Godot's binary format."
+min_app_version = "0.1.4"
+notes = [
+  "The files are Godot binary variants; the app shows them as JSON and writes them back in the same format.",
+  "Key bindings are stored as Godot objects in text form; leave them alone unless you know the format.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "stats"
+label = "Stats"
+paths = ["{appdata}/Godot/app_userdata/Buckshot Roulette/buckshotroulette_playerstats.shell"]
+pipeline = [{ codec = "godot_variant", version = 4, length_prefix = true }]
+
+  [[save.field]]
+  label = "Total cash"
+  path = "total_cash"
+  type = "float"
+
+  [[save.field]]
+  label = "Rounds beaten"
+  path = "rounds_beat"
+  type = "int"
+
+  [[save.field]]
+  label = "Shots fired"
+  path = "shots_fired"
+  type = "int"
+
+  [[save.field]]
+  label = "Shells ejected"
+  path = "shells_ejected"
+  type = "int"
+
+  [[save.field]]
+  label = "Doors kicked"
+  path = "doors_kicked"
+  type = "int"
+
+  [[save.field]]
+  label = "Cigarettes smoked"
+  path = "cigs_smoked"
+  type = "int"
+
+  [[save.field]]
+  label = "Beer drunk (ml)"
+  path = "ml_drank"
+  type = "int"
+
+[[save]]
+id = "options"
+label = "Options"
+paths = ["{appdata}/Godot/app_userdata/Buckshot Roulette/buckshotroulette_options_*.shell"]
+pipeline = [{ codec = "godot_variant", version = 4, length_prefix = true }]
+
+  [[save.field]]
+  label = "Volume (0 to 1)"
+  path = "setting_volume"
+  type = "float"
+
+  [[save.field]]
+  label = "Windowed"
+  path = "setting_windowed"
+  type = "bool"
+
+  [[save.field]]
+  label = "Music"
+  path = "setting_music_enabled"
+  type = "bool"
+
+  [[save.field]]
+  label = "Colorblind mode"
+  path = "setting_colorblind"
+  type = "bool"
+
+  [[save.field]]
+  label = "Greyscale on death"
+  path = "setting_greyscale_death"
+  type = "bool"
+
+  [[save.field]]
+  label = "Controller"
+  path = "setting_controllerEnabled"
+  type = "bool"
+
+[[save]]
+id = "pills"
+label = "Pills"
+paths = ["{appdata}/Godot/app_userdata/Buckshot Roulette/buckshotroulette_pills.shell"]
+pipeline = [{ codec = "godot_variant", version = 4, length_prefix = true }]
