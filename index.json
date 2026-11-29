@@ -453,6 +453,22 @@
       ]
     },
     {
+      "id": "vvvvvv",
+      "name": "VVVVVV",
+      "version": "1.0.0",
+      "description": "Teleporter and quick saves (trinkets, deaths, flips, time), records and settings, as XML.",
+      "steam_app_id": 70300,
+      "min_app_version": "0.1.2",
+      "file": "plugins/vvvvvv.toml",
+      "sha256": "eef963b78b96c432d407a6ea744d3a8b44ba4831971dab3adf595501f3aab135",
+      "paths": [
+        "{documents}/VVVVVV/saves/tsave.vvv",
+        "{documents}/VVVVVV/saves/qsave.vvv",
+        "{documents}/VVVVVV/saves/unlock.vvv",
+        "{documents}/VVVVVV/saves/settings.vvv"
+      ]
+    },
+    {
       "id": "webfishing",
       "name": "WEBFISHING",
       "version": "1.0.0",
