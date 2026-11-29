@@ -1,0 +1,15 @@
+id = "rayman-legends"
+name = "Rayman Legends"
+version = "1.0.0"
+description = "Save slots per profile, for snapshots."
+steam_app_id = 242550
+notes = [
+  "Saves are binary RaymanSave_N files, one folder per profile name.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves"
+paths = ["{documents}/Rayman Legends/*/RaymanSave_*"]
