@@ -331,12 +331,12 @@
     {
       "id": "forager",
       "name": "Forager",
-      "version": "1.0.0",
-      "description": "Save slots (data and every zone), for snapshots.",
+      "version": "2.0.0",
+      "description": "Coins, bank, level, skill points, health, energy, XP, feats and unlocks per save slot, plus every zone, decoded from .cin files.",
       "steam_app_id": 751780,
-      "min_app_version": null,
+      "min_app_version": "0.1.11",
       "file": "plugins/forager.toml",
-      "sha256": "5eff5d1fd928101b17c247b976a0265d26bb11ad7eec9cba5a426475eaaeea03",
+      "sha256": "1cd5a49f30b3beb5d003eb9ad2d20d15c5a626bd3b09966fa194833365a2d194",
       "paths": [
         "{localappdata}/Forager/saveData*/Data.cin",
         "{localappdata}/Forager/saveData*/Zones/*.cin"
