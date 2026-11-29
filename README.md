@@ -20,6 +20,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Cuphead | All three save slots |
 | DAVE THE DIVER | Gold, Bei, chef flames, points, dive records (XOR-scrambled JSON) |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
+| Detroit: Become Human | Chapter saves, checkpoints, options (snapshots) |
 | Donut County | Story progress, Trashopedia, counters, preferences (XML) |
 | Dungeons & Degenerate Gamblers | Run in progress (chips, HP), meta progression, settings with unlock_all (Godot encrypted) |
 | Emily is Away <3 | Settings, story flags, chapter chats (JSON) |
