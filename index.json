@@ -500,6 +500,20 @@
       ]
     },
     {
+      "id": "level-devil",
+      "name": "Level Devil",
+      "version": "1.0.0",
+      "description": "Save and its backup, for snapshots.",
+      "steam_app_id": 3242750,
+      "min_app_version": null,
+      "file": "plugins/level-devil.toml",
+      "sha256": "4627738a6e8c99c55ec8b5ce0132a9c100e6d584154d0a1d18147f00763b07f5",
+      "paths": [
+        "{appdata}/leveldevil/save",
+        "{appdata}/leveldevil/savebackup"
+      ]
+    },
+    {
       "id": "luck-be-a-landlord",
       "name": "Luck be a Landlord",
       "version": "1.0.0",
