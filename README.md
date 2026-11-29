@@ -21,6 +21,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
 | Donut County | Story progress, Trashopedia, counters, preferences (XML) |
 | Dungeons & Degenerate Gamblers | Run in progress (chips, HP), meta progression, settings with unlock_all (Godot encrypted) |
+| Emily is Away <3 | Settings, story flags, chapter chats (JSON) |
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
 | Fish to Dish: Idle Sushi | Money, cook level and XP (block XOR scrambled JSON) |
 | Gamblers Table | Money (kept as text), table, helpers, options |

@@ -247,6 +247,20 @@
       ]
     },
     {
+      "id": "emily-is-away-3",
+      "name": "Emily is Away <3",
+      "version": "1.0.0",
+      "description": "Settings and story flags from Player.json, plus each save slot's chapter chats as JSON.",
+      "steam_app_id": 978460,
+      "min_app_version": null,
+      "file": "plugins/emily-is-away-3.toml",
+      "sha256": "d203365df86b23f04283b022029ed8e4b2c25a36ba7e8b709111f5abd5d28499",
+      "paths": [
+        "{locallow}/KyleSeeley/Facenook - Welcome to Facenook/Player.json",
+        "{locallow}/KyleSeeley/Facenook - Welcome to Facenook/Slot*Chapter*.json"
+      ]
+    },
+    {
       "id": "enter-the-gungeon",
       "name": "Enter the Gungeon",
       "version": "1.0.0",
