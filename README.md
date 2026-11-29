@@ -50,6 +50,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | Super Glitter Rush | Best and total chain, defeats, stage, options |
 | The Binding of Isaac: Rebirth | Repentance and Repentance+ progress files, checksum kept valid |
+| The Forest | World save snapshots, slot stats (BinaryFormatter) |
 | Trashy Cashy | Coins, materials, settings |
 | Turnip Boy Commits Tax Evasion | Hearts, tickets, keys, speedrun timer, equipped hat (BinaryFormatter) |
 | ULTRAKILL | Money, weapon variants, level ranks, difficulty progress, Cyber Grind (BinaryFormatter) |

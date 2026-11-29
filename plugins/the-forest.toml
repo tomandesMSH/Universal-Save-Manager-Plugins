@@ -1,0 +1,106 @@
+id = "the-forest"
+name = "The Forest"
+version = "1.0.0"
+description = "Snapshots of single and multiplayer world saves, and the slot stats (day, trees cut, kills, food) from BinaryFormatter."
+min_app_version = "0.1.7"
+steam_app_id = 242760
+notes = [
+  "The game keeps each slot in LocalLow/SKS/TheForest/<account>/<mode>/SlotN and a Steam Cloud copy in userdata/<account>/242760/remote; both are snapshotted together so a restore puts back a matching pair.",
+  "__RESUME__ is the world itself (Unity Serializer data) and is snapshot-only; *prev files are the game's own previous copies.",
+  "The stats in info are what the load screen shows; the world keeps its own copy.",
+  "Close the game before restoring, and keep in mind Steam Cloud may sync an older copy back if it is newer on another PC.",
+]
+
+[[save]]
+id = "worlds"
+label = "World saves"
+paths = [
+  "{locallow}/SKS/TheForest/*/*/Slot*/__RESUME__",
+  "{locallow}/SKS/TheForest/*/*/Slot*/__RESUME__prev",
+  "{locallow}/SKS/TheForest/*/*/Slot*/difficulty",
+  "{locallow}/SKS/TheForest/*/*/Slot*/guid",
+  "{steam_userdata}/*/242760/remote/*_Slot*___RESUME__",
+  "{steam_userdata}/*/242760/remote/*_Slot*_difficulty",
+  "{steam_userdata}/*/242760/remote/*_Slot*_guid",
+]
+
+[[save]]
+id = "stats"
+label = "Slot stats"
+paths = [
+  "{locallow}/SKS/TheForest/*/*/Slot*/info",
+  "{steam_userdata}/*/242760/remote/*_Slot*_info",
+]
+pipeline = ["nrbf"]
+
+  [[save.field]]
+  group = "Survival"
+  label = "Day"
+  path = "records.1.members._day"
+  type = "int"
+
+  [[save.field]]
+  group = "Survival"
+  label = "Trees cut down"
+  path = "records.1.members._treeCutDown"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Enemies killed"
+  path = "records.1.members._enemiesKilled"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Deer"
+  path = "records.1.members._deerKilled"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Rabbits"
+  path = "records.1.members._rabbitKilled"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Lizards"
+  path = "records.1.members._lizardKilled"
+  type = "int"
+
+  [[save.field]]
+  group = "Kills"
+  label = "Raccoons"
+  path = "records.1.members._raccoonKilled"
+  type = "int"
+
+  [[save.field]]
+  group = "Food"
+  label = "Cooked"
+  path = "records.1.members._cookedFood"
+  type = "int"
+
+  [[save.field]]
+  group = "Food"
+  label = "Burnt"
+  path = "records.1.members._burntFood"
+  type = "int"
+
+  [[save.field]]
+  group = "Food"
+  label = "Edible items used"
+  path = "records.1.members._edibleItemsUsed"
+  type = "int"
+
+  [[save.field]]
+  group = "Building"
+  label = "Structures built"
+  path = "records.1.members._builtStructures"
+  type = "int"
+
+  [[save.field]]
+  group = "Crafting"
+  label = "Items crafted"
+  path = "records.1.members._itemsCrafted"
+  type = "int"
