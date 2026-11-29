@@ -1,0 +1,48 @@
+id = "turnip-boy-commits-tax-evasion"
+name = "Turnip Boy Commits Tax Evasion"
+version = "1.0.0"
+description = "Hearts, tickets, keys, speedrun timer and the equipped hat, from the BinaryFormatter save."
+min_app_version = "0.1.7"
+steam_app_id = 1205450
+notes = [
+  "The save is .NET BinaryFormatter data: lists of named bools, ints, floats and strings. Fields find their entry by name, so they stay right as the game adds more.",
+  "Unlocked hats and items are the inventory_items_* entries in the text view.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{locallow}/Snoozy Kazoo/Turnip Boy Commits Tax Evasion/save.dat"]
+pipeline = ["nrbf"]
+
+  [[save.field]]
+  group = "Inventory"
+  label = "Hearts"
+  path = "records[members.name.$str=inventory_hearts].members.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory"
+  label = "Tickets"
+  path = "records[members.name.$str=inventory_tickets].members.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Inventory"
+  label = "Keys"
+  path = "records[members.name.$str=inventory_keys].members.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Speedrun"
+  label = "Timer (seconds)"
+  path = "records[members.name.$str=speedrun_timer].members.value"
+  type = "float"
+
+  [[save.field]]
+  group = "Hats"
+  label = "Equipped hat"
+  path = "records[members.name.$str=inventory_items_hat_equipped].members.value.$str"
+  type = "string"
+  warning = "An id like hat_crown; use one you own (see inventory_items_hat_* in the text view)."

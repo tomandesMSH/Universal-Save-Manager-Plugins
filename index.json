@@ -622,6 +622,19 @@
       ]
     },
     {
+      "id": "turnip-boy-commits-tax-evasion",
+      "name": "Turnip Boy Commits Tax Evasion",
+      "version": "1.0.0",
+      "description": "Hearts, tickets, keys, speedrun timer and the equipped hat, from the BinaryFormatter save.",
+      "steam_app_id": 1205450,
+      "min_app_version": "0.1.7",
+      "file": "plugins/turnip-boy-commits-tax-evasion.toml",
+      "sha256": "6dc18285ae8b877f5add2fd606b976db485c4ff146009aa010beb1d0ceef8887",
+      "paths": [
+        "{locallow}/Snoozy Kazoo/Turnip Boy Commits Tax Evasion/save.dat"
+      ]
+    },
+    {
       "id": "ultrakill",
       "name": "ULTRAKILL",
       "version": "1.0.0",
