@@ -1,0 +1,62 @@
+id = "buster-jam-demo"
+name = "Buster JAM! Demo"
+version = "1.0.0"
+description = "Campaign progress (coins, cutscenes, puzzles, save point) as JSON, settings, and the profile data for snapshots."
+min_app_version = "0.1.2"
+steam_app_id = 3858070
+notes = [
+  "campaign.sav is plain JSON. data.dat (profile picture, endless high score) carries a salted hash, so it is snapshot-only.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "campaign"
+label = "Campaign"
+paths = ["{localappdata}/Buster_Jam_Demo/campaign.sav"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  label = "Coins"
+  path = "coins"
+  type = "float"
+
+  [[save.field]]
+  label = "Save point"
+  path = "save_block"
+  type = "string"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{localappdata}/Buster_Jam_Demo/settings.ini"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Master"
+  regex = '(?m)^Master="(\d+\.\d+)"\r?$'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Music"
+  regex = '(?m)^BGM="(\d+\.\d+)"\r?$'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Sound effects"
+  regex = '(?m)^SFX="(\d+\.\d+)"\r?$'
+  type = "float"
+
+  [[save.field]]
+  group = "Video"
+  label = "Fullscreen"
+  regex = '(?m)^Fullscreen="(\d\.\d+)"\r?$'
+  type = "choice"
+  options = { "0.000000" = "Off", "1.000000" = "On" }
+
+[[save]]
+id = "profile"
+label = "Profile data"
+paths = ["{localappdata}/Buster_Jam_Demo/data.dat"]
