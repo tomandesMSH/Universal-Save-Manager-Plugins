@@ -551,6 +551,19 @@
       ]
     },
     {
+      "id": "underground-blossom",
+      "name": "Underground Blossom",
+      "version": "1.0.0",
+      "description": "Puzzle state per station, inventory, progress flags and achievements. Flash AMF3 save shown as JSON.",
+      "steam_app_id": 2291850,
+      "min_app_version": "0.1.5",
+      "file": "plugins/underground-blossom.toml",
+      "sha256": "e1d093172569919ea2e6729768a8dbc8cafa2bc28b0cd5c63c062f8305af837e",
+      "paths": [
+        "{documents}/Rusty Lake/UndergroundBlossom/saveGame.sav"
+      ]
+    },
+    {
       "id": "undertale",
       "name": "UNDERTALE",
       "version": "1.1.0",
