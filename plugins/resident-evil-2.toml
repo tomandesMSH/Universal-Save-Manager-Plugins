@@ -1,0 +1,15 @@
+id = "resident-evil-2"
+name = "RESIDENT EVIL 2"
+version = "1.0.0"
+description = "Save slots and system data, for snapshots."
+steam_app_id = 883710
+notes = [
+  "Saves are in Steam Cloud (win64_save); they are encrypted and tied to your account.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves"
+paths = ["{steam_userdata}/*/883710/remote/win64_save/*.bin"]

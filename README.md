@@ -61,6 +61,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | R.E.P.O. | Run saves and cosmetics (Easy Save 3 encrypted), settings |
 | RACCOIN: Coin Pusher Roguelike | Run in progress (tickets, round, points), lifetime stats, settings |
 | Rayman Legends | Save slots per profile (snapshots) |
+| RESIDENT EVIL 2 | Save slots and system data (snapshots) |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
 | Risk of Rain 2 | User profiles (name, lunar coins) as XML, game config |
 | Rusty Lake Hotel | Puzzle state and inventory (Flash AMF3 as JSON) |
