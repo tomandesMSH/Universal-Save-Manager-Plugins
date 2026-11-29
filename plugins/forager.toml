@@ -1,15 +1,96 @@
 id = "forager"
 name = "Forager"
-version = "1.0.0"
-description = "Save slots (data and every zone), for snapshots."
+version = "2.0.0"
+description = "Coins, bank, level, skill points, health, energy, XP, feats and unlocks per save slot, plus every zone, decoded from .cin files."
+min_app_version = "0.1.11"
 steam_app_id = 751780
 notes = [
-  "Saves are compressed .cin containers, one saveDataN folder per slot.",
-  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
-  "Close the game before restoring.",
+  "Each slot is a saveDataN folder: Data.cin holds the game and the player, Zones/*.cin each island's objects. The app decodes the .cin chunks to JSON and writes them back the same way.",
+  "In the JSON, chunks hold KEY (names and types), INFO (versions), GLO (game), CHA (player), and ZONE or DAT (the world). Arrays are {type, items}; unlock lists are strings of 0 and 1.",
+  "Coins and BankCoins are stored as text; keep them numbers.",
+  "Close the game before editing or restoring.",
 ]
 
 [[save]]
 id = "slots"
 label = "Save slots"
-paths = ["{localappdata}/Forager/saveData*/Data.cin", "{localappdata}/Forager/saveData*/Zones/*.cin"]
+paths = ["{localappdata}/Forager/saveData*/Data.cin"]
+pipeline = ["forager_cin"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Coins"
+  path = "chunks.2.data.Coins"
+  type = "string"
+
+  [[save.field]]
+  group = "Money"
+  label = "Bank coins"
+  path = "chunks.2.data.BankCoins"
+  type = "string"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Level"
+  path = "chunks.2.data.PlayerLevel"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Unspent skill points"
+  path = "chunks.2.data.PlayerPoints"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Deaths"
+  path = "chunks.2.data.DeathCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Chests opened"
+  path = "chunks.2.data.ChestsOpened"
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "Health"
+  path = "chunks.3.data.HP"
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "Max health"
+  path = "chunks.3.data.MaxHP"
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "Energy"
+  path = "chunks.3.data.Energy"
+  type = "float"
+
+  [[save.field]]
+  group = "Player"
+  label = "Max energy"
+  path = "chunks.3.data.MaxEnergy"
+  type = "float"
+
+  [[save.field]]
+  group = "Player"
+  label = "Experience"
+  path = "chunks.3.data.Experience"
+  type = "float"
+
+  [[save.field]]
+  group = "Player"
+  label = "Inventory size"
+  path = "chunks.3.data.InventorySize"
+  type = "int"
+
+[[save]]
+id = "zones"
+label = "Zones"
+paths = ["{localappdata}/Forager/saveData*/Zones/*.cin"]
+pipeline = ["forager_cin"]

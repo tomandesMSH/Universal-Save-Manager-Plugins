@@ -27,7 +27,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Emily is Away Too | Name, screen name, icon, colors, chapter progress, settings |
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
 | Fish to Dish: Idle Sushi | Money, cook level and XP (block XOR scrambled JSON) |
-| Forager | Save slots and zones (snapshots) |
+| Forager | Coins, bank, level, skill points, health, energy, XP per slot, and every zone, decoded from .cin files |
 | Gamblers Table | Money (kept as text), table, helpers, options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Hacknet | Account saves: faction standing, your PC's password and security |
@@ -169,6 +169,8 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `hash_prefix` | text → text | header starting with the hex hash of the data after `separator`; `hash = "md5"` (or sha1, sha256), `uppercase = true`, `ascii` hashes like .NET Encoding.ASCII; app 0.1.8 |
 | `pse_savegame` | bytes → bytes | "PSE savegame" container (Polda 7): header with sizes, zlib, XOR 0x6A; sizes rewritten on save; app 0.1.10 |
 | `pse_entries` | bytes → json | the `[size][name ][value]` entries inside it; single varints as numbers, other values as `{"$hex"}`; app 0.1.10 |
+| `forager_cin` | bytes → json | Forager `.cin`: chunk container, key table and typed records; arrays as `{type, items}`, bitsets as strings of 0 and 1; app 0.1.11 |
+| `defold_table` | bytes → json | Defold `sys.save` Lua table ("HDTB"); integer keys as `#n`; app 0.1.12 |
 | `nrbf` | bytes → json | .NET BinaryFormatter (Unity `BinaryFormatter.Serialize`), shown record by record; fields use paths like `records.1.members.money`; app 0.1.7 |
 
 Passwords may contain `{folder}` (the name of the folder holding the save; Overcooked 2 keys its saves to the Steam ID folder) and, from app 0.1.6, `{file_digits}` (the last run of digits in the file name). Either can XOR a number first: `{file_digits^2025}`.

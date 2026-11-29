@@ -23,7 +23,7 @@ VERSION = re.compile(r"^\d+(\.\d+){0,3}$")
 CODECS = {
     "utf8", "latin1", "json", "lines", "dotnet_string", "jsab_json", "base64",
     "zlib", "gzip", "xor", "aes_ecb", "skip", "struct", "godot_variant",
-    "godot_encrypted", "es3", "amf3", "dotnet_aes", "crc32", "hash_prefix", "pse_savegame", "pse_entries", "nrbf",
+    "godot_encrypted", "es3", "amf3", "dotnet_aes", "crc32", "hash_prefix", "pse_savegame", "pse_entries", "forager_cin", "defold_table", "nrbf",
 }
 FIELD_TYPES = {"int", "float", "bool", "string", "json", "choice"}
 PLACEHOLDERS = {
