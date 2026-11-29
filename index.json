@@ -261,6 +261,19 @@
       ]
     },
     {
+      "id": "emily-is-away-too",
+      "name": "Emily is Away Too",
+      "version": "1.0.0",
+      "description": "Your name and screen name, chat icon and colors, chapter progress and settings from the PlayerPrefs-style save.",
+      "steam_app_id": 523780,
+      "min_app_version": "0.1.2",
+      "file": "plugins/emily-is-away-too.toml",
+      "sha256": "3f9a6f86359f74527490c5b6f1a4a1104d70dba7452e664088a5d2136a923367",
+      "paths": [
+        "{locallow}/KyleSeeley/Emily Is Away Too/savefile.txt"
+      ]
+    },
+    {
       "id": "enter-the-gungeon",
       "name": "Enter the Gungeon",
       "version": "1.0.0",
