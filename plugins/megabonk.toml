@@ -1,0 +1,20 @@
+id = "megabonk"
+name = "Megabonk"
+version = "1.0.0"
+description = "Progression and stats (and their .bak copies), for snapshots."
+steam_app_id = 3405340
+notes = [
+  "progression.json and stats.json are encrypted despite the name; controller_config.json is plain JSON.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "progress"
+label = "Progression and stats"
+paths = ["{locallow}/Ved/Megabonk/Saves/CloudDir/*/progression.json", "{locallow}/Ved/Megabonk/Saves/CloudDir/*/progression.json.bak", "{locallow}/Ved/Megabonk/Saves/CloudDir/*/stats.json", "{locallow}/Ved/Megabonk/Saves/CloudDir/*/stats.json.bak"]
+
+[[save]]
+id = "controls"
+label = "Controller config"
+paths = ["{locallow}/Ved/Megabonk/Saves/CloudDir/*/controller_config.json"]
