@@ -137,6 +137,19 @@
       ]
     },
     {
+      "id": "fish-to-dish",
+      "name": "Fish to Dish: Idle Sushi",
+      "version": "1.0.0",
+      "description": "Money, cooking level, bait and caught fish; decodes the XOR-scrambled JSON save.",
+      "steam_app_id": 3399960,
+      "min_app_version": "0.1.5",
+      "file": "plugins/fish-to-dish.toml",
+      "sha256": "0c21db2b2e8cc4836ebc294ba660b8c39a4892a83606e67b3aff63451c668881",
+      "paths": [
+        "{steam_userdata}/*/3399960/remote/Gamer.bytes"
+      ]
+    },
+    {
       "id": "gamblers-table",
       "name": "Gamblers Table",
       "version": "1.0.0",
