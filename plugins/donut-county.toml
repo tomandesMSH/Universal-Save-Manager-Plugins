@@ -1,0 +1,78 @@
+id = "donut-county"
+name = "Donut County"
+version = "1.0.0"
+description = "Story progress, Trashopedia and achievement counters, plus preferences, as XML."
+min_app_version = "0.1.2"
+notes = [
+  "Each Steam account has its own folder under LocalLow/Annapurna Interactive/Donut County.",
+  "The rest of the achievement counters are in the text view; 1 usually means done.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "savegame"
+label = "Save"
+paths = ["{locallow}/Annapurna Interactive/Donut County/*/savegame.sav"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Progress"
+  label = "Current delivery"
+  regex = '<current_delivery_index>(\d+)</current_delivery_index>'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Game complete"
+  regex = '<game_complete>([01])</game_complete>'
+  type = "choice"
+  options = { 0 = "No", 1 = "Yes" }
+
+  [[save.field]]
+  group = "Progress"
+  label = "Trashopedia entries"
+  regex = '<trashopedia_index>(\d+)</trashopedia_index>'
+  type = "int"
+
+  [[save.field]]
+  group = "Counters"
+  label = "Quacks"
+  regex = '<QUACK_100_TIMES>(\d+)</QUACK_100_TIMES>'
+  type = "int"
+
+  [[save.field]]
+  group = "Counters"
+  label = "Eggs broken"
+  regex = '<BREAK_EGGS>(\d+)</BREAK_EGGS>'
+  type = "int"
+
+[[save]]
+id = "preferences"
+label = "Preferences"
+paths = ["{locallow}/Annapurna Interactive/Donut County/*/preferences.pref"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Sound effects"
+  regex = '<audio_sfx_level>(\d+(?:\.\d+)?)</audio_sfx_level>'
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Music"
+  regex = '<audio_music_level>(\d+(?:\.\d+)?)</audio_music_level>'
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "Quality level"
+  regex = '<quality_level>(\d+)</quality_level>'
+  type = "int"
+
+  [[save.field]]
+  group = "Controls"
+  label = "Rumble"
+  regex = '<device_rumble>([01])</device_rumble>'
+  type = "choice"
+  options = { 0 = "Off", 1 = "On" }

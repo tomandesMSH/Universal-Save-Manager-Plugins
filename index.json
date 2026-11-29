@@ -78,6 +78,20 @@
       ]
     },
     {
+      "id": "donut-county",
+      "name": "Donut County",
+      "version": "1.0.0",
+      "description": "Story progress, Trashopedia and achievement counters, plus preferences, as XML.",
+      "steam_app_id": null,
+      "min_app_version": "0.1.2",
+      "file": "plugins/donut-county.toml",
+      "sha256": "e64f3345c1939c00546aa5ac6dccdab21601658443241af9ab9cde9d9116a986",
+      "paths": [
+        "{locallow}/Annapurna Interactive/Donut County/*/savegame.sav",
+        "{locallow}/Annapurna Interactive/Donut County/*/preferences.pref"
+      ]
+    },
+    {
       "id": "enter-the-gungeon",
       "name": "Enter the Gungeon",
       "version": "1.0.0",
