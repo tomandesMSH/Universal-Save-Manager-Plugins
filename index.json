@@ -647,6 +647,21 @@
       ]
     },
     {
+      "id": "binding-of-isaac-rebirth",
+      "name": "The Binding of Isaac: Rebirth",
+      "version": "1.0.0",
+      "description": "Repentance and Repentance+ progress files (unlocks, completion marks, counters) with their checksum kept valid.",
+      "steam_app_id": 250900,
+      "min_app_version": "0.1.9",
+      "file": "plugins/binding-of-isaac-rebirth.toml",
+      "sha256": "b6374f36534ddf6d285534b8f5513537bc2c16da6c51ca248482aba68b678e2d",
+      "paths": [
+        "{steam_userdata}/*/250900/remote/rep+persistentgamedata[0-9].dat",
+        "{steam_userdata}/*/250900/remote/rep_persistentgamedata[0-9].dat",
+        "{steam_userdata}/*/250900/remote/rgon_steam_persistentgamedata[0-9].dat"
+      ]
+    },
+    {
       "id": "trashy-cashy",
       "name": "Trashy Cashy",
       "version": "1.0.0",
