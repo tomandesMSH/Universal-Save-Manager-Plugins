@@ -542,6 +542,23 @@
       ]
     },
     {
+      "id": "megabonk",
+      "name": "Megabonk",
+      "version": "1.0.0",
+      "description": "Progression and stats (and their .bak copies), for snapshots.",
+      "steam_app_id": 3405340,
+      "min_app_version": null,
+      "file": "plugins/megabonk.toml",
+      "sha256": "c71689677f9686bdb1067f25c79fa8476eec6746f546f61c079bae5efdced735",
+      "paths": [
+        "{locallow}/Ved/Megabonk/Saves/CloudDir/*/progression.json",
+        "{locallow}/Ved/Megabonk/Saves/CloudDir/*/progression.json.bak",
+        "{locallow}/Ved/Megabonk/Saves/CloudDir/*/stats.json",
+        "{locallow}/Ved/Megabonk/Saves/CloudDir/*/stats.json.bak",
+        "{locallow}/Ved/Megabonk/Saves/CloudDir/*/controller_config.json"
+      ]
+    },
+    {
       "id": "mini-metro",
       "name": "Mini Metro",
       "version": "1.0.0",
