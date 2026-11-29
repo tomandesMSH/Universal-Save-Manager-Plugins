@@ -88,6 +88,20 @@
       ]
     },
     {
+      "id": "bzzzt",
+      "name": "Bzzzt",
+      "version": "1.0.0",
+      "description": "Save slots with level states and flags, and the all-slot death and self-destruct counters, from BinaryFormatter.",
+      "steam_app_id": null,
+      "min_app_version": "0.1.7",
+      "file": "plugins/bzzzt.toml",
+      "sha256": "365ee3d6519932e6780e956f8dbf764103a920254947464b310ec77331507283",
+      "paths": [
+        "{locallow}/Kodll/Bzzzt/BzzztSave",
+        "{locallow}/Kodll/Bzzzt/BzzztSave.bak"
+      ]
+    },
+    {
       "id": "celeste",
       "name": "Celeste",
       "version": "1.0.0",
