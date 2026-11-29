@@ -5,6 +5,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Game | What it handles |
 |---|---|
 | Brotato | Profile progress, run in progress, settings |
+| Buckshot Roulette | Double or Nothing stats (cash, rounds), options (Godot binary) |
 | Celeste | Save slots (name, assist and variant options, totals), settings |
 | Cookie Clicker | Steam save: cookies, clicks, heavenly chips, sugar lumps, bakery name |
 | Cuphead | All three save slots |
@@ -111,6 +112,7 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `dotnet_string` | bytes → bytes | .NET BinaryWriter 7-bit length prefix |
 | `struct` | bytes → json | `fields = [{ name, offset, type = "u32", big_endian = false }]`, patches the original bytes |
 | `jsab_json` | text → json | Just Shapes & Beats obfuscation |
+| `godot_variant` | bytes → json | Godot binary saves (`store_var`); `version = 3` or `4`, `length_prefix = true` for `store_var` files; needs app 0.1.4 |
 
 ## How the app uses this repository
 

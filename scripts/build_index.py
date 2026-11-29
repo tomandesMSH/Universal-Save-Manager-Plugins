@@ -22,7 +22,7 @@ ID = re.compile(r"^[A-Za-z0-9_-]+$")
 VERSION = re.compile(r"^\d+(\.\d+){0,3}$")
 CODECS = {
     "utf8", "latin1", "json", "lines", "dotnet_string", "jsab_json", "base64",
-    "zlib", "gzip", "xor", "aes_ecb", "skip", "struct",
+    "zlib", "gzip", "xor", "aes_ecb", "skip", "struct", "godot_variant",
 }
 FIELD_TYPES = {"int", "float", "bool", "string", "json", "choice"}
 PLACEHOLDERS = {

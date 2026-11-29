@@ -17,6 +17,21 @@
       ]
     },
     {
+      "id": "buckshot-roulette",
+      "name": "Buckshot Roulette",
+      "version": "1.0.0",
+      "description": "Double or Nothing stats (cash, rounds, shots) and options, decoded from Godot's binary format.",
+      "steam_app_id": null,
+      "min_app_version": "0.1.4",
+      "file": "plugins/buckshot-roulette.toml",
+      "sha256": "b37648c4ac6b39ff88243c3418c2d17956bd3393a3f5ea3527b1cbd66f917cc5",
+      "paths": [
+        "{appdata}/Godot/app_userdata/Buckshot Roulette/buckshotroulette_playerstats.shell",
+        "{appdata}/Godot/app_userdata/Buckshot Roulette/buckshotroulette_options_*.shell",
+        "{appdata}/Godot/app_userdata/Buckshot Roulette/buckshotroulette_pills.shell"
+      ]
+    },
+    {
       "id": "celeste",
       "name": "Celeste",
       "version": "1.0.0",
