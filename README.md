@@ -47,6 +47,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Mini Metro | Profile and display settings |
 | Monument Valley | Chapter progress flags (text view) |
 | MyVoiceZoo | Gold, camps, areas, costumes, settings (XOR-scrambled JSON) |
+| Need for Speed Heat | Career save and profile options (snapshots) |
 | Nodebuster | Currencies, level, prestige, unlocks, kill stats, options |
 | Nubby's Number Factory | Run in progress (money, lives, round), progression, high score, settings |
 | One Hand Clapping | Global settings and progress (Easy Save 3 JSON), save slots as text |

@@ -612,6 +612,20 @@
       ]
     },
     {
+      "id": "need-for-speed-heat",
+      "name": "Need for Speed Heat",
+      "version": "1.0.0",
+      "description": "Career save and profile options, for snapshots.",
+      "steam_app_id": 1222680,
+      "min_app_version": null,
+      "file": "plugins/need-for-speed-heat.toml",
+      "sha256": "de6f6e0cef25f1aeb7dbbd3a96f47018159f64b4880af955c2507a739066af38",
+      "paths": [
+        "{documents}/Need for Speed Heat/SaveGame/savegame/*",
+        "{documents}/Need for Speed Heat/settings/PROFILEOPTIONS*"
+      ]
+    },
+    {
       "id": "nodebuster",
       "name": "Nodebuster",
       "version": "1.0.0",
