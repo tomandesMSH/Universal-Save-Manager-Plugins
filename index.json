@@ -72,6 +72,19 @@
       ]
     },
     {
+      "id": "cube-escape-paradox",
+      "name": "Cube Escape: Paradox",
+      "version": "1.0.0",
+      "description": "Puzzle state of both chapters (levelsArray, extraArray), inventory and settings. Flash AMF3 save shown as JSON.",
+      "steam_app_id": 909080,
+      "min_app_version": "0.1.5",
+      "file": "plugins/cube-escape-paradox.toml",
+      "sha256": "ca34cff0e88ed92361a28a6c5a1751cc6c297843ba1c8186d67953b05f663bc1",
+      "paths": [
+        "{documents}/Rusty Lake/Paradox/saveGame.sav"
+      ]
+    },
+    {
       "id": "cuphead",
       "name": "Cuphead",
       "version": "1.0.0",
