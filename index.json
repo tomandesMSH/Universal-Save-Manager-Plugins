@@ -427,6 +427,19 @@
       ]
     },
     {
+      "id": "my-voice-zoo",
+      "name": "MyVoiceZoo",
+      "version": "1.0.0",
+      "description": "Gold, bought areas and camps, costumes and settings; decodes the XOR-scrambled JSON save.",
+      "steam_app_id": 4015530,
+      "min_app_version": null,
+      "file": "plugins/my-voice-zoo.toml",
+      "sha256": "c4a74765eac1b1e6185e67727cb28334b41d614eae38e053854293e76bd08c5d",
+      "paths": [
+        "{locallow}/DefaultCompany/MyVoiceZoo/save.json"
+      ]
+    },
+    {
       "id": "nodebuster",
       "name": "Nodebuster",
       "version": "1.0.0",

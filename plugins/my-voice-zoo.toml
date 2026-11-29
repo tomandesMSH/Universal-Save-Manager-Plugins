@@ -1,0 +1,100 @@
+id = "my-voice-zoo"
+name = "MyVoiceZoo"
+version = "1.0.0"
+description = "Gold, bought areas and camps, costumes and settings; decodes the XOR-scrambled JSON save."
+steam_app_id = 4015530
+notes = [
+  "The save is JSON XORed with a fixed key; the app undoes that and puts it back.",
+  "Animals you collected (and the names you gave them) are under AnimalSaveDataDict in the JSON view.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{locallow}/DefaultCompany/MyVoiceZoo/save.json"]
+pipeline = [{ codec = "xor", key = "sdhfioshdio@#%#@%@$@dgfi!~@$#joash" }, "utf8", "json"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Gold"
+  path = "CurrentGold"
+  type = "int"
+
+  [[save.field]]
+  group = "Camps bought"
+  label = "Forest"
+  path = "CampSaveData.IsBuy_Forest"
+  type = "bool"
+
+  [[save.field]]
+  group = "Camps bought"
+  label = "Snow"
+  path = "CampSaveData.IsBuy_Snow"
+  type = "bool"
+
+  [[save.field]]
+  group = "Camps bought"
+  label = "Jungle"
+  path = "CampSaveData.IsBuy_Jungle"
+  type = "bool"
+
+  [[save.field]]
+  group = "Camps bought"
+  label = "Savannah"
+  path = "CampSaveData.IsBuy_Savannah"
+  type = "bool"
+
+  [[save.field]]
+  group = "Areas unlocked"
+  label = "Wind Island"
+  path = "AreaSaveData.IsUnlock_WindIsland"
+  type = "bool"
+
+  [[save.field]]
+  group = "Areas unlocked"
+  label = "Deep Cave"
+  path = "AreaSaveData.IsUnlock_DeepCave"
+  type = "bool"
+
+  [[save.field]]
+  group = "Costumes owned"
+  label = "Duck"
+  path = "CostumeSaveData.CostumeBuyStateDict.Duck"
+  type = "bool"
+
+  [[save.field]]
+  group = "Costumes owned"
+  label = "Reindeer"
+  path = "CostumeSaveData.CostumeBuyStateDict.Reindeer"
+  type = "bool"
+
+  [[save.field]]
+  group = "Costumes owned"
+  label = "Frog"
+  path = "CostumeSaveData.CostumeBuyStateDict.Frog"
+  type = "bool"
+
+  [[save.field]]
+  group = "Costumes owned"
+  label = "Cat"
+  path = "CostumeSaveData.CostumeBuyStateDict.Cat"
+  type = "bool"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Music volume (0 to 1)"
+  path = "SettingSaveData.BGMVolume"
+  type = "float"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Sound volume (0 to 1)"
+  path = "SettingSaveData.SFXVolume"
+  type = "float"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Fullscreen"
+  path = "SettingSaveData.IsFullScreen"
+  type = "bool"
