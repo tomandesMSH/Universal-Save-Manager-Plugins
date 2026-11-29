@@ -1,0 +1,15 @@
+id = "level-devil"
+name = "Level Devil"
+version = "1.0.0"
+description = "Save and its backup, for snapshots."
+steam_app_id = 3242750
+notes = [
+  "The save is a binary key/value file.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{appdata}/leveldevil/save", "{appdata}/leveldevil/savebackup"]
