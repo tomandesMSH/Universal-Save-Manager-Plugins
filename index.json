@@ -480,6 +480,19 @@
       ]
     },
     {
+      "id": "samsara-room",
+      "name": "Samsara Room",
+      "version": "1.0.0",
+      "description": "Puzzle state, inventory and settings. Flash AMF3 save shown as JSON.",
+      "steam_app_id": 1281800,
+      "min_app_version": "0.1.5",
+      "file": "plugins/samsara-room.toml",
+      "sha256": "f0029f9065b31ddf934374888da8513b8de46fb5d6a647ed98b24922ca793d02",
+      "paths": [
+        "{documents}/Rusty Lake/SamsaraRoom/saveGame.sav"
+      ]
+    },
+    {
       "id": "scritchy-scratchy",
       "name": "Scritchy Scratchy",
       "version": "1.0.0",

@@ -37,6 +37,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
 | Risk of Rain 2 | User profiles (name, lunar coins) as XML, game config |
 | Rusty Lake Hotel | Puzzle state and inventory (Flash AMF3 as JSON) |
+| Samsara Room | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | Super Glitter Rush | Best and total chain, defeats, stage, options |
