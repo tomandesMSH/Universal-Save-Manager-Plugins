@@ -67,6 +67,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Rusty Lake Hotel | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Samsara Room | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
+| South Park: The Stick of Truth | Save slots and checkpoints (snapshots) |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | Super Glitter Rush | Best and total chain, defeats, stage, options |
 | The Binding of Isaac: Rebirth | Repentance and Repentance+ progress files, checksum kept valid |

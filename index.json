@@ -899,6 +899,19 @@
       ]
     },
     {
+      "id": "south-park-the-stick-of-truth",
+      "name": "South Park: The Stick of Truth",
+      "version": "1.0.0",
+      "description": "Save slots and checkpoints, for snapshots.",
+      "steam_app_id": 213670,
+      "min_app_version": null,
+      "file": "plugins/south-park-the-stick-of-truth.toml",
+      "sha256": "83ed5db2a104c6e91a33108dd010046466e7f8ca2d7e30eedaeb17cbc1b23192",
+      "paths": [
+        "{documents}/My Games/South Park - The Stick of Truth/save/*.sav"
+      ]
+    },
+    {
       "id": "stardew-valley",
       "name": "Stardew Valley",
       "version": "1.1.0",
