@@ -1,0 +1,17 @@
+id = "cube-escape-paradox"
+name = "Cube Escape: Paradox"
+version = "1.0.0"
+description = "Puzzle state of both chapters (levelsArray, extraArray), inventory and settings. Flash AMF3 save shown as JSON."
+min_app_version = "0.1.5"
+steam_app_id = 909080
+notes = [
+  "The save is one Flash (AMF3) object; the app shows it as JSON and writes it back in the same format.",
+  "Rusty Lake stores puzzle state as nested lists of numbers per room; snapshots are the safe way to go back to a point in the story.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{documents}/Rusty Lake/Paradox/saveGame.sav"]
+pipeline = ["amf3"]

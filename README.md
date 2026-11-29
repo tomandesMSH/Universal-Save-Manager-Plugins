@@ -9,6 +9,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Celeste | Save slots (name, assist and variant options, totals), settings |
 | Cookie Clicker | Steam save: cookies, clicks, heavenly chips, sugar lumps, bakery name |
 | Cube Escape Collection | Puzzle state and inventory (Flash AMF3 as JSON) |
+| Cube Escape: Paradox | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Cuphead | All three save slots |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
 | Donut County | Story progress, Trashopedia, counters, preferences (XML) |
