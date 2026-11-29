@@ -1,0 +1,71 @@
+id = "emily-is-away-too"
+name = "Emily is Away Too"
+version = "1.0.0"
+description = "Your name and screen name, chat icon and colors, chapter progress and settings from the PlayerPrefs-style save."
+min_app_version = "0.1.2"
+steam_app_id = 523780
+notes = [
+  "savefile.txt has one setting per line: the name in base64, then ;;@%;; and the value. Chat logs per chapter are the other .txt files, snapshotted too.",
+  "Changing your name only changes new messages; chats already in the logs keep the old one.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{locallow}/KyleSeeley/Emily Is Away Too/savefile.txt"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Name"
+  regex = '(?m)^UGxheWVyTmFtZUtleQ==;;@%;;([^\r\n;]*)\r?$'
+  type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "Screen name"
+  regex = '(?m)^UGxheWVyU2NyZWVubmFtZUtleQ==;;@%;;([^\r\n;]*)\r?$'
+  type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "Chat icon"
+  regex = '(?m)^UGxheWVySWNvbktleQ==;;@%;;(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "Background color (hex)"
+  regex = '(?m)^QmFja2dyb3VuZENvbG9yS2V5;;@%;;([0-9A-Fa-f]{6})\r?$'
+  type = "string"
+
+  [[save.field]]
+  group = "Player"
+  label = "Text color (hex)"
+  regex = '(?m)^VGV4dENvbG9yS2V5;;@%;;([0-9A-Fa-f]{6})\r?$'
+  type = "string"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Current chapter"
+  regex = '(?m)^Q3VycmVudExldmVsS2V5;;@%;;(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Chapters completed"
+  regex = '(?m)^Q29tcGxldGVkTGV2ZWxLZXk=;;@%;;(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Checkpoint"
+  regex = '(?m)^Q2hhcHRlckNoZWNrcG9pbnQ=;;@%;;(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Volume (0 to 1)"
+  regex = '(?m)^U2V0dGluZ3NWb2x1bWVWYWx1ZQ==;;@%;;(\d+(?:\.\d+)?)\r?$'
+  type = "float"
