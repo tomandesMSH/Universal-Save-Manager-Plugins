@@ -31,6 +31,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Gamblers Table | Money (kept as text), table, helpers, options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Hacknet | Account saves: faction standing, your PC's password and security |
+| Hades | Profiles, temp saves and the game's backups (snapshots) |
 | Hollow Knight | Save slots, decrypted to JSON |
 | Idle Gumball Machine | Gold, gum, ascensions, story chapter, settings (Godot text resources) |
 | Idle Slayer | Coins, souls, slayer and divinity points, jewels (XOR-scrambled JSON) |

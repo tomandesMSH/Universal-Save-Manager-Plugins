@@ -1,0 +1,20 @@
+id = "hades"
+name = "Hades"
+version = "1.0.0"
+description = "Profiles, their temp saves and the game's own .bak rotations, for snapshots."
+steam_app_id = 1145360
+notes = [
+  "Profile saves are compressed Lua state with a checksum; the app snapshots them so a run or a profile can be put back.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "profiles"
+label = "Profiles"
+paths = ["{documents}/Saved Games/Hades/Profile*.sav", "{documents}/Saved Games/Hades/Profile*.sjson", "{documents}/Saved Games/Hades/Profile*.ctrls", "{documents}/Saved Games/Hades/activeProfile"]
+
+[[save]]
+id = "backups"
+label = "Game's own backups"
+paths = ["{documents}/Saved Games/Hades/Profile*.sav.bak*", "{documents}/Saved Games/Hades/Profile*.sjson.bak", "{documents}/Saved Games/Hades/Profile*.ctrls.bak", "{documents}/Saved Games/Hades/activeProfile.bak"]
