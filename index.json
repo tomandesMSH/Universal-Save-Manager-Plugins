@@ -451,6 +451,21 @@
       "paths": [
         "{locallow}/Heather Flowers/Unfair Flips/*/save.coin"
       ]
+    },
+    {
+      "id": "webfishing",
+      "name": "WEBFISHING",
+      "version": "1.0.0",
+      "description": "Save slots (money, level, rod upgrades, bait, loan) and options, decoded from Godot's binary format.",
+      "steam_app_id": 3146520,
+      "min_app_version": "0.1.4",
+      "file": "plugins/webfishing.toml",
+      "sha256": "a3c6be060d34ff24f573ce9b0667ba4f03db45007ad063ba45d3a3381369a709",
+      "paths": [
+        "{appdata}/Godot/app_userdata/webfishing_2_newver/webfishing_save_slot_*.sav",
+        "{appdata}/Godot/app_userdata/webfishing_2_newver/webfishing_backup_save_slot_*.backup",
+        "{appdata}/Godot/app_userdata/webfishing_2_newver/webfishing_general_data.sav"
+      ]
     }
   ]
 }
