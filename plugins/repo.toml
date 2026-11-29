@@ -1,0 +1,30 @@
+id = "repo"
+name = "R.E.P.O."
+version = "1.0.0"
+description = "Run saves and cosmetics (decrypts Easy Save 3), plus settings."
+min_app_version = "0.1.5"
+steam_app_id = 3241660
+notes = [
+  "R.E.P.O. encrypts its saves with Easy Save 3; the app decrypts them and writes them back the same way.",
+  "Run saves are in saves/<name>/ and only exist while a run is in progress.",
+  "Multiplayer runs are hosted by one player; only the host's save matters.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "runs"
+label = "Run saves"
+paths = ["{locallow}/semiwork/Repo/saves/*/*.es3"]
+pipeline = [{ codec = "es3", password = "Why would you want to cheat?... :o It's no fun. :') :'D" }, "utf8"]
+
+[[save]]
+id = "meta"
+label = "Cosmetics"
+paths = ["{locallow}/semiwork/Repo/MetaSave.es3", "{locallow}/semiwork/Repo/MetaSave.bak"]
+pipeline = [{ codec = "es3", password = "Why would you want to cheat?... :o It's no fun. :') :'D" }, "utf8"]
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{locallow}/semiwork/Repo/SettingsData.es3"]
+pipeline = ["utf8"]

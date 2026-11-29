@@ -28,6 +28,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Nubby's Number Factory | Run in progress (money, lives, round), progression, high score, settings |
 | One Hand Clapping | Global settings and progress (Easy Save 3 JSON), save slots as text |
 | Pegfinity | Money, board stats, lifetime stats, settings |
+| R.E.P.O. | Run saves and cosmetics (Easy Save 3 encrypted), settings |
 | RACCOIN: Coin Pusher Roguelike | Run in progress (tickets, round, points), lifetime stats, settings |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
 | Risk of Rain 2 | User profiles (name, lunar coins) as XML, game config |
