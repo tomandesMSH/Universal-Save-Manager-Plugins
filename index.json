@@ -729,6 +729,20 @@
       ]
     },
     {
+      "id": "persona-4-golden",
+      "name": "Persona 4 Golden",
+      "version": "1.0.0",
+      "description": "Save slots with their .binslot companions, for snapshots.",
+      "steam_app_id": 1113000,
+      "min_app_version": null,
+      "file": "plugins/persona-4-golden.toml",
+      "sha256": "697c4bba642a608743783915f90b07cf282e0e1fd9c99fa18fe9705f0c8ca934",
+      "paths": [
+        "{steam_userdata}/*/1113000/remote/data*.bin",
+        "{steam_userdata}/*/1113000/remote/data*.binslot"
+      ]
+    },
+    {
       "id": "pikuniku",
       "name": "Pikuniku",
       "version": "1.0.0",

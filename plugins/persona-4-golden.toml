@@ -1,0 +1,15 @@
+id = "persona-4-golden"
+name = "Persona 4 Golden"
+version = "1.0.0"
+description = "Save slots with their .binslot companions, for snapshots."
+steam_app_id = 1113000
+notes = [
+  "Each dataNNNN.bin has a .binslot next to it that holds its hash and preview; the plugin snapshots both together so a restore stays consistent.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{steam_userdata}/*/1113000/remote/data*.bin", "{steam_userdata}/*/1113000/remote/data*.binslot"]
