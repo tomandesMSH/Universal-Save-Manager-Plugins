@@ -16,6 +16,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Hacknet | Account saves: faction standing, your PC's password and security |
 | Hollow Knight | Save slots, decrypted to JSON |
 | Idle Gumball Machine | Gold, gum, ascensions, story chapter, settings (Godot text resources) |
+| Is This Seat Taken? | Level progress, achievement counters, graphics settings |
 | Just Shapes & Beats | Save data (obfuscated JSON) |
 | Luck be a Landlord | Run in progress (coins, landlord HP), lifetime stats, settings |
 | Mini Metro | Profile and display settings |

@@ -1,0 +1,58 @@
+id = "is-this-seat-taken"
+name = "Is This Seat Taken?"
+version = "1.0.0"
+description = "Level progress (scores, perfected, unlocked), achievement counters and graphics settings as JSON."
+steam_app_id = 3035120
+notes = [
+  "Each level in LevelSaveDatas has Unlocked, Completed and Perfected flags and its best score; edit them in the text view.",
+  "Misc.data holds the achievement counters (Value out of MaxValue).",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "progress"
+label = "Level progress"
+paths = ["{locallow}/PotiPoti/Is This Seat Taken/LevelProgress.data"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  label = "Last city played"
+  path = "LastCityPlayed"
+  type = "int"
+
+  [[save.field]]
+  label = "Last level played"
+  path = "LastLevelPlayed"
+  type = "int"
+
+[[save]]
+id = "achievements"
+label = "Achievement counters"
+paths = ["{locallow}/PotiPoti/Is This Seat Taken/Misc.data"]
+pipeline = ["utf8", "json"]
+
+[[save]]
+id = "graphics"
+label = "Graphics"
+paths = ["{locallow}/PotiPoti/Is This Seat Taken/GraphicSettings.save"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  label = "VSync"
+  path = "VsyncEnabled"
+  type = "bool"
+
+  [[save.field]]
+  label = "FPS limit (-1 = none)"
+  path = "FPSLimit"
+  type = "int"
+
+  [[save.field]]
+  label = "Unlimited FPS"
+  path = "UnlimitedFPS"
+  type = "bool"
+
+  [[save.field]]
+  label = "Post processing"
+  path = "PostProcessing"
+  type = "bool"
