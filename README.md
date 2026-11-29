@@ -10,6 +10,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Brno Transit | Settings (krtek.cfg), save for snapshots |
 | Brotato | Profile progress, run in progress, settings |
 | Buckshot Roulette | Double or Nothing stats (cash, rounds), options (Godot binary) |
+| Bzzzt | Save slots, deaths and self-destruct counters (BinaryFormatter) |
 | Celeste | Save slots (name, assist and variant options, totals), settings |
 | Cookie Clicker | Steam save: cookies, clicks, heavenly chips, sugar lumps, bakery name |
 | Cube Escape Collection | Puzzle state and inventory (Flash AMF3 as JSON) |

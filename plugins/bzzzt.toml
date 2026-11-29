@@ -1,0 +1,26 @@
+id = "bzzzt"
+name = "Bzzzt"
+version = "1.0.0"
+description = "Save slots with level states and flags, and the all-slot death and self-destruct counters, from BinaryFormatter."
+min_app_version = "0.1.7"
+notes = [
+  "The save is .NET BinaryFormatter data; slots, level states and custom flags are in the JSON view.",
+  "The game also keeps BzzztSave.bak, snapshotted with it.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{locallow}/Kodll/Bzzzt/BzzztSave", "{locallow}/Kodll/Bzzzt/BzzztSave.bak"]
+pipeline = ["nrbf"]
+
+  [[save.field]]
+  label = "Deaths (all slots)"
+  path = "records.1.members.StatNumberOfDeathsTotalAllSlots"
+  type = "int"
+
+  [[save.field]]
+  label = "Self-destructs (all slots)"
+  path = "records.1.members.StatNumberOfAutodestructsAllSlots"
+  type = "int"
