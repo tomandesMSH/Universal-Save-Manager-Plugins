@@ -47,6 +47,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | Super Glitter Rush | Best and total chain, defeats, stage, options |
 | Trashy Cashy | Coins, materials, settings |
+| Turnip Boy Commits Tax Evasion | Hearts, tickets, keys, speedrun timer, equipped hat (BinaryFormatter) |
 | ULTRAKILL | Money, weapon variants, level ranks, difficulty progress, Cyber Grind (BinaryFormatter) |
 | Underground Blossom | Puzzle state and inventory (Flash AMF3 as JSON) |
 | UNDERTALE | file0/file8/file9 as lines (stats, equipment, inventory, phone, kills, plot, room), undertale.ini |
