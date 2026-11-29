@@ -36,6 +36,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Hue | Cloud save (snapshots) |
 | Idle Gumball Machine | Gold, gum, ascensions, story chapter, settings (Godot text resources) |
 | Idle Slayer | Coins, souls, slayer and divinity points, jewels (XOR-scrambled JSON) |
+| Incredicer | Game save and settings (snapshots) |
 | Is This Seat Taken? | Level progress, achievement counters, graphics settings |
 | Just Shapes & Beats | Save data (obfuscated JSON) |
 | Luck be a Landlord | Run in progress (coins, landlord HP), lifetime stats, settings |

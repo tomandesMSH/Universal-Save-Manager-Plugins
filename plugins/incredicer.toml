@@ -1,0 +1,15 @@
+id = "incredicer"
+name = "Incredicer"
+version = "1.0.0"
+description = "Game save and settings (with backups), for snapshots."
+steam_app_id = 3929760
+notes = [
+  "Saves are binary files with a _backup copy each.",
+  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves"
+paths = ["{locallow}/pochi/Incredicer/save/*.save"]

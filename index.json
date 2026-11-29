@@ -459,6 +459,19 @@
       ]
     },
     {
+      "id": "incredicer",
+      "name": "Incredicer",
+      "version": "1.0.0",
+      "description": "Game save and settings (with backups), for snapshots.",
+      "steam_app_id": 3929760,
+      "min_app_version": null,
+      "file": "plugins/incredicer.toml",
+      "sha256": "e1a41d7ce877918491aedd5b0972aec70bdb29b7b1422484e95665aa012581e7",
+      "paths": [
+        "{locallow}/pochi/Incredicer/save/*.save"
+      ]
+    },
+    {
       "id": "is-this-seat-taken",
       "name": "Is This Seat Taken?",
       "version": "1.0.0",
