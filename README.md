@@ -7,6 +7,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | (the) Gnorp Apologue | Options and hat unlocks (RON), save slots for snapshots |
 | BOMMY | Level, XP, unlock coins (Godot encrypted, keyed to the Steam ID), settings |
 | Bots Are Stupid | Audio, campaign progress, display options (base64 key=value) |
+| Brno Transit | Settings (krtek.cfg), save for snapshots |
 | Brotato | Profile progress, run in progress, settings |
 | Buckshot Roulette | Double or Nothing stats (cash, rounds), options (Godot binary) |
 | Celeste | Save slots (name, assist and variant options, totals), settings |

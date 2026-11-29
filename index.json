@@ -44,6 +44,20 @@
       ]
     },
     {
+      "id": "brno-transit",
+      "name": "Brno Transit",
+      "version": "1.0.0",
+      "description": "Game settings from krtek.cfg; the save (ulozenka) for snapshots.",
+      "steam_app_id": 3476880,
+      "min_app_version": "0.1.2",
+      "file": "plugins/brno-transit.toml",
+      "sha256": "8538a3b741660a16b71166f30bb4bb4b5408ee04aebdf04d04c7a9fd402fa625",
+      "paths": [
+        "{appdata}/Brno Transit/krtek.cfg",
+        "{appdata}/Brno Transit/ulozenka"
+      ]
+    },
+    {
       "id": "brotato",
       "name": "Brotato",
       "version": "1.0.0",
