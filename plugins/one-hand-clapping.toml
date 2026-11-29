@@ -1,0 +1,82 @@
+id = "one-hand-clapping"
+name = "One Hand Clapping"
+version = "1.0.0"
+description = "Global settings and progress (Easy Save 3 JSON); save slots in the text view."
+steam_app_id = 893720
+notes = [
+  "Easy Save 3 wraps every value as { __type, value }; the fields edit the value.",
+  "Save slots (PlayerGameState*.es3) escape slashes as \\/ and are kept as plain text so they stay byte for byte.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "global"
+label = "Global"
+paths = ["{locallow}/Bad Dream Games/One Hand Clapping/Global.es3"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Master"
+  path = "MasterVolume.value"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Music"
+  path = "MusicVolume.value"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio (0 to 1)"
+  label = "Voice"
+  path = "VoiceVolume.value"
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "Brightness (0 to 1)"
+  path = "BrightnessValue.value"
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  path = "ResolutionFullscreen.value"
+  type = "bool"
+
+  [[save.field]]
+  group = "Display"
+  label = "Width"
+  path = "ResolutionWidth.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Height"
+  path = "ResolutionHeight.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Singing"
+  label = "Educational mode"
+  path = "EducationalMode.value"
+  type = "bool"
+
+  [[save.field]]
+  group = "Singing"
+  label = "Volume threshold"
+  path = "VolumeThreshold.value"
+  type = "float"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Puzzles solved"
+  path = "PuzzleCount.value"
+  type = "int"
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{locallow}/Bad Dream Games/One Hand Clapping/PlayerGameState*.es3"]
+pipeline = ["utf8"]

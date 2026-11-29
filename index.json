@@ -250,6 +250,20 @@
       ]
     },
     {
+      "id": "one-hand-clapping",
+      "name": "One Hand Clapping",
+      "version": "1.0.0",
+      "description": "Global settings and progress (Easy Save 3 JSON); save slots in the text view.",
+      "steam_app_id": 893720,
+      "min_app_version": null,
+      "file": "plugins/one-hand-clapping.toml",
+      "sha256": "d80b3005715a41a9f410145b5f5cecacd21ab017f92698b683ff7aa6165cdff1",
+      "paths": [
+        "{locallow}/Bad Dream Games/One Hand Clapping/Global.es3",
+        "{locallow}/Bad Dream Games/One Hand Clapping/PlayerGameState*.es3"
+      ]
+    },
+    {
       "id": "pegfinity",
       "name": "Pegfinity",
       "version": "1.0.0",
