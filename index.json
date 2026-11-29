@@ -756,6 +756,21 @@
       ]
     },
     {
+      "id": "polda-7",
+      "name": "Polda 7",
+      "version": "1.0.0",
+      "description": "Save slots, checkpoints and settings, for snapshots.",
+      "steam_app_id": 1917920,
+      "min_app_version": null,
+      "file": "plugins/polda-7.toml",
+      "sha256": "19f580519a6d83960c273a28f76aaa27107951f0e81aea3c98e99bf67f35d17f",
+      "paths": [
+        "{appdata}/Polda 7/Polda7Save*.sav",
+        "{appdata}/Polda 7/SaveCheckPoint_*.sav",
+        "{appdata}/Polda 7/Settings.sav"
+      ]
+    },
+    {
       "id": "repo",
       "name": "R.E.P.O.",
       "version": "1.0.0",

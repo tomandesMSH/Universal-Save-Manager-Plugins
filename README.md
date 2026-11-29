@@ -57,6 +57,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Persona 3 Reload | Save slots (snapshots) |
 | Persona 4 Golden | Save slots with their .binslot files (snapshots) |
 | Pikuniku | Whole save as JSON for snapshots (BinaryFormatter) |
+| Polda 7 | Save slots, checkpoints, settings (snapshots) |
 | R.E.P.O. | Run saves and cosmetics (Easy Save 3 encrypted), settings |
 | RACCOIN: Coin Pusher Roguelike | Run in progress (tickets, round, points), lifetime stats, settings |
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
