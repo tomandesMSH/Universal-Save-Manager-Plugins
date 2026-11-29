@@ -88,6 +88,21 @@
       ]
     },
     {
+      "id": "buster-jam-demo",
+      "name": "Buster JAM! Demo",
+      "version": "1.0.0",
+      "description": "Campaign progress (coins, cutscenes, puzzles, save point) as JSON, settings, and the profile data for snapshots.",
+      "steam_app_id": 3858070,
+      "min_app_version": "0.1.2",
+      "file": "plugins/buster-jam-demo.toml",
+      "sha256": "cbe693f87d4417a446c3decfe4990ffbe94fe2650abaed2a789a2ac3ee673076",
+      "paths": [
+        "{localappdata}/Buster_Jam_Demo/campaign.sav",
+        "{localappdata}/Buster_Jam_Demo/settings.ini",
+        "{localappdata}/Buster_Jam_Demo/data.dat"
+      ]
+    },
+    {
       "id": "bzzzt",
       "name": "Bzzzt",
       "version": "1.0.0",
