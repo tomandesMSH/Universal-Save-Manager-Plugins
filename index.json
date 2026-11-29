@@ -190,6 +190,20 @@
       ]
     },
     {
+      "id": "idle-slayer",
+      "name": "Idle Slayer",
+      "version": "1.0.0",
+      "description": "Coins, souls, slayer and divinity points, jewels; decodes the XOR-scrambled JSON save.",
+      "steam_app_id": 1353300,
+      "min_app_version": "0.1.2",
+      "file": "plugins/idle-slayer.toml",
+      "sha256": "39a5c62bf366381ba0d8c5acdbf5a7e70b0ff1b7f53b6a396169ba18ce56e2cf",
+      "paths": [
+        "{locallow}/Pablo Leban/Idle Slayer/savedata.sav",
+        "{locallow}/Pablo Leban/Idle Slayer/backup.sav"
+      ]
+    },
+    {
       "id": "is-this-seat-taken",
       "name": "Is This Seat Taken?",
       "version": "1.0.0",
