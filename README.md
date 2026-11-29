@@ -11,6 +11,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Cuphead | All three save slots |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
 | Donut County | Story progress, Trashopedia, counters, preferences (XML) |
+| Dungeons & Degenerate Gamblers | Run in progress (chips, HP), meta progression, settings with unlock_all (Godot encrypted) |
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
 | Gamblers Table | Money (kept as text), table, helpers, options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
@@ -109,13 +110,20 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `lines` | text → json | array of lines, keeps line endings; for line-based saves (GameMaker) |
 | `base64` | text → bytes | `url_safe = true` for the `-_` alphabet; padding kept as found |
 | `zlib`, `gzip` | bytes → bytes | content round-trips exactly, compressed bytes may differ from the game's |
-| `xor` | bytes → bytes | `key = "..."` or `key_hex = "..."` |
+| `xor` | bytes → bytes | `key = "..."` or `key_hex = "..."`; `blocks = N` XORs only the start of N equal blocks (app 0.1.5) |
 | `aes_ecb` | bytes → bytes | AES-128/192/256 ECB, PKCS#7; `key` or `key_hex` |
 | `skip` | bytes → bytes | `bytes = N` header, `tail = N` trailer, both put back on encode |
 | `dotnet_string` | bytes → bytes | .NET BinaryWriter 7-bit length prefix |
 | `struct` | bytes → json | `fields = [{ name, offset, type = "u32", big_endian = false }]`, patches the original bytes |
 | `jsab_json` | text → json | Just Shapes & Beats obfuscation |
 | `godot_variant` | bytes → json | Godot binary saves (`store_var`); `version = 3` or `4`, `length_prefix = true` for `store_var` files; needs app 0.1.4 |
+| `godot_encrypted` | bytes → bytes | Godot encrypted files (GDEC); `password = "..."` or `key_hex`, `version = 4` (default) or `3`; app 0.1.5 |
+| `es3` | bytes → bytes | Easy Save 3 encryption, `password = "..."`; gzip inside is handled; app 0.1.5 |
+| `dotnet_aes` | bytes → bytes | .NET RijndaelManaged CBC with a PasswordDeriveBytes key: `password`, `salt`, `iterations = 100`, `key_size = 256`; app 0.1.5 |
+| `crc32` | bytes → bytes | checks and rewrites a 4-byte CRC-32 trailer: `poly`, `init`, `xor_out`, `no_shift`; app 0.1.5 |
+| `amf3` | bytes → json | Flash / AIR AMF3 value (Rusty Lake saves); app 0.1.5 |
+
+Passwords may contain `{folder}`, which the app replaces with the name of the folder holding the save (Overcooked 2 keys its saves to the Steam ID folder).
 
 ## How the app uses this repository
 

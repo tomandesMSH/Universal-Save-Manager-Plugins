@@ -1,0 +1,115 @@
+id = "dungeons-and-degenerate-gamblers"
+name = "Dungeons & Degenerate Gamblers"
+version = "1.0.0"
+description = "Run in progress (chips, HP, floor), meta progression and settings; decrypts the Godot encrypted saves."
+min_app_version = "0.1.5"
+steam_app_id = 2400510
+notes = [
+  "The run and meta progression files are Godot encrypted ConfigFiles; the app decrypts them and writes them back encrypted with the game's own password.",
+  "Folder 1 is the full game, 0 the demo.",
+  "Meta progression (card, deck and chip unlocks) is in the text view; the game also keeps copies in backups/, snapshotted with it.",
+  "Settings has unlock_all, the game's own switch to unlock everything.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "run"
+label = "Run in progress"
+paths = ["{appdata}/Godot/app_userdata/Dungeons & Degenerate Gamblers/[01]/save_game.cfg"]
+pipeline = [{ codec = "godot_encrypted", password = "I_want_to_cheat" }, "utf8"]
+
+  [[save.field]]
+  group = "Player"
+  label = "Chips"
+  regex = '(?m)^player_chips=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "Hit points"
+  regex = '(?m)^player_hitpoints=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "Max hit points"
+  regex = '(?m)^player_max_hitpoints=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "Stored advantage (Chipmunk)"
+  regex = '(?m)^chipmunk_stored_advantage=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Encounters this floor"
+  regex = '(?m)^encounter_count=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Advantage used this run"
+  regex = '(?m)^advantage_used_this_run=(true|false)$'
+  type = "choice"
+  options = { true = "Yes", false = "No" }
+
+  [[save.field]]
+  group = "Progress"
+  label = "Run seed"
+  regex = '(?m)^run_seed="([A-Z0-9]*)"$'
+  type = "string"
+
+[[save]]
+id = "meta"
+label = "Meta progression"
+paths = [
+  "{appdata}/Godot/app_userdata/Dungeons & Degenerate Gamblers/[01]/meta_progression.cfg",
+  "{appdata}/Godot/app_userdata/Dungeons & Degenerate Gamblers/[01]/backups/meta_progression_*.cfg",
+]
+pipeline = [{ codec = "godot_encrypted", password = "i_want_to_cheat" }, "utf8"]
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{appdata}/Godot/app_userdata/Dungeons & Degenerate Gamblers/player_settings.cfg"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Cheats"
+  label = "Unlock all"
+  regex = '(?m)^unlock_all=(true|false)$'
+  type = "choice"
+  options = { true = "On", false = "Off" }
+
+  [[save.field]]
+  group = "Audio"
+  label = "Music"
+  regex = '(?m)^music=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Sound"
+  regex = '(?m)^sound=(\d+)$'
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen"
+  regex = '(?m)^is_fullscreen=(true|false)$'
+  type = "choice"
+  options = { true = "On", false = "Off" }
+
+  [[save.field]]
+  group = "Display"
+  label = "Animation speed"
+  regex = '(?m)^animation_speed=(\d+(?:\.\d+)?)$'
+  type = "float"
+
+  [[save.field]]
+  group = "Display"
+  label = "Glitch intensity"
+  regex = '(?m)^glitched_intensity=(\d+)$'
+  type = "int"
