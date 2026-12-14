@@ -1,0 +1,77 @@
+id = "brazilian-drug-dealer-3"
+name = "BRAZILIAN DRUG DEALER 3"
+version = "1.0.0"
+description = "Quake engine (QSS-M) settings and save games."
+steam_app_id = 3191050
+min_app_version = "0.1.2"
+notes = [
+  "The game runs on the QSS-M Quake engine from the AVIAOZIN3 install folder. config.cfg is written by the engine on exit, so edit it with the game closed.",
+  "Save games (saves/*.sav) are Quake text saves; they are kept in snapshots and can be read in the text view.",
+]
+
+[[save]]
+id = "config"
+label = "Settings (config.cfg)"
+paths = ["{steam}/steamapps/common/AVIAOZIN3/mg1/config.cfg", "{steam}/steamapps/common/AVIAOZIN3/id1/config.cfg"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '(?m)^volume "([-\d.]+)"\r?$'
+label = "Sound volume"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^bgmvolume "([-\d.]+)"\r?$'
+label = "Music volume"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^sensitivity "([-\d.]+)"\r?$'
+label = "Mouse sensitivity"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^fov "([-\d.]+)"\r?$'
+label = "Field of view"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^gamma "([-\d.]+)"\r?$'
+label = "Gamma"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^crosshair "([-\d.]+)"\r?$'
+label = "Crosshair style"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^vid_width "([-\d.]+)"\r?$'
+label = "Window width"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^vid_height "([-\d.]+)"\r?$'
+label = "Window height"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^vid_fullscreen "([-\d.]+)"\r?$'
+label = "Fullscreen (0 or 1)"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^cl_bob "([-\d.]+)"\r?$'
+label = "View bob"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^scr_conspeed "([-\d.]+)"\r?$'
+label = "Console speed"
+type = "int"
+
+[[save]]
+id = "saves"
+label = "Save games"
+paths = ["{steam}/steamapps/common/AVIAOZIN3/id1/saves/*.sav", "{steam}/steamapps/common/AVIAOZIN3/id1/autosave/*.sav", "{steam}/steamapps/common/AVIAOZIN3/mg1/saves/*.sav", "{steam}/steamapps/common/AVIAOZIN3/mg1/*.sav", "{steam}/steamapps/common/AVIAOZIN3/id1/*.sav"]
+pipeline = ["latin1"]
