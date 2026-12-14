@@ -1,0 +1,44 @@
+id = "sonic-adventure-2"
+name = "Sonic Adventure 2"
+version = "1.0.0"
+description = "Main save, Chao Garden saves and display settings."
+steam_app_id = 213610
+min_app_version = "0.1.2"
+notes = [
+  "The saves live in the install folder (resource/gd_PC/SAVEDATA), in the Dreamcast memory card layout the PC port kept.",
+  "Snapshots and restore only: the binary save isn't decoded into fields (the Raw hex view still shows the bytes).",
+  "UserConfig.cfg holds the resolution, fullscreen and language as XML and can be edited in the text view.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "main"
+label = "Main and Chao saves"
+paths = ["{steam}/steamapps/common/Sonic Adventure 2/resource/gd_PC/SAVEDATA/*"]
+
+[[save]]
+id = "config"
+label = "Display settings"
+paths = ["{steam}/steamapps/common/Sonic Adventure 2/Config/UserConfig.cfg"]
+pipeline = ["utf8"]
+
+[[save.field]]
+regex = 'Width="(\d+)"'
+label = "Width"
+type = "int"
+
+[[save.field]]
+regex = 'Height="(\d+)"'
+label = "Height"
+type = "int"
+
+[[save.field]]
+regex = 'FullScreen="([01])"'
+label = "Fullscreen"
+type = "choice"
+options = { "0" = "Windowed", "1" = "Fullscreen" }
+
+[[save.field]]
+regex = 'RefreshRate="(\d+)"'
+label = "Refresh rate"
+type = "int"
