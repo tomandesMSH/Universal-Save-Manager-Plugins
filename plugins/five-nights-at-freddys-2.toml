@@ -1,0 +1,42 @@
+id = "five-nights-at-freddys-2"
+name = "Five Nights at Freddy's 2"
+version = "1.0.0"
+description = "Current night and unlocked extras."
+steam_app_id = 332800
+min_app_version = "0.1.2"
+notes = [
+  "The save is the Clickteam INI file `freddy2` (no extension) in AppData/Roaming/MMFApplications.",
+  "Unlock keys such as beatgame, beat6 and beat7 appear only after you reach them.",
+  "Close the game before writing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{appdata}/MMFApplications/freddy2"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '(?m)^level=(\d+)\r?$'
+label = "Night"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^cine=(\d+)\r?$'
+label = "Cutscene progress"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^beatgame=(\d+)\r?$'
+label = "Beat the game (1 = yes)"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^beat6=(\d+)\r?$'
+label = "Beat night 6 (1 = yes)"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^beat7=(\d+)\r?$'
+label = "Beat night 7 (1 = yes)"
+type = "int"
