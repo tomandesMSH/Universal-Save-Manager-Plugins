@@ -157,6 +157,23 @@
       ]
     },
     {
+      "id": "crypt-of-the-necrodancer",
+      "name": "Crypt of the NecroDancer",
+      "version": "1.0.0",
+      "description": "Diamonds and unlocks in the Synchrony user file (Lua text), options and the encrypted run save for snapshots.",
+      "steam_app_id": 247080,
+      "min_app_version": "0.1.2",
+      "file": "plugins/crypt-of-the-necrodancer.toml",
+      "sha256": "c1f90eb344a2c0eb8257c500f8b428c6d8d1d9c3c1a26b82d324a40e38df14fa",
+      "paths": [
+        "{appdata}/NecroDancer/SynchronyUser_*.lua",
+        "{appdata}/NecroDancer/SynchronyOptions.lua",
+        "{appdata}/NecroDancer/userconfig.json",
+        "{appdata}/NecroDancer/ConfigKeys.dat",
+        "{localappdata}/NecroDancer/saves/*.necrosave"
+      ]
+    },
+    {
       "id": "cube-escape-collection",
       "name": "Cube Escape Collection",
       "version": "1.0.0",
