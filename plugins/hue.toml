@@ -1,15 +1,84 @@
 id = "hue"
 name = "Hue"
-version = "1.0.0"
-description = "Cloud save, for snapshots."
+version = "2.0.0"
+description = "Current level and region, unlocked colours, beakers, letters and regions, and volumes, decoded from the Steam Cloud save."
+min_app_version = "0.1.14"
 steam_app_id = 383270
 notes = [
-  "The save is a binary file in Steam Cloud.",
-  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
-  "Close the game before restoring.",
+  "The unlock fields are bit masks: bit n set means item n is unlocked. All colours = 1005, all 28 beakers = 268435455, all 18 letters = 262143, all 8 regions = 255.",
+  "The game also keeps progress in its own settings and adds the cloud save's unlocks on top, so setting bits here unlocks things, but clearing bits doesn't take them away.",
+  "Close the game before editing or restoring.",
 ]
 
 [[save]]
 id = "save"
 label = "Save"
 paths = ["{steam_userdata}/*/383270/remote/cloudsave.bin"]
+pipeline = [{ codec = "record", fields = [
+  { name = "current_level", type = "str_i32" },
+  { name = "last_door", type = "i32" },
+  { name = "door_offset_x", type = "f32" },
+  { name = "door_offset_y", type = "f32" },
+  { name = "door_offset_z", type = "f32" },
+  { name = "colours_unlocked", type = "i32" },
+  { name = "collectables_unlocked", type = "i32" },
+  { name = "letters_unlocked", type = "i32" },
+  { name = "regions_unlocked", type = "i32" },
+  { name = "tutorials_completed", type = "i32" },
+  { name = "events_triggered", type = "i32" },
+  { name = "options", type = "i32" },
+  { name = "music_volume", type = "f32" },
+  { name = "sound_volume", type = "f32" },
+  { name = "controls", type = "str_i32" },
+  { name = "current_region", type = "i32" },
+] }]
+
+  [[save.field]]
+  group = "Progress"
+  label = "Current region"
+  path = "current_region"
+  type = "choice"
+  options = { 0 = "Village", 1 = "Caves", 2 = "Water", 3 = "Fire", 4 = "Tech", 5 = "Temple", 6 = "Island", 7 = "University" }
+
+  [[save.field]]
+  group = "Progress"
+  label = "Current level"
+  path = "current_level"
+  type = "string"
+  warning = "Must be a level name the game knows, such as one from another save."
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Colours (bit mask, all = 1005)"
+  path = "colours_unlocked"
+  type = "int"
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Beakers (bit mask, all = 268435455)"
+  path = "collectables_unlocked"
+  type = "int"
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Letters (bit mask, all = 262143)"
+  path = "letters_unlocked"
+  type = "int"
+
+  [[save.field]]
+  group = "Unlocks"
+  label = "Regions (bit mask, all = 255)"
+  path = "regions_unlocked"
+  type = "int"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Music volume (0 to 1)"
+  path = "music_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Sound volume (0 to 1)"
+  path = "sound_volume"
+  type = "float"

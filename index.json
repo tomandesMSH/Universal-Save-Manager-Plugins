@@ -422,12 +422,12 @@
     {
       "id": "hue",
       "name": "Hue",
-      "version": "1.0.0",
-      "description": "Cloud save, for snapshots.",
+      "version": "2.0.0",
+      "description": "Current level and region, unlocked colours, beakers, letters and regions, and volumes, decoded from the Steam Cloud save.",
       "steam_app_id": 383270,
-      "min_app_version": null,
+      "min_app_version": "0.1.14",
       "file": "plugins/hue.toml",
-      "sha256": "907cf037e3e5f6b595064a502d5ba141e460be112bf7aaffffae15d443bba20b",
+      "sha256": "e8005ca4e3abe6023836575b9236f0837a763356b92755573cf1e8849b25e3fe",
       "paths": [
         "{steam_userdata}/*/383270/remote/cloudsave.bin"
       ]
