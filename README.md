@@ -9,6 +9,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Ballatory | Cash, prestige count, stages, play time; settings and player data (UTF-16 JSON) |
 | BOMMY | Level, XP, unlock coins (Godot encrypted, keyed to the Steam ID), settings |
 | Bots Are Stupid | Audio, campaign progress, display options (base64 key=value) |
+| BRAZILIAN DRUG DEALER 3 | Volume, music, sensitivity, FOV, gamma, crosshair, window size (QSS-M config.cfg); Quake save games as snapshots |
 | Brno Transit | Settings (krtek.cfg), save for snapshots |
 | Brotato | Profile progress, run in progress, settings |
 | Buckshot Roulette | Double or Nothing stats (cash, rounds), options (Godot binary) |

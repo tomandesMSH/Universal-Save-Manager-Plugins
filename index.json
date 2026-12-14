@@ -74,6 +74,25 @@
       ]
     },
     {
+      "id": "brazilian-drug-dealer-3",
+      "name": "BRAZILIAN DRUG DEALER 3",
+      "version": "1.0.0",
+      "description": "Quake engine (QSS-M) settings and save games.",
+      "steam_app_id": 3191050,
+      "min_app_version": "0.1.2",
+      "file": "plugins/brazilian-drug-dealer-3.toml",
+      "sha256": "0b145e2a594a6a9e0457a685c9b78456c81d18efd9f61166be62671217456906",
+      "paths": [
+        "{steam}/steamapps/common/AVIAOZIN3/mg1/config.cfg",
+        "{steam}/steamapps/common/AVIAOZIN3/id1/config.cfg",
+        "{steam}/steamapps/common/AVIAOZIN3/id1/saves/*.sav",
+        "{steam}/steamapps/common/AVIAOZIN3/id1/autosave/*.sav",
+        "{steam}/steamapps/common/AVIAOZIN3/mg1/saves/*.sav",
+        "{steam}/steamapps/common/AVIAOZIN3/mg1/*.sav",
+        "{steam}/steamapps/common/AVIAOZIN3/id1/*.sav"
+      ]
+    },
+    {
       "id": "brno-transit",
       "name": "Brno Transit",
       "version": "1.0.0",
