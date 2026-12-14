@@ -957,6 +957,23 @@
       ]
     },
     {
+      "id": "tcg-card-shop-simulator",
+      "name": "TCG Card Shop Simulator",
+      "version": "1.0.0",
+      "description": "Coins, fame, shop level and XP, day, unlocked shop and warehouse rooms and player name per save slot, plus the binary saves for snapshots.",
+      "steam_app_id": 3070070,
+      "min_app_version": null,
+      "file": "plugins/tcg-card-shop-simulator.toml",
+      "sha256": "4b516d3e65d1d9f456138feed3a19e058ff0f0aac163486a15a1a5a716f2dac3",
+      "paths": [
+        "{locallow}/OPNeonGames/Card Shop Simulator/savedGames_Release?.json",
+        "{locallow}/OPNeonGames/Card Shop Simulator/savedGames_ReleaseBackupFile?.json",
+        "{locallow}/OPNeonGames/Card Shop Simulator/savedGames_Release?.gd",
+        "{locallow}/OPNeonGames/Card Shop Simulator/savedGames_ReleaseBackupFile?.gd",
+        "{locallow}/OPNeonGames/Card Shop Simulator/savedGames_KeybindSetting.gd"
+      ]
+    },
+    {
       "id": "binding-of-isaac-rebirth",
       "name": "The Binding of Isaac: Rebirth",
       "version": "1.0.0",

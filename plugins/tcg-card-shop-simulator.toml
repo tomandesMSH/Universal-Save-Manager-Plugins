@@ -1,0 +1,87 @@
+id = "tcg-card-shop-simulator"
+name = "TCG Card Shop Simulator"
+version = "1.0.0"
+description = "Coins, fame, shop level and XP, day, unlocked shop and warehouse rooms and player name per save slot, plus the binary saves for snapshots."
+steam_app_id = 3070070
+notes = [
+  "The game loads savedGames_ReleaseN.json first; the .gd file next to it is a BinaryFormatter copy it falls back to.",
+  "Coins are kept twice. When the precise value is lower than Coins, the game raises it to Coins, so raising Coins is enough; to lower your money, set both.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{locallow}/OPNeonGames/Card Shop Simulator/savedGames_Release?.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Coins"
+  path = "m_CoinAmount"
+  type = "float"
+
+  [[save.field]]
+  group = "Money"
+  label = "Coins (precise)"
+  path = "m_CoinAmountDouble"
+  type = "float"
+
+  [[save.field]]
+  group = "Shop"
+  label = "Fame"
+  path = "m_FamePoint"
+  type = "int"
+
+  [[save.field]]
+  group = "Shop"
+  label = "Shop level"
+  path = "m_ShopLevel"
+  type = "int"
+
+  [[save.field]]
+  group = "Shop"
+  label = "Shop XP"
+  path = "m_ShopExpPoint"
+  type = "int"
+
+  [[save.field]]
+  group = "Shop"
+  label = "Current day"
+  path = "m_CurrentDay"
+  type = "int"
+
+  [[save.field]]
+  group = "Rooms"
+  label = "Unlocked shop rooms"
+  path = "m_UnlockRoomCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Rooms"
+  label = "Warehouse unlocked"
+  path = "m_IsWarehouseRoomUnlocked"
+  type = "bool"
+
+  [[save.field]]
+  group = "Rooms"
+  label = "Unlocked warehouse rooms"
+  path = "m_UnlockWarehouseRoomCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Player"
+  label = "Player name"
+  path = "m_PlayerName"
+  type = "string"
+
+[[save]]
+id = "backups"
+label = "Game's own backups"
+paths = ["{locallow}/OPNeonGames/Card Shop Simulator/savedGames_ReleaseBackupFile?.json"]
+pipeline = ["utf8", "json"]
+
+[[save]]
+id = "binary"
+label = "Binary saves and key bindings"
+paths = ["{locallow}/OPNeonGames/Card Shop Simulator/savedGames_Release?.gd", "{locallow}/OPNeonGames/Card Shop Simulator/savedGames_ReleaseBackupFile?.gd", "{locallow}/OPNeonGames/Card Shop Simulator/savedGames_KeybindSetting.gd"]
