@@ -1,0 +1,19 @@
+id = "sonic-superstars"
+name = "Sonic Superstars"
+version = "1.0.0"
+description = "Story and system data, for snapshots."
+steam_app_id = 2022670
+notes = [
+  "The saves are JSON wrappers around encrypted PackedData, so this plugin keeps snapshots and restores them; there are no fields.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "story"
+label = "Story data"
+paths = ["{appdata}/SEGA/SonicSuperstars/Steam/*/SonicSuperstarsStoryData.bin"]
+
+[[save]]
+id = "system"
+label = "System data"
+paths = ["{appdata}/SEGA/SonicSuperstars/Steam/*/SonicSuperstarsSystemData.bin"]
