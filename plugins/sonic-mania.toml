@@ -1,0 +1,24 @@
+id = "sonic-mania"
+name = "Sonic Mania"
+version = "1.0.0"
+description = "Save slots, options, time attack records and replays in Steam Cloud, for snapshots."
+steam_app_id = 584400
+notes = [
+  "The files are fixed-size RSDK binary data, kept as snapshots and restored; there are no fields yet.",
+  "Close the game before restoring, and let Steam Cloud finish syncing.",
+]
+
+[[save]]
+id = "save"
+label = "Save slots"
+paths = ["{steam_userdata}/*/584400/remote/SaveData.bin"]
+
+[[save]]
+id = "options"
+label = "Options"
+paths = ["{steam_userdata}/*/584400/remote/Options.bin"]
+
+[[save]]
+id = "time_attack"
+label = "Time attack and replays"
+paths = ["{steam_userdata}/*/584400/remote/TimeAttackDB.bin", "{steam_userdata}/*/584400/remote/ReplayDB.bin", "{steam_userdata}/*/584400/remote/Replay_*.bin"]
