@@ -1,0 +1,21 @@
+id = "samorost-1"
+name = "Samorost 1"
+version = "1.0.0"
+description = "Resume point (current scene)."
+steam_app_id = 1580970
+min_app_version = "0.1.23"
+notes = [
+  "The save is a Flash SharedObject (resume.sol) holding the scene to resume from.",
+  "Close the game before writing or restoring.",
+]
+
+[[save]]
+id = "resume"
+label = "Resume point"
+paths = ["{appdata}/amanitadesign.samorost1/Local Store/#SharedObjects/*/*/resume.sol"]
+pipeline = ["sol"]
+
+[[save.field]]
+path = "data.level"
+label = "Scene to resume"
+type = "string"
