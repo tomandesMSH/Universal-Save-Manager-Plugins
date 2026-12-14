@@ -16,6 +16,20 @@
       ]
     },
     {
+      "id": "a-little-to-the-left",
+      "name": "A Little to the Left",
+      "version": "1.0.0",
+      "description": "New Game+, Daily Tidy streaks and settings, decoded from the shifted JSON save; completed levels in the JSON view.",
+      "steam_app_id": 1629520,
+      "min_app_version": "0.1.16",
+      "file": "plugins/a-little-to-the-left.toml",
+      "sha256": "9594f66786b5efb527180231924d72fb964946e7ccd07a9a6478a6299ecdd9a6",
+      "paths": [
+        "{locallow}/maxinferno/A Little To The Left/save1.json",
+        "{locallow}/maxinferno/A Little To The Left/save1.json.tmp"
+      ]
+    },
+    {
       "id": "bommy",
       "name": "BOMMY",
       "version": "1.0.0",
