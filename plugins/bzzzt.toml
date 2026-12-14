@@ -1,6 +1,6 @@
 id = "bzzzt"
 name = "BZZZT"
-version = "1.0.0"
+version = "2.0.0"
 description = "Deaths, autodestructs, jumps, play time, difficulty and highest level per slot, decoded from the BinaryFormatter save."
 min_app_version = "0.1.7"
 steam_app_id = 1293170
