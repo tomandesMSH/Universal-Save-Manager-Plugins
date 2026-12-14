@@ -15,6 +15,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Celeste | Save slots (name, assist and variant options, totals), settings |
 | Chants of Sennaar | Journal, places and save slots, MD5 header kept valid |
 | Cookie Clicker | Steam save: cookies, clicks, heavenly chips, sugar lumps, bakery name |
+| Crypt of the NecroDancer | Diamonds and unlocks (Synchrony Lua text), options; encrypted run save for snapshots |
 | Cube Escape Collection | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Cube Escape: Paradox | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Cuphead | All three save slots |

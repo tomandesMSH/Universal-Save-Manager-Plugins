@@ -1,0 +1,33 @@
+id = "crypt-of-the-necrodancer"
+name = "Crypt of the NecroDancer"
+version = "1.0.0"
+description = "Diamonds and unlocks in the Synchrony user file (Lua text), options and the encrypted run save for snapshots."
+min_app_version = "0.1.2"
+steam_app_id = 247080
+notes = [
+  "SynchronyUser_<id>.lua is a Lua table in plain text: progression.unlocks.user lists unlocked enemies and items by zone, statistics.personal your records. Edit it in the text view; keep it valid Lua.",
+  "The run in progress (saves/autoSave.necrosave) is encrypted, so it's snapshots only.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "user"
+label = "User progression"
+paths = ["{appdata}/NecroDancer/SynchronyUser_*.lua"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Progression"
+  label = "Diamonds"
+  regex = '(?m)^\s*\["progression\.diamondCounter"\] = (\d+),\r?$'
+  type = "int"
+
+[[save]]
+id = "options"
+label = "Options"
+paths = ["{appdata}/NecroDancer/SynchronyOptions.lua", "{appdata}/NecroDancer/userconfig.json", "{appdata}/NecroDancer/ConfigKeys.dat"]
+
+[[save]]
+id = "run"
+label = "Run in progress"
+paths = ["{localappdata}/NecroDancer/saves/*.necrosave"]
