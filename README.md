@@ -15,6 +15,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Buster JAM! Demo | Campaign coins and save point (JSON), settings |
 | BZZZT | Deaths, autodestructs, jumps, play time, difficulty, highest level per slot (BinaryFormatter) |
 | Celeste | Save slots (name, assist and variant options, totals), settings |
+| Chained Together | Checkpoints, biome saves, display and input settings (Unreal GVAS) |
 | Chants of Sennaar | Journal, places and save slots, MD5 header kept valid |
 | Cookie Clicker | Steam save: cookies, clicks, heavenly chips, sugar lumps, bakery name |
 | Crypt of the NecroDancer | Diamonds and unlocks (Synchrony Lua text), options; encrypted run save for snapshots |
