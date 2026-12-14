@@ -45,6 +45,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Level Devil | Deaths, last played level, achievements, beaten levels, settings (Defold save) |
 | Luck be a Landlord | Run in progress (coins, landlord HP), lifetime stats, settings |
 | Machinarium | Save and backup (snapshots) |
+| MECCHA CHAMELEON | Online player and session names, settings (Unreal GVAS, UE 5.6) |
 | Megabonk | Progression, stats, controller config (snapshots) |
 | Mewgenics | Gold, food, day, adventure coins and food, storage upgrades, boss countdown (SQLite) |
 | Mini Metro | Profile and display settings |

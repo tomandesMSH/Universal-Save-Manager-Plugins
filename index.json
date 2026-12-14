@@ -591,6 +591,20 @@
       ]
     },
     {
+      "id": "meccha-chameleon",
+      "name": "MECCHA CHAMELEON",
+      "version": "1.0.0",
+      "description": "Player and session names in the online save data, and the settings save, decoded from the Unreal saves.",
+      "steam_app_id": 4704690,
+      "min_app_version": "0.1.17",
+      "file": "plugins/meccha-chameleon.toml",
+      "sha256": "1ec666c62adbf04e7082f129af54f5739bddfd48de1b5cdd502413c84a5f3052",
+      "paths": [
+        "{localappdata}/Chameleon/Saved/SaveGames/cLeon_*.sav",
+        "{localappdata}/Chameleon/Saved/SaveGames/*_SETTING.sav"
+      ]
+    },
+    {
       "id": "megabonk",
       "name": "Megabonk",
       "version": "1.0.0",
