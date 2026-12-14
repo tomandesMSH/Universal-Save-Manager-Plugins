@@ -431,6 +431,21 @@
       ]
     },
     {
+      "id": "fortune-mill",
+      "name": "Fortune Mill",
+      "version": "1.0.0",
+      "description": "World currencies, secret currencies, magic rank and XP, pachinko balls, fuel, tokens, gems, NG+ and more, decoded from the binary save.",
+      "steam_app_id": 4731620,
+      "min_app_version": "0.1.20",
+      "file": "plugins/fortune-mill.toml",
+      "sha256": "67d443bde802392722b93923de03f65f64cfc0dc536284e77a4a290b420eaf65",
+      "paths": [
+        "{appdata}/Godot/app_userdata/Fortune Mill/save_game.sav",
+        "{appdata}/Godot/app_userdata/Fortune Mill/LM.sav",
+        "{appdata}/Godot/app_userdata/Fortune Mill/prefs.sav"
+      ]
+    },
+    {
       "id": "gamblers-table",
       "name": "Gamblers Table",
       "version": "1.0.0",

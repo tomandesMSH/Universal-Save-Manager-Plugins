@@ -34,6 +34,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Fever Meme | Current level, deaths, PIN digits and story flags (Unreal GVAS, UE 5.4) |
 | Fish to Dish: Idle Sushi | Money, cook level and XP (block XOR scrambled JSON) |
 | Forager | Coins, bank, level, skill points, health, energy, XP per slot, and every zone, decoded from .cin files |
+| Fortune Mill | World and secret currencies, magic, pachinko balls, fuel, tokens, zenith gems, NG+, settings (binary record) |
 | Gamblers Table | Money (kept as text), table, helpers, options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
 | Gish | Screen size, fullscreen and volumes; progress file for snapshots |
@@ -186,11 +187,11 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `amf3` | bytes → json | Flash / AIR AMF3 value (Rusty Lake saves); app 0.1.5 |
 | `hash_prefix` | text → text | header starting with the hex hash of the data after `separator`; `hash = "md5"` (or sha1, sha256), `uppercase = true`, `ascii` hashes like .NET Encoding.ASCII; app 0.1.8 |
 | `pse_savegame` | bytes → bytes | "PSE savegame" container (Polda 7): header with sizes, zlib, XOR 0x6A; sizes rewritten on save; app 0.1.10 |
-| `pse_entries` | bytes → json | the `[size][name ][value]` entries inside it; single varints as numbers, other values as `{"$hex"}`; app 0.1.10 |
+| `pse_entries` | bytes → json | the `[size][name\0][value]` entries inside it; single varints as numbers, other values as `{"$hex"}`; app 0.1.10 |
 | `forager_cin` | bytes → json | Forager `.cin`: chunk container, key table and typed records; arrays as `{type, items}`, bitsets as strings of 0 and 1; app 0.1.11 |
 | `defold_table` | bytes → json | Defold `sys.save` Lua table ("HDTB"); integer keys as `#n`; app 0.1.12 |
 | `hades_sav` | bytes → json | Hades `.sav`: SGB1 header with adler32, LZ4 block of luabins Lua state; number keys as `#n`, boolean keys as `!true`/`!false`; app 0.1.13 |
-| `record` | bytes → json | Named fields one after another: `u8`..`i64`, `f32`, `f64`, `bool`, `str_i32` (i32 length, Latin-1) and `str7bit` (.NET BinaryWriter); bytes after the last field are kept; app 0.1.14 |
+| `record` | bytes → json | Named fields one after another: `u8`..`i64`, `f32`, `f64`, `bool`, `str_i32` (i32 length, Latin-1) and `str7bit` (.NET BinaryWriter); bytes after the last field are kept; app 0.1.14. From 0.1.20: `count = N` for arrays, `bias = B` for numbers stored with B added, and `bigint` (.NET BigInteger, u32 length, shown as decimal text) |
 | `sqlite_kv` | bytes → json | SQLite database: each two-column table keyed by its primary key becomes an object of key → value, blobs as `{"blob": base64}`; only edited rows are written; app 0.1.15 |
 | `utf16le` | bytes → text | UTF-16 little endian; keeps a BOM if the file had one; app 0.1.16 |
 | `char_shift` | text → text | Moves every character by `by` code points and back on write; app 0.1.16 |
