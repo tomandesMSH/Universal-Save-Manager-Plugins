@@ -1,0 +1,46 @@
+id = "the-troll-game"
+name = "The Troll Game"
+version = "1.0.0"
+description = "Current level, death count, the PIN digits and story flags, decoded from the Unreal save."
+min_app_version = "0.1.17"
+notes = [
+  "TrollSave.sav is an Unreal Engine 5.4 save; the app shows its properties as JSON. PINDigits holds the code the game picked for you.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{localappdata}/TheTrollGame/Saved/SaveGames/*.sav"]
+pipeline = ["gvas"]
+
+  [[save.field]]
+  group = "Progress"
+  label = "Current level"
+  path = "properties.CurrentLevel.value"
+  type = "string"
+  warning = "Must be a map name from the game, such as one from another save."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Deaths"
+  path = "properties.DeathCount.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "PIN digits"
+  path = "properties.PINDigits.value"
+  type = "json"
+
+  [[save.field]]
+  group = "Flags"
+  label = "Game begun"
+  path = "properties.HasBegunGame?.value"
+  type = "bool"
+
+  [[save.field]]
+  group = "Flags"
+  label = "Seen the message"
+  path = "properties.HasSeenTheMessage?.value"
+  type = "bool"
