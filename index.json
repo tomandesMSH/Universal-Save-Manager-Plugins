@@ -447,6 +447,20 @@
       ]
     },
     {
+      "id": "gish",
+      "name": "Gish",
+      "version": "1.0.0",
+      "description": "Screen size, fullscreen and volumes in config2.txt as fields; the progress file for snapshots.",
+      "steam_app_id": 9500,
+      "min_app_version": "0.1.2",
+      "file": "plugins/gish.toml",
+      "sha256": "a10fbd52d3749a3d00b43352a3629734d08bd5bd46da8edce43423da308c45e2",
+      "paths": [
+        "{documents}/Gish/gish.prg",
+        "{documents}/Gish/config2.txt"
+      ]
+    },
+    {
       "id": "hacknet",
       "name": "Hacknet",
       "version": "1.0.0",

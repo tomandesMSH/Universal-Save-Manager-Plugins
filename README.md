@@ -35,6 +35,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Forager | Coins, bank, level, skill points, health, energy, XP per slot, and every zone, decoded from .cin files |
 | Gamblers Table | Money (kept as text), table, helpers, options |
 | Geometry Dash | CCGameManager and CCLocalLevels as XML |
+| Gish | Screen size, fullscreen and volumes; progress file for snapshots |
 | Hacknet | Account saves: faction standing, your PC's password and security |
 | Hades | Darkness, Gemstones, Chthonic Keys, Nectar, Diamonds, Titan Blood, Ambrosia, current run Obols and health (LZ4 Lua state) |
 | Hollow Knight | Save slots, decrypted to JSON |
