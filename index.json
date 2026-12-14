@@ -1475,6 +1475,21 @@
       ]
     },
     {
+      "id": "the-sims-4",
+      "name": "The Sims 4",
+      "version": "1.0.0",
+      "description": "Save slots, and game options (volumes, resolution, autonomy, aging).",
+      "steam_app_id": 1222670,
+      "min_app_version": "0.1.2",
+      "file": "plugins/the-sims-4.toml",
+      "sha256": "28fb1877f344456cc884a1bba43d19f168bd76543ec58e522a76957e0a4a4787",
+      "paths": [
+        "{documents}/Electronic Arts/The Sims 4/saves/Slot_*.save",
+        "{documents}/Electronic Arts/The Sims 4/saves/Slot_*.save.ver*",
+        "{documents}/Electronic Arts/The Sims 4/Options.ini"
+      ]
+    },
+    {
       "id": "trashy-cashy",
       "name": "Trashy Cashy",
       "version": "1.0.0",
