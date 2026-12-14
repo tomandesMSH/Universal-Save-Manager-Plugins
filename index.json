@@ -1112,6 +1112,20 @@
       ]
     },
     {
+      "id": "sonic-adventure-2",
+      "name": "Sonic Adventure 2",
+      "version": "1.0.0",
+      "description": "Main save, Chao Garden saves and display settings.",
+      "steam_app_id": 213610,
+      "min_app_version": "0.1.2",
+      "file": "plugins/sonic-adventure-2.toml",
+      "sha256": "37c15f14f6e8bc759aab9717bd0a45c963f5fa12d145a02dfefa17798aef3e16",
+      "paths": [
+        "{steam}/steamapps/common/Sonic Adventure 2/resource/gd_PC/SAVEDATA/*",
+        "{steam}/steamapps/common/Sonic Adventure 2/Config/UserConfig.cfg"
+      ]
+    },
+    {
       "id": "sonic-mania",
       "name": "Sonic Mania",
       "version": "1.0.0",

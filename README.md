@@ -81,6 +81,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Rusty Lake Hotel | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Samsara Room | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
+| Sonic Adventure 2 | Display resolution, fullscreen, refresh rate; main and Chao saves as snapshots |
 | Sonic Mania | Save slots, options, time attack records and replays (Steam Cloud; snapshots) |
 | Sonic Superstars | Story and system data (encrypted; snapshots) |
 | SONIC X SHADOW GENERATIONS | Game save, system data and screen settings (snapshots) |
