@@ -1,0 +1,14 @@
+id = "unrailed"
+name = "Unrailed!"
+version = "1.0.0"
+description = "Save slots, the autosave, progress and achievements, for snapshots."
+steam_app_id = 1016920
+notes = [
+  "The saves are encrypted, so this plugin keeps snapshots and restores them; there are no fields.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves and progress"
+paths = ["{localappdata}/Daedalic Entertainment GmbH/Unrailed/GameState/AllPlayers/SaveGames/*.sav"]
