@@ -1,0 +1,530 @@
+id = "rhythm-doctor"
+name = "Rhythm Doctor"
+version = "1.0.0"
+description = "Level ranks and settings for the three save slots."
+steam_app_id = 774181
+min_app_version = "0.1.1"
+notes = [
+  "The saves are JSON files in the User folder inside the game's install folder; the .old files are the game's own backups.",
+  "A rank field only shows for levels the slot has reached. S+ and the other plus ranks are perfect clears; NotFinished hides the rank.",
+  "Close the game before writing or restoring.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{steam}/steamapps/common/Rhythm Doctor/User/slot*.rdsave", "{steam}/steamapps/common/Rhythm Doctor/User/slot*.rdsave.old"]
+pipeline = ["utf8", "json"]
+
+[[save.field]]
+path = "Level_OrientalTechno_rank"
+label = "OrientalTechno"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_OrientalDubstep_rank"
+label = "OrientalDubstep"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Intimate_rank"
+label = "Intimate"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_IntimateH_rank"
+label = "IntimateH"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_OrientalInsomniac_rank"
+label = "OrientalInsomniac"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_InsomniacHard_rank"
+label = "InsomniacHard"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Lofi_rank"
+label = "Lofi"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_CareLess_rank"
+label = "CareLess"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_SVT_rank"
+label = "SVT"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Unreachable_rank"
+label = "Unreachable"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Smokin_rank"
+label = "Smokin"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Pomeranian_rank"
+label = "Pomeranian"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_SongOfTheSea_rank"
+label = "SongOfTheSea"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_SongOfTheSeaH_rank"
+label = "SongOfTheSeaH"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Boss2_rank"
+label = "Boss2"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_BeansHopper_rank"
+label = "BeansHopper"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Garden_rank"
+label = "Garden"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Lounge_rank"
+label = "Lounge"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Classy_rank"
+label = "Classy"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_ClassyH_rank"
+label = "ClassyH"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_DistantDuet_rank"
+label = "DistantDuet"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_DistantDuetH_rank"
+label = "DistantDuetH"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_GAndTonic_rank"
+label = "GAndTonic"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_ArtExercise_rank"
+label = "ArtExercise"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Lesmis_rank"
+label = "Lesmis"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Heldbeats_rank"
+label = "Heldbeats"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Rollerdisco_rank"
+label = "Rollerdisco"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Invisible_rank"
+label = "Invisible"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_InvisibleH_rank"
+label = "InvisibleH"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Steinway_rank"
+label = "Steinway"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_SteinwayH_rank"
+label = "SteinwayH"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_KnowYou_rank"
+label = "KnowYou"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Murmurs_rank"
+label = "Murmurs"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_LuckyBreak_rank"
+label = "LuckyBreak"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Injury_rank"
+label = "Injury"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Freezeshot_rank"
+label = "Freezeshot"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_FreezeshotH_rank"
+label = "FreezeshotH"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_AthleteTherapy_rank"
+label = "AthleteTherapy"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_StevensonsTango_rank"
+label = "StevensonsTango"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_RhythmWeightlifter_rank"
+label = "RhythmWeightlifter"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_AthleteFinale_rank"
+label = "AthleteFinale"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_HaileyDuet_rank"
+label = "HaileyDuet"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_EdegaPerformance_rank"
+label = "EdegaPerformance"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_EdegaRave_rank"
+label = "EdegaRave"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_PaigesReckoning_rank"
+label = "PaigesReckoning"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Blurred_rank"
+label = "Blurred"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Bitterness_rank"
+label = "Bitterness"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Montage_rank"
+label = "Montage"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Montage2_rank"
+label = "Montage2"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_FourChannel_rank"
+label = "FourChannel"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_GongXi_rank"
+label = "GongXi"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_HelpingHands_rank"
+label = "HelpingHands"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Unbeatable_rank"
+label = "Unbeatable"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_MeetAndTweet_rank"
+label = "MeetAndTweet"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_VividStasis_rank"
+label = "VividStasis"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_SparkLine_rank"
+label = "SparkLine"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Beatblock_rank"
+label = "Beatblock"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_BlackestLuxuryCar_rank"
+label = "BlackestLuxuryCar"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_TapeStopNight_rank"
+label = "TapeStopNight"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_The90sDecision_rank"
+label = "The90sDecision"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_EighthDelay_rank"
+label = "EighthDelay"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_EighthDelayH_rank"
+label = "EighthDelayH"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Boss2Hard_rank"
+label = "Boss2Hard"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_FlyAway_rank"
+label = "FlyAway"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_Lean_rank"
+label = "Lean"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save.field]]
+path = "Level_FinalRemix_rank"
+label = "FinalRemix"
+group = "Level ranks"
+type = "choice"
+options = { "NotFinished" = "Not finished", "F" = "F", "F+" = "F+", "D" = "D", "D+" = "D+", "C" = "C", "C+" = "C+", "B" = "B", "B+" = "B+", "A" = "A", "A+" = "A+", "S" = "S", "S+" = "S+", "F-" = "F-", "D-" = "D-", "C-" = "C-", "B-" = "B-", "A-" = "A-", "S-" = "S-", "NotAvailable" = "Not available", "NeverSelected" = "Never selected" }
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{steam}/steamapps/common/Rhythm Doctor/User/settings.rdsave", "{steam}/steamapps/common/Rhythm Doctor/User/settings.rdsave.old"]
+pipeline = ["utf8", "json"]
+
+[[save.field]]
+path = "global_volume"
+label = "Volume (0 to 10)"
+type = "int"
+
+[[save.field]]
+path = "latency"
+label = "Latency"
+type = "float"
+
+[[save.field]]
+path = "calibration_i"
+label = "Input calibration (P1)"
+type = "float"
+
+[[save.field]]
+path = "calibration_i_P2"
+label = "Input calibration (P2)"
+type = "float"
+
+[[save.field]]
+path = "calibration_v"
+label = "Visual calibration"
+type = "float"
+
+[[save.field]]
+path = "VSync"
+label = "VSync"
+type = "bool"
+
+[[save.field]]
+path = "narration"
+label = "Narration"
+type = "bool"
+
+[[save.field]]
+path = "swap_p1_and_p2_controls"
+label = "Swap P1 and P2 controls"
+type = "bool"
+
+[[save]]
+id = "scribbles"
+label = "Player scribbles"
+paths = ["{steam}/steamapps/common/Rhythm Doctor/User/scribble*.png"]
