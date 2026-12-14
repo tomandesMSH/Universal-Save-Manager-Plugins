@@ -1132,6 +1132,19 @@
       ]
     },
     {
+      "id": "the-troll-game",
+      "name": "The Troll Game",
+      "version": "1.0.0",
+      "description": "Current level, death count, the PIN digits and story flags, decoded from the Unreal save.",
+      "steam_app_id": null,
+      "min_app_version": "0.1.17",
+      "file": "plugins/the-troll-game.toml",
+      "sha256": "2a6aeb0c5450ed670db380f979982d48a57659c9f16cf0283bf79e678eeb1d80",
+      "paths": [
+        "{localappdata}/TheTrollGame/Saved/SaveGames/*.sav"
+      ]
+    },
+    {
       "id": "trashy-cashy",
       "name": "Trashy Cashy",
       "version": "1.0.0",
