@@ -59,6 +59,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Mini Metro | Profile and display settings |
 | Monument Valley | Chapter progress flags (text view) |
 | Muse Dash | Steam save (Odin binary; snapshots) |
+| My Little Universe | Resources (wood, rock, coins, gems and more), player level and XP, current and unlocked world, play time, frame rate and volume |
 | MyVoiceZoo | Gold, camps, areas, costumes, settings (XOR-scrambled JSON) |
 | Need for Speed Heat | Career save and profile options (snapshots) |
 | Nodebuster | Currencies, level, prestige, unlocks, kill stats, options |
@@ -182,6 +183,8 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `zlib`, `gzip` | bytes → bytes | content round-trips exactly, compressed bytes may differ from the game's |
 | `xor` | bytes → bytes | `key = "..."` or `key_hex = "..."`; `blocks = N` XORs only the start of N equal blocks (app 0.1.5) |
 | `aes_ecb` | bytes → bytes | AES-128/192/256 ECB, PKCS#7; `key` or `key_hex` |
+| `aes_cbc` | bytes → bytes | AES-128/192/256 CBC, PKCS#7; `key` or `key_hex`, and a fixed `iv` or `iv_hex` (16 bytes); without one the IV is the first 16 bytes of the data; app 0.1.21 |
+| `klei` | bytes → bytes | Klei persistent string (Don't Starve Together): `KLEI     1D`, base64, size header and zlib; sizes rewritten on encode; app 0.1.22 |
 | `skip` | bytes → bytes | `bytes = N` header, `tail = N` trailer, both put back on encode |
 | `dotnet_string` | bytes → bytes | .NET BinaryWriter 7-bit length prefix |
 | `struct` | bytes → json | `fields = [{ name, offset, type = "u32", big_endian = false }]`, patches the original bytes |
