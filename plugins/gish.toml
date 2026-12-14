@@ -1,0 +1,51 @@
+id = "gish"
+name = "Gish"
+version = "1.0.0"
+min_app_version = "0.1.2"
+description = "Screen size, fullscreen and volumes in config2.txt as fields; the progress file for snapshots."
+steam_app_id = 9500
+notes = [
+  "gish.prg is a small binary progress file, kept as snapshots only.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "progress"
+label = "Progress"
+paths = ["{documents}/Gish/gish.prg"]
+
+[[save]]
+id = "config"
+label = "Settings"
+paths = ["{documents}/Gish/config2.txt"]
+pipeline = ["utf8"]
+
+  [[save.field]]
+  group = "Display"
+  label = "Screen width"
+  regex = '(?m)^screenwidth=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Screen height"
+  regex = '(?m)^screenheight=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Display"
+  label = "Fullscreen (0 or 1)"
+  regex = '(?m)^fullscreen=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Sound volume"
+  regex = '(?m)^soundvolume=(\d+)\r?$'
+  type = "int"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Music volume"
+  regex = '(?m)^musicvolume=(\d+)\r?$'
+  type = "int"
