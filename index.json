@@ -1249,6 +1249,19 @@
       ]
     },
     {
+      "id": "samorost-1",
+      "name": "Samorost 1",
+      "version": "1.0.0",
+      "description": "Resume point (current scene).",
+      "steam_app_id": 1580970,
+      "min_app_version": "0.1.23",
+      "file": "plugins/samorost-1.toml",
+      "sha256": "3d9cf2bf383f5566ce1908c1497102601b261fc7986a58257118d45f868f0ab8",
+      "paths": [
+        "{appdata}/amanitadesign.samorost1/Local Store/#SharedObjects/*/*/resume.sol"
+      ]
+    },
+    {
       "id": "samorost-3",
       "name": "Samorost 3",
       "version": "1.0.0",
