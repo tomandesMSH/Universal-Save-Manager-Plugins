@@ -1,0 +1,303 @@
+id = "fortune-mill"
+name = "Fortune Mill"
+version = "1.0.0"
+description = "World currencies, secret currencies, magic rank and XP, pachinko balls, fuel, tokens, gems, NG+ and more, decoded from the binary save."
+min_app_version = "0.1.20"
+steam_app_id = 4731620
+notes = [
+  "save_game.sav is a sequence of values written by the game: big numbers (currencies, XP) can be any size and show as text when they don't fit in 64 bits.",
+  "currencyArray and secretCurrencyArray have one entry per world. upgradeLevels and the other lists are the game's own tables.",
+  "LM.sav is the Lethal Mode save, in the same format.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{appdata}/Godot/app_userdata/Fortune Mill/save_game.sav", "{appdata}/Godot/app_userdata/Fortune Mill/LM.sav"]
+pipeline = [{ codec = "record", fields = [
+  { name = "version", type = "u32" },
+  { name = "currencyArray", type = "bigint", count = 6 },
+  { name = "secretCurrencyArray", type = "bigint", count = 6 },
+  { name = "upgradeLevels", type = "i64", bias = 65536, count = 232 },
+  { name = "secretShopLevels", type = "i64", bias = 65536, count = 20 },
+  { name = "magicRank", type = "i64", bias = 65536 },
+  { name = "magicXP", type = "bigint" },
+  { name = "magicStats", type = "i64", bias = 65536, count = 9 },
+  { name = "trialMulti", type = "f64" },
+  { name = "shadowRealmSkeletons", type = "i64", bias = 65536 },
+  { name = "jackpotGot", type = "bool", count = 5 },
+  { name = "bestTicketWin", type = "bigint", count = 5 },
+  { name = "ticketLevel", type = "i64", bias = 65536, count = 5 },
+  { name = "ticketXp", type = "bigint", count = 5 },
+  { name = "ticketStock", type = "i32", bias = 65536, count = 5 },
+  { name = "bestHand", type = "i32", bias = 65536 },
+  { name = "pachiPinLevels", type = "i64", bias = 65536, count = 136 },
+  { name = "pachiPinXp", type = "bigint", count = 136 },
+  { name = "costReductionAccumulation", type = "f64", count = 5 },
+  { name = "highestSushiAchieved", type = "i32", bias = 65536 },
+  { name = "sushiBoardType", type = "i32", bias = 65536, count = 102 },
+  { name = "sushiType", type = "i32", bias = 65536, count = 102 },
+  { name = "shakerUses", type = "i64", bias = 65536, count = 4 },
+  { name = "perfecto", type = "bool", count = 70 },
+  { name = "sushiLevel", type = "i64", bias = 65536, count = 70 },
+  { name = "sushiXP", type = "i64", bias = 65536, count = 70 },
+  { name = "greenShakeMulti", type = "f64" },
+  { name = "wheelWin", type = "bool", count = 2 },
+  { name = "wheelSpinCount", type = "i64", bias = 65536 },
+  { name = "miniGameMulti", type = "f64", count = 3 },
+  { name = "pachiBalls", type = "bigint" },
+  { name = "fuel", type = "bigint" },
+  { name = "tokens", type = "bigint" },
+  { name = "tutorialCounters", type = "i32", bias = 65536, count = 21 },
+  { name = "bottle", type = "i32", bias = 65536 },
+  { name = "janitorMulti", type = "f64" },
+  { name = "gumballLevels", type = "i64", bias = 65536, count = 8 },
+  { name = "unlockedWorlds", type = "i32", bias = 65536 },
+  { name = "startedGame", type = "bool" },
+  { name = "completedGame", type = "bool" },
+  { name = "bodyguardSummoned", type = "bool", count = 5 },
+  { name = "sushiSaved", type = "bool" },
+  { name = "gachaItems", type = "i32", bias = 65536, count = 84 },
+  { name = "wellRestedMarks", type = "i32", bias = 65536 },
+  { name = "pachiLeverState", type = "i32", bias = 65536 },
+  { name = "isLethalMode", type = "bool" },
+  { name = "NGPlus", type = "i64", bias = 65536 },
+  { name = "frameTimer", type = "i64", bias = 65536 },
+  { name = "scratchSize", type = "f64" },
+  { name = "wheelPitySpins", type = "i32", bias = 65536 },
+  { name = "autoscratchOn", type = "bool" },
+  { name = "zenithGemRank", type = "i64", bias = 65536 },
+  { name = "zenithGemCount", type = "i64", bias = 65536 },
+  { name = "zenithLevels", type = "i32", bias = 65536, count = 40 },
+  { name = "zenithCooldown", type = "i32", bias = 65536 }
+] }]
+
+  [[save.field]]
+  group = "Currencies"
+  label = "World 1 currency"
+  path = "currencyArray.0"
+  type = "string"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "World 2 currency"
+  path = "currencyArray.1"
+  type = "string"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "World 3 currency"
+  path = "currencyArray.2"
+  type = "string"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "World 4 currency"
+  path = "currencyArray.3"
+  type = "string"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "World 5 currency"
+  path = "currencyArray.4"
+  type = "string"
+
+  [[save.field]]
+  group = "Currencies"
+  label = "World 6 currency"
+  path = "currencyArray.5"
+  type = "string"
+
+  [[save.field]]
+  group = "Secret currencies"
+  label = "World 1 secret currency"
+  path = "secretCurrencyArray.0"
+  type = "string"
+
+  [[save.field]]
+  group = "Secret currencies"
+  label = "World 2 secret currency"
+  path = "secretCurrencyArray.1"
+  type = "string"
+
+  [[save.field]]
+  group = "Secret currencies"
+  label = "World 3 secret currency"
+  path = "secretCurrencyArray.2"
+  type = "string"
+
+  [[save.field]]
+  group = "Secret currencies"
+  label = "World 4 secret currency"
+  path = "secretCurrencyArray.3"
+  type = "string"
+
+  [[save.field]]
+  group = "Secret currencies"
+  label = "World 5 secret currency"
+  path = "secretCurrencyArray.4"
+  type = "string"
+
+  [[save.field]]
+  group = "Secret currencies"
+  label = "World 6 secret currency"
+  path = "secretCurrencyArray.5"
+  type = "string"
+
+  [[save.field]]
+  group = "Magic"
+  label = "Magic rank"
+  path = "magicRank"
+  type = "int"
+
+  [[save.field]]
+  group = "Magic"
+  label = "Magic XP"
+  path = "magicXP"
+  type = "string"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Pachinko balls"
+  path = "pachiBalls"
+  type = "string"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Fuel"
+  path = "fuel"
+  type = "string"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Tokens"
+  path = "tokens"
+  type = "string"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Shadow realm skeletons"
+  path = "shadowRealmSkeletons"
+  type = "int"
+
+  [[save.field]]
+  group = "Resources"
+  label = "Bottles"
+  path = "bottle"
+  type = "int"
+
+  [[save.field]]
+  group = "Zenith"
+  label = "Zenith gem rank"
+  path = "zenithGemRank"
+  type = "int"
+
+  [[save.field]]
+  group = "Zenith"
+  label = "Zenith gems"
+  path = "zenithGemCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Unlocked worlds"
+  path = "unlockedWorlds"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "NG+"
+  path = "NGPlus"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Best hand"
+  path = "bestHand"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Highest sushi"
+  path = "highestSushiAchieved"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Wheel spins"
+  path = "wheelSpinCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Well-rested marks"
+  path = "wellRestedMarks"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Started"
+  path = "startedGame"
+  type = "bool"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Completed"
+  path = "completedGame"
+  type = "bool"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Lethal mode"
+  path = "isLethalMode"
+  type = "bool"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Autoscratch on"
+  path = "autoscratchOn"
+  type = "bool"
+
+[[save]]
+id = "prefs"
+label = "Settings"
+paths = ["{appdata}/Godot/app_userdata/Fortune Mill/prefs.sav"]
+pipeline = [{ codec = "record", fields = [
+  { name = "version", type = "u32" },
+  { name = "music", type = "i32", bias = 65536 },
+  { name = "master_volume", type = "f64" },
+  { name = "music_volume", type = "f64" },
+  { name = "effects_volume", type = "f64" },
+  { name = "language", type = "i32", bias = 65536 },
+] }]
+
+  [[save.field]]
+  group = "Audio"
+  label = "Master volume (0 to 100)"
+  path = "master_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Music volume (0 to 100)"
+  path = "music_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Effects volume (0 to 100)"
+  path = "effects_volume"
+  type = "float"
+
+  [[save.field]]
+  group = "Audio"
+  label = "Music track"
+  path = "music"
+  type = "int"
+
+  [[save.field]]
+  group = "Language"
+  label = "Language index"
+  path = "language"
+  type = "int"
