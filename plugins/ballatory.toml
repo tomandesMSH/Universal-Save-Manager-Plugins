@@ -1,0 +1,60 @@
+id = "ballatory"
+name = "Ballatory"
+version = "1.0.0"
+description = "Cash, prestige count, current and highest stage and play time for the run, plus settings and player data, decoded from the UTF-16 JSON files."
+min_app_version = "0.1.16"
+steam_app_id = 3957050
+notes = [
+  "The data files are UTF-16 JSON named after the game's own asset ids: the run, the settings and the player data. WritableData_DatakeyList.FH lists them (.NET BinaryFormatter).",
+  "currencyValues pairs m_keys with m_values: 0 cash, 1 blank balls, 2 raw prestige, 3 prestige, 4 buckets, 5 free, 6 aura. The Cash field is the first value, which is cash while m_keys starts with 0.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "run"
+label = "Run"
+paths = ["{locallow}/Mini Fun Games/Ballatory/WritableData_cfae832d44645d84fac7ae37b6770b2b_PC.FH"]
+pipeline = ["utf16le", "json"]
+
+  [[save.field]]
+  group = "Money"
+  label = "Cash"
+  path = "currencyValues.m_values.0"
+  type = "float"
+  warning = "Cash is the first value only while currencyValues.m_keys starts with 0; check the JSON view."
+
+  [[save.field]]
+  group = "Progress"
+  label = "Prestige count"
+  path = "prestigeCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Current stage"
+  path = "currentStage"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Highest unlocked stage"
+  path = "maxUnlockedStage"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Play time (seconds)"
+  path = "playTime"
+  type = "float"
+
+[[save]]
+id = "data"
+label = "Settings and player data"
+paths = ["{locallow}/Mini Fun Games/Ballatory/WritableData_6327a8b58b2b8f54e9d3f36b4bbd64df_PC.FH", "{locallow}/Mini Fun Games/Ballatory/WritableData_1f7a2caa3c7fac64cb49e71f27b7fa86_PC.FH"]
+pipeline = ["utf16le", "json"]
+
+[[save]]
+id = "keys"
+label = "Data key list"
+paths = ["{locallow}/Mini Fun Games/Ballatory/WritableData_DatakeyList.FH"]
+pipeline = ["nrbf"]
