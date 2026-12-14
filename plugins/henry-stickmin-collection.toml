@@ -1,0 +1,21 @@
+id = "henry-stickmin-collection"
+name = "The Henry Stickmin Collection"
+version = "1.0.0"
+description = "Endings, fails, achievements and bios for every episode, for snapshots."
+steam_app_id = 1089980
+notes = [
+  "Each episode keeps a .sav file (raw deflate of a list of unlocked flags, such as f_ftc_dead or a_btb_win); they are kept in snapshots but not decoded into fields.",
+  "settings.txt (subtitles and fullscreen) can be edited in the text view.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Episode saves"
+paths = ["{appdata}/com.innersloth.henry.HenryFlash/Local Store/*.sav"]
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{appdata}/com.innersloth.henry.HenryFlash/Local Store/settings.txt"]
+pipeline = ["latin1"]

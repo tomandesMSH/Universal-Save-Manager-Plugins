@@ -102,6 +102,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | The Binding of Isaac: Rebirth | Repentance and Repentance+ progress files, checksum kept valid |
 | THE CORRIDOR | Run-throughs, door openings and story flags (Unreal GVAS) |
 | The Forest | World save snapshots, slot stats (BinaryFormatter) |
+| The Henry Stickmin Collection | Episode saves (snapshots); subtitles and fullscreen in the text view |
 | The Last of Us Part I | Save slots with title and preview (snapshots) |
 | Trashy Cashy | Coins, materials, settings |
 | Turnip Boy Commits Tax Evasion | Hearts, tickets, keys, speedrun timer, equipped hat (BinaryFormatter) |

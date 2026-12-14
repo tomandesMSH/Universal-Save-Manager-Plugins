@@ -1431,6 +1431,20 @@
       ]
     },
     {
+      "id": "henry-stickmin-collection",
+      "name": "The Henry Stickmin Collection",
+      "version": "1.0.0",
+      "description": "Endings, fails, achievements and bios for every episode, for snapshots.",
+      "steam_app_id": 1089980,
+      "min_app_version": null,
+      "file": "plugins/henry-stickmin-collection.toml",
+      "sha256": "7f47f4ae3b9e170c6c25f01c1d822bd85bc6050caff9ab8148e024ac8b70f3ac",
+      "paths": [
+        "{appdata}/com.innersloth.henry.HenryFlash/Local Store/*.sav",
+        "{appdata}/com.innersloth.henry.HenryFlash/Local Store/settings.txt"
+      ]
+    },
+    {
       "id": "the-last-of-us-part-1",
       "name": "The Last of Us Part I",
       "version": "1.0.0",
