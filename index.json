@@ -583,6 +583,19 @@
       ]
     },
     {
+      "id": "hrot",
+      "name": "HROT",
+      "version": "1.0.0",
+      "description": "Audio, video and mouse settings.",
+      "steam_app_id": null,
+      "min_app_version": "0.1.2",
+      "file": "plugins/hrot.toml",
+      "sha256": "e0fa540143f7561715eac70a4b19b970e566a7c30d96f94cee44a22713023a70",
+      "paths": [
+        "{appdata}/HROT/config.cfg"
+      ]
+    },
+    {
       "id": "hue",
       "name": "Hue",
       "version": "2.0.0",

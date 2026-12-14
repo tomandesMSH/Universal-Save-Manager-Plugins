@@ -1,0 +1,92 @@
+id = "hrot"
+name = "HROT"
+version = "1.0.0"
+description = "Audio, video and mouse settings."
+min_app_version = "0.1.2"
+notes = [
+  "HROT keeps its settings in AppData/Roaming/HROT/config.cfg (an INI). Edit it with the game closed; it is written on exit.",
+]
+
+[[save]]
+id = "config"
+label = "Settings (config.cfg)"
+paths = ["{appdata}/HROT/config.cfg"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '(?m)^volume=([-\d.]+)\r?$'
+label = "Master volume"
+group = "Audio"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^effects=([-\d.]+)\r?$'
+label = "Effects volume"
+group = "Audio"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^music_vol=([-\d.]+)\r?$'
+label = "Music volume"
+group = "Audio"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^fov=([-\d.]+)\r?$'
+label = "Field of view"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^fullscreen=([-\d.]+)\r?$'
+label = "Fullscreen (0 or 1)"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^vsync=([-\d.]+)\r?$'
+label = "VSync (0 or 1)"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^fps_cap_value=([-\d.]+)\r?$'
+label = "FPS cap"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^brightness=([-\d.]+)\r?$'
+label = "Brightness"
+group = "Video"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^gamma=([-\d.]+)\r?$'
+label = "Gamma"
+group = "Video"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^hud_scale=([-\d.]+)\r?$'
+label = "HUD scale"
+group = "Video"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^crosshair=([-\d.]+)\r?$'
+label = "Crosshair"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^mouse_speed=([-\d.]+)\r?$'
+label = "Mouse speed"
+group = "Controls"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^mouse_invert=([-\d.]+)\r?$'
+label = "Invert mouse (0 or 1)"
+group = "Controls"
+type = "int"
