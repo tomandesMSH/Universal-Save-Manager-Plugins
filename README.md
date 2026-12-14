@@ -44,6 +44,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Hacknet | Account saves: faction standing, your PC's password and security |
 | Hades | Darkness, Gemstones, Chthonic Keys, Nectar, Diamonds, Titan Blood, Ambrosia, current run Obols and health (LZ4 Lua state) |
 | Hollow Knight | Save slots, decrypted to JSON |
+| HROT | Volume, FOV, fullscreen, VSync, FPS cap, brightness, gamma, HUD and crosshair, mouse |
 | Hue | Current level and region, unlocked colours, beakers, letters, regions, volumes (record codec) |
 | Idle Gumball Machine | Gold, gum, ascensions, story chapter, settings (Godot text resources) |
 | Idle Slayer | Coins, souls, slayer and divinity points, jewels (XOR-scrambled JSON) |
