@@ -26,6 +26,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | DAVE THE DIVER | Gold, Bei, chef flames, points, dive records (XOR-scrambled JSON) |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
 | Detroit: Become Human | Chapter saves, checkpoints, options (snapshots) |
+| Devolver Bootleg | High score, fullscreen, resolution preset |
 | Die in the Dungeon | Run, win and kill stats, difficulty unlocks (Odin JSON) |
 | Donut County | Story progress, Trashopedia, counters, preferences (XML) |
 | Dungeons & Degenerate Gamblers | Run in progress (chips, HP), meta progression, settings with unlock_all (Godot encrypted) |

@@ -1,0 +1,40 @@
+id = "devolver-bootleg"
+name = "Devolver Bootleg"
+version = "1.0.0"
+description = "High score, controls and display settings."
+steam_app_id = 1066260
+min_app_version = "0.1.2"
+notes = [
+  "hm_data holds the high score as a small JSON text; prefs is GameMaker's INI.",
+  "Close the game before writing or restoring.",
+]
+
+[[save]]
+id = "score"
+label = "High score"
+paths = ["{localappdata}/DevolverBootleg/hm_data"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '"high_score": (\d+)\.\d+'
+label = "High score"
+type = "int"
+
+[[save]]
+id = "prefs"
+label = "Settings and controls"
+paths = ["{localappdata}/DevolverBootleg/prefs"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '(?m)^fullscreen="([01])\.000000"'
+label = "Fullscreen"
+group = "Display"
+type = "choice"
+options = { "0" = "Off", "1" = "On" }
+
+[[save.field]]
+regex = '(?m)^resolution="(\d+)\.000000"'
+label = "Resolution preset"
+group = "Display"
+type = "int"
