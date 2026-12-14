@@ -1,0 +1,169 @@
+id = "the-basement-collection"
+name = "The Basement Collection"
+version = "1.0.0"
+description = "Progress in Spewer, Time Fcuk and Meat Boy, plus collection achievements."
+steam_app_id = 222640
+min_app_version = "0.1.23"
+notes = [
+  "Each game keeps a Flash SharedObject (.sol) under AppData/Roaming/collection; the editor reads and writes them with the sol stage.",
+  "A field only shows once the game has created its file.",
+  "Close the collection before writing or restoring.",
+]
+
+[[save]]
+id = "spewer"
+label = "Spewer"
+paths = ["{appdata}/collection/Local Store/#SharedObjects/collection.swf/SpewerSaveData.sol"]
+pipeline = ["sol"]
+
+[[save.field]]
+path = "data.unlockedLevel"
+label = "Unlocked level"
+type = "int"
+
+[[save.field]]
+path = "data.sound"
+label = "Sound"
+type = "bool"
+
+[[save.field]]
+path = "data.qual"
+label = "Quality (Flash stage quality, e.g. HIGH)"
+type = "string"
+
+[[save]]
+id = "time-fcuk"
+label = "Time Fcuk"
+paths = ["{appdata}/collection/Local Store/#SharedObjects/collection.swf/TimeFuck.sol"]
+pipeline = ["sol"]
+
+[[save.field]]
+path = "data.currentLevel"
+label = "Current level"
+type = "int"
+
+[[save]]
+id = "meat-boy"
+label = "Meat Boy (Flash)"
+paths = ["{appdata}/collection/Local Store/#SharedObjects/meatboy.swf/*.sol"]
+pipeline = ["sol"]
+
+[[save.field]]
+path = "data.map2beaten"
+label = "Map 2 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map3beaten"
+label = "Map 3 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map4beaten"
+label = "Map 4 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map5beaten"
+label = "Map 5 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map6beaten"
+label = "Map 6 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map7beaten"
+label = "Map 7 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map8beaten"
+label = "Map 8 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map9beaten"
+label = "Map 9 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map10beaten"
+label = "Map 10 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map11beaten"
+label = "Map 11 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map12beaten"
+label = "Map 12 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map13beaten"
+label = "Map 13 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map14beaten"
+label = "Map 14 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map15beaten"
+label = "Map 15 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map16beaten"
+label = "Map 16 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map17beaten"
+label = "Map 17 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map18beaten"
+label = "Map 18 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map19beaten"
+label = "Map 19 beaten"
+group = "Maps"
+type = "bool"
+
+[[save.field]]
+path = "data.map20beaten"
+label = "Map 20 beaten"
+group = "Maps"
+type = "bool"
+
+[[save]]
+id = "achievements"
+label = "Collection achievements"
+paths = ["{appdata}/collection/Local Store/#SharedObjects/collection.swf/basement_achievement_animations*.sol"]
+pipeline = ["sol"]

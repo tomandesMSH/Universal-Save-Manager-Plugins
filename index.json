@@ -1455,6 +1455,22 @@
       ]
     },
     {
+      "id": "the-basement-collection",
+      "name": "The Basement Collection",
+      "version": "1.0.0",
+      "description": "Progress in Spewer, Time Fcuk and Meat Boy, plus collection achievements.",
+      "steam_app_id": 222640,
+      "min_app_version": "0.1.23",
+      "file": "plugins/the-basement-collection.toml",
+      "sha256": "6db744cf9cfa937776b02096afc8b4d1fce68394f7b1c6b4151af7b4d0f1a8ab",
+      "paths": [
+        "{appdata}/collection/Local Store/#SharedObjects/collection.swf/SpewerSaveData.sol",
+        "{appdata}/collection/Local Store/#SharedObjects/collection.swf/TimeFuck.sol",
+        "{appdata}/collection/Local Store/#SharedObjects/meatboy.swf/*.sol",
+        "{appdata}/collection/Local Store/#SharedObjects/collection.swf/basement_achievement_animations*.sol"
+      ]
+    },
+    {
       "id": "binding-of-isaac-rebirth",
       "name": "The Binding of Isaac: Rebirth",
       "version": "1.0.0",
