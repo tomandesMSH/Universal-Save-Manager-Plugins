@@ -6,6 +6,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 |---|---|
 | (the) Gnorp Apologue | Options and hat unlocks (RON), save slots for snapshots |
 | A Little to the Left | New Game+, Daily Tidy streaks, settings (JSON shifted by 11 characters); completed levels in the JSON view |
+| Ballatory | Cash, prestige count, stages, play time; settings and player data (UTF-16 JSON) |
 | BOMMY | Level, XP, unlock coins (Godot encrypted, keyed to the Steam ID), settings |
 | Bots Are Stupid | Audio, campaign progress, display options (base64 key=value) |
 | Brno Transit | Settings (krtek.cfg), save for snapshots |
