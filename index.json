@@ -326,6 +326,20 @@
       ]
     },
     {
+      "id": "devolver-bootleg",
+      "name": "Devolver Bootleg",
+      "version": "1.0.0",
+      "description": "High score, controls and display settings.",
+      "steam_app_id": 1066260,
+      "min_app_version": "0.1.2",
+      "file": "plugins/devolver-bootleg.toml",
+      "sha256": "ae1d609050a2b73797163a315c638c686e2fd28b4a965ccdbae7b8ca935beb53",
+      "paths": [
+        "{localappdata}/DevolverBootleg/hm_data",
+        "{localappdata}/DevolverBootleg/prefs"
+      ]
+    },
+    {
       "id": "die-in-the-dungeon",
       "name": "Die in the Dungeon",
       "version": "1.0.0",
