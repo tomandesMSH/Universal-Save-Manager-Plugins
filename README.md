@@ -28,6 +28,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Detroit: Become Human | Chapter saves, checkpoints, options (snapshots) |
 | Devolver Bootleg | High score, fullscreen, resolution preset |
 | Die in the Dungeon | Run, win and kill stats, difficulty unlocks (Odin JSON) |
+| Don't Starve Together | Volumes, fullscreen and resolution, HUD size, screen shake, bloom; profile, morgue (last death), cached world; hosted worlds as snapshots |
 | Donut County | Story progress, Trashopedia, counters, preferences (XML) |
 | Dungeons & Degenerate Gamblers | Run in progress (chips, HP), meta progression, settings with unlock_all (Godot encrypted) |
 | Emily is Away <3 | Settings, story flags, chapter chats (JSON) |

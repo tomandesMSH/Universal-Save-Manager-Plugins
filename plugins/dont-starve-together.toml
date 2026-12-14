@@ -1,0 +1,134 @@
+id = "dont-starve-together"
+name = "Don't Starve Together"
+version = "1.0.0"
+description = "Client settings, profile, morgue, cluster settings and world saves."
+steam_app_id = 322330
+min_app_version = "0.1.22"
+notes = [
+  "Profile, morgue and the cached world are Klei files (`KLEI     1D`, base64, zlib); the editor unpacks them and packs them again with fresh sizes.",
+  "Worlds you host are kept in CloudSaves (Steam Cloud, as Master.zip) or in Cluster_N folders (local); both are covered by snapshots.",
+  "Close the game before writing or restoring: it rewrites client.ini and the profile on exit.",
+]
+
+[[save]]
+id = "client"
+label = "Client settings (client.ini)"
+paths = ["{documents}/Klei/DoNotStarveTogether/*/client.ini"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '(?m)^volume_sfx = (\d+)\r?$'
+label = "Sound effects volume (0 to 10)"
+group = "Audio"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^volume_music = (\d+)\r?$'
+label = "Music volume (0 to 10)"
+group = "Audio"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^volume_ambient = (\d+)\r?$'
+label = "Ambient volume (0 to 10)"
+group = "Audio"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^fullscreen =(true|false)\r?$'
+label = "Fullscreen"
+group = "Graphics"
+type = "choice"
+options = { "true" = "On", "false" = "Off" }
+
+[[save.field]]
+regex = '(?m)^fullscreen_width =(\d+)\r?$'
+label = "Fullscreen width"
+group = "Graphics"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^fullscreen_height =(\d+)\r?$'
+label = "Fullscreen height"
+group = "Graphics"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^HUDSize = (\d+)\r?$'
+label = "HUD size"
+group = "Graphics"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^screenshake = (true|false)\r?$'
+label = "Screen shake"
+group = "Graphics"
+type = "choice"
+options = { "true" = "On", "false" = "Off" }
+
+[[save.field]]
+regex = '(?m)^bloom =(true|false)\r?$'
+label = "Bloom"
+group = "Graphics"
+type = "choice"
+options = { "true" = "On", "false" = "Off" }
+
+[[save.field]]
+regex = '(?m)^distortion =(true|false)\r?$'
+label = "Distortion"
+group = "Graphics"
+type = "choice"
+options = { "true" = "On", "false" = "Off" }
+
+[[save]]
+id = "profile"
+label = "Profile"
+paths = ["{documents}/Klei/DoNotStarveTogether/*/client_save/profile"]
+pipeline = ["klei", "utf8", "json"]
+
+[[save.field]]
+path = "autosave"
+label = "Autosave"
+type = "bool"
+
+[[save.field]]
+path = "render_quality"
+label = "Render quality"
+type = "int"
+
+[[save]]
+id = "morgue"
+label = "Morgue (past deaths)"
+paths = ["{documents}/Klei/DoNotStarveTogether/*/client_save/morgue"]
+pipeline = ["klei", "utf8", "json"]
+
+[[save.field]]
+path = "0.days_survived"
+label = "Last death: days survived"
+type = "int"
+
+[[save.field]]
+path = "0.character"
+label = "Last death: character"
+type = "string"
+
+[[save]]
+id = "client-data"
+label = "Cookbook, plant registry, scrapbook and skill tree"
+paths = ["{documents}/Klei/DoNotStarveTogether/*/client_save/keyvalue_*_prod", "{documents}/Klei/DoNotStarveTogether/*/client_save/scrapbook_*", "{documents}/Klei/DoNotStarveTogether/*/client_save/skilltree", "{documents}/Klei/DoNotStarveTogether/*/client_save/plantregistry"]
+
+[[save]]
+id = "cached-world"
+label = "Cached world of the last hosted game"
+paths = ["{documents}/Klei/DoNotStarveTogether/*/client_save/client_temp/server_save"]
+pipeline = ["klei", "utf8"]
+
+[[save]]
+id = "cloud-clusters"
+label = "Hosted worlds (Steam Cloud)"
+paths = ["{documents}/Klei/DoNotStarveTogether/*/CloudSaves/*/cluster.ini", "{documents}/Klei/DoNotStarveTogether/*/CloudSaves/*/Master.zip", "{documents}/Klei/DoNotStarveTogether/*/CloudSaves/*/Caves.zip"]
+
+[[save]]
+id = "local-clusters"
+label = "Hosted worlds (local)"
+paths = ["{documents}/Klei/DoNotStarveTogether/*/Cluster_*/cluster.ini", "{documents}/Klei/DoNotStarveTogether/*/Cluster_*/*/save/**/*", "{documents}/Klei/DoNotStarveTogether/*/Cluster_*/*/*.ini", "{documents}/Klei/DoNotStarveTogether/*/Cluster_*/*/*.lua"]
