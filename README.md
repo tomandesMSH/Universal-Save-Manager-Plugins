@@ -89,6 +89,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Rift of the NecroDancer | Settings, latency calibration, accessibility (scores are not editable: online leaderboards) |
 | Risk of Rain 2 | User profiles (name, lunar coins) as XML, game config |
 | Rusty Lake Hotel | Puzzle state and inventory (Flash AMF3 as JSON) |
+| Samorost 3 | Save game (snapshots) |
 | Samsara Room | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
 | Sonic Adventure 2 | Display resolution, fullscreen, refresh rate; main and Chao saves as snapshots |
