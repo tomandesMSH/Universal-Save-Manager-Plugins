@@ -1,0 +1,14 @@
+id = "outhold"
+name = "Outhold"
+version = "1.0.0"
+description = "Upgrades, token totals and level progress (read-only view) for snapshots."
+steam_app_id = 3767740
+notes = [
+  "save_data_full.cfg is readable text, but it carries a content_hash the game checks, so this plugin has no editable fields. Use it for snapshots and restore.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{appdata}/Godot/app_userdata/Outhold/save_data_full.cfg"]
