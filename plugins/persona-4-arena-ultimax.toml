@@ -1,0 +1,51 @@
+id = "persona-4-arena-ultimax"
+name = "Persona 4 Arena Ultimax"
+version = "1.0.0"
+description = "Save data, replay list and graphics settings."
+steam_app_id = 1602010
+min_app_version = "0.1.2"
+notes = [
+  "save.dat is a large binary save; it is kept in snapshots but not decoded into fields (the Raw hex view still shows the bytes).",
+  "Close the game before writing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save data and replays"
+paths = ["{appdata}/P4U2/Save/save.dat", "{appdata}/P4U2/Save/replay_list.dat"]
+
+[[save]]
+id = "config"
+label = "Graphics settings"
+paths = ["{appdata}/P4U2/Save/p4u2configs.ini"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '(?m)^iDisplayMode=(\d+)\r?$'
+label = "Display mode (number)"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^iDisplayResolutionWidth=(\d+)\r?$'
+label = "Width"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^iDisplayResolutionHeight=(\d+)\r?$'
+label = "Height"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^iRefreshRate=(\d+)\r?$'
+label = "Refresh rate"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^iVSyncMode=(\d+)\r?$'
+label = "VSync mode"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^sDefaultQualityPreset=(\w+)\r?$'
+label = "Quality preset"
+type = "string"
