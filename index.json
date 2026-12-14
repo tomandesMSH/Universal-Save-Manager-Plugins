@@ -1249,6 +1249,20 @@
       ]
     },
     {
+      "id": "samorost-3",
+      "name": "Samorost 3",
+      "version": "1.0.0",
+      "description": "Save game, for snapshots.",
+      "steam_app_id": 421120,
+      "min_app_version": null,
+      "file": "plugins/samorost-3.toml",
+      "sha256": "db6b861fac647cc992036d937ba695a8715a2785e64a871a66f1c2726263aa9b",
+      "paths": [
+        "{appdata}/amanitadesign.samorost3/Local Store/s2save.bin",
+        "{appdata}/amanitadesign.samorost3/Local Store/init.dat"
+      ]
+    },
+    {
       "id": "samsara-room",
       "name": "Samsara Room",
       "version": "1.0.0",

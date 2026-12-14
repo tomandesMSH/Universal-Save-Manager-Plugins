@@ -1,0 +1,14 @@
+id = "samorost-3"
+name = "Samorost 3"
+version = "1.0.0"
+description = "Save game, for snapshots."
+steam_app_id = 421120
+notes = [
+  "s2save.bin is a small binary save; it is kept in snapshots but not decoded into fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save game"
+paths = ["{appdata}/amanitadesign.samorost3/Local Store/s2save.bin", "{appdata}/amanitadesign.samorost3/Local Store/init.dat"]
