@@ -1,0 +1,25 @@
+id = "sonic-x-shadow-generations"
+name = "SONIC X SHADOW GENERATIONS"
+version = "1.0.0"
+description = "Game save and system data, plus screen settings, for snapshots."
+steam_app_id = 2513280
+notes = [
+  "gene_PC.sav (SGD1) and systemdata.sav are binary, so this plugin keeps snapshots and restores them; there are no fields.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Game save"
+paths = ["{appdata}/SEGA/SONIC_X_SHADOW_GENERATIONS/steam/*/saved/savedata/*.sav"]
+
+[[save]]
+id = "system"
+label = "System data"
+paths = ["{appdata}/SEGA/SONIC_X_SHADOW_GENERATIONS/steam/*/system/*.sav"]
+
+[[save]]
+id = "screen"
+label = "Screen settings"
+paths = ["{appdata}/SEGA/SONIC_X_SHADOW_GENERATIONS/steam/x64/screen_setting.xml"]
+pipeline = ["utf8"]
