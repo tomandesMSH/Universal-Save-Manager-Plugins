@@ -1,0 +1,105 @@
+id = "paralives"
+name = "Paralives"
+version = "1.0.0"
+description = "Household money and names, character names, age and personality level, play time, plus whole save folders and options for snapshots."
+min_app_version = "0.1.19"
+steam_app_id = 1118520
+notes = [
+  "Each saved game (MySavedGames.mod/<name>.saved) has a folder per household and per character. Their .import files are JSON with bare Infinity values; the app reads them with the loose_json codec.",
+  "Autosaves are separate folders named (autosaveN); edit the save you load.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "households"
+label = "Households"
+paths = ["{locallow}/Paralives/Paralives/MySavedGames.mod/*.saved/*.household/*.household.import"]
+pipeline = ["utf8", "loose_json"]
+
+  [[save.field]]
+  group = "Household"
+  label = "Money"
+  path = "Money"
+  type = "int"
+
+  [[save.field]]
+  group = "Household"
+  label = "Household name"
+  path = "HouseholdName"
+  type = "string"
+
+[[save]]
+id = "characters"
+label = "Characters"
+paths = ["{locallow}/Paralives/Paralives/MySavedGames.mod/*.saved/*.household/*.character/*.character.import"]
+pipeline = ["utf8", "loose_json"]
+
+  [[save.field]]
+  group = "Name"
+  label = "First name"
+  path = "FirstName"
+  type = "string"
+
+  [[save.field]]
+  group = "Name"
+  label = "Last name"
+  path = "LastName"
+  type = "string"
+
+  [[save.field]]
+  group = "Name"
+  label = "Nickname"
+  path = "NickName"
+  type = "string"
+
+  [[save.field]]
+  group = "Life"
+  label = "Age"
+  path = "Age"
+  type = "float"
+
+  [[save.field]]
+  group = "Life"
+  label = "Dead"
+  path = "IsDead"
+  type = "bool"
+
+  [[save.field]]
+  group = "Personality"
+  label = "Personality level"
+  path = "PersonalityLevel"
+  type = "int"
+
+  [[save.field]]
+  group = "Personality"
+  label = "Max level the player can reach now"
+  path = "PersonalityLevelPlayerCanCurrentlyLevelTo"
+  type = "int"
+
+  [[save.field]]
+  group = "Personality"
+  label = "Personality XP"
+  path = "PersonalityExperiencePoints"
+  type = "int"
+
+[[save]]
+id = "stats"
+label = "Play time"
+paths = ["{locallow}/Paralives/Paralives/MySavedGames.mod/*.saved/Stats.gamestats"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Seconds played"
+  label = "Total"
+  path = "SecondsPlayedTotal"
+  type = "float"
+
+[[save]]
+id = "folders"
+label = "Whole save folders"
+paths = ["{locallow}/Paralives/Paralives/MySavedGames.mod/**/*"]
+
+[[save]]
+id = "options"
+label = "Options"
+paths = ["{locallow}/Paralives/Paralives/MyOptions.mod/Settings/*.setting"]

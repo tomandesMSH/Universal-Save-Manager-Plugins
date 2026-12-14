@@ -807,6 +807,23 @@
       ]
     },
     {
+      "id": "paralives",
+      "name": "Paralives",
+      "version": "1.0.0",
+      "description": "Household money and names, character names, age and personality level, play time, plus whole save folders and options for snapshots.",
+      "steam_app_id": 1118520,
+      "min_app_version": "0.1.19",
+      "file": "plugins/paralives.toml",
+      "sha256": "1926bd16a37073474f0c6d5759b53ef4cb2c855bb988ab169c8f9d932d7f8218",
+      "paths": [
+        "{locallow}/Paralives/Paralives/MySavedGames.mod/*.saved/*.household/*.household.import",
+        "{locallow}/Paralives/Paralives/MySavedGames.mod/*.saved/*.household/*.character/*.character.import",
+        "{locallow}/Paralives/Paralives/MySavedGames.mod/*.saved/Stats.gamestats",
+        "{locallow}/Paralives/Paralives/MySavedGames.mod/**/*",
+        "{locallow}/Paralives/Paralives/MyOptions.mod/Settings/*.setting"
+      ]
+    },
+    {
       "id": "pegfinity",
       "name": "Pegfinity",
       "version": "1.0.0",
