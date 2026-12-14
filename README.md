@@ -57,6 +57,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | MECCHA CHAMELEON | Online player and session names, settings (Unreal GVAS, UE 5.6) |
 | Megabonk | Progression, stats, controller config (snapshots) |
 | Mewgenics | Gold, food, day, adventure coins and food, storage upgrades, boss countdown (SQLite) |
+| MINDWAVE (demo) | Profile name, volumes, fullscreen, play time; high scores as snapshots |
 | Mini Metro | Profile and display settings |
 | Monument Valley | Chapter progress flags (text view) |
 | Muse Dash | Steam save (Odin binary; snapshots) |
