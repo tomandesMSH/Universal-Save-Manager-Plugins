@@ -105,12 +105,12 @@
     {
       "id": "bzzzt",
       "name": "BZZZT",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "description": "Deaths, autodestructs, jumps, play time, difficulty and highest level per slot, decoded from the BinaryFormatter save.",
       "steam_app_id": 1293170,
       "min_app_version": "0.1.7",
       "file": "plugins/bzzzt.toml",
-      "sha256": "134e1b9290d0dcd45410017d12d58ce2352b61baef851f55bc2bce864666ca64",
+      "sha256": "a13742117b70df3ec3cdb323c1c5dc67a8a279b79b50eb683e45eab629fc969a",
       "paths": [
         "{steam}/steamapps/common/Bzzzt/Bzzzt_Data/BzzztSave.sav",
         "{locallow}/Kodll/Bzzzt/BzzztSave.bak"

@@ -11,7 +11,6 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Brotato | Profile progress, run in progress, settings |
 | Buckshot Roulette | Double or Nothing stats (cash, rounds), options (Godot binary) |
 | Buster JAM! Demo | Campaign coins and save point (JSON), settings |
-| Bzzzt | Save slots, deaths and self-destruct counters (BinaryFormatter) |
 | BZZZT | Deaths, autodestructs, jumps, play time, difficulty, highest level per slot (BinaryFormatter) |
 | Celeste | Save slots (name, assist and variant options, totals), settings |
 | Chants of Sennaar | Journal, places and save slots, MD5 header kept valid |
