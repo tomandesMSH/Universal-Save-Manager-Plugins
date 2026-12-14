@@ -69,6 +69,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Pegfinity | Money, board stats, lifetime stats, settings |
 | Persona 3 Portable | Save slots with their .BINslot files (snapshots) |
 | Persona 3 Reload | Save slots (snapshots) |
+| Persona 4 Arena Ultimax | Resolution, refresh rate, VSync, quality preset; save data and replays as snapshots |
 | Persona 4 Golden | Save slots with their .binslot files (snapshots) |
 | Pikuniku | Whole save as JSON for snapshots (BinaryFormatter) |
 | Polda 7 | Save slots and checkpoints (items, hints, story flags) and settings, decoded from PSE savegame files |

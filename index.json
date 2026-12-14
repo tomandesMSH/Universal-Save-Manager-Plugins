@@ -939,6 +939,21 @@
       ]
     },
     {
+      "id": "persona-4-arena-ultimax",
+      "name": "Persona 4 Arena Ultimax",
+      "version": "1.0.0",
+      "description": "Save data, replay list and graphics settings.",
+      "steam_app_id": 1602010,
+      "min_app_version": "0.1.2",
+      "file": "plugins/persona-4-arena-ultimax.toml",
+      "sha256": "5b5e9bea8f2dc33ae20fd2e19ee5837a040b0e937aa9821f21025ae486c848e9",
+      "paths": [
+        "{appdata}/P4U2/Save/save.dat",
+        "{appdata}/P4U2/Save/replay_list.dat",
+        "{appdata}/P4U2/Save/p4u2configs.ini"
+      ]
+    },
+    {
       "id": "persona-4-golden",
       "name": "Persona 4 Golden",
       "version": "1.0.0",
