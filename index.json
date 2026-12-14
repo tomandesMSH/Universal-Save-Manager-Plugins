@@ -1049,6 +1049,21 @@
       ]
     },
     {
+      "id": "sonic-x-shadow-generations",
+      "name": "SONIC X SHADOW GENERATIONS",
+      "version": "1.0.0",
+      "description": "Game save and system data, plus screen settings, for snapshots.",
+      "steam_app_id": 2513280,
+      "min_app_version": null,
+      "file": "plugins/sonic-x-shadow-generations.toml",
+      "sha256": "004b706dc895cf0626a380383f6782294e9edd1a2f77077c195cdbd5a0bad588",
+      "paths": [
+        "{appdata}/SEGA/SONIC_X_SHADOW_GENERATIONS/steam/*/saved/savedata/*.sav",
+        "{appdata}/SEGA/SONIC_X_SHADOW_GENERATIONS/steam/*/system/*.sav",
+        "{appdata}/SEGA/SONIC_X_SHADOW_GENERATIONS/steam/x64/screen_setting.xml"
+      ]
+    },
+    {
       "id": "south-park-the-stick-of-truth",
       "name": "South Park: The Stick of Truth",
       "version": "1.0.0",
