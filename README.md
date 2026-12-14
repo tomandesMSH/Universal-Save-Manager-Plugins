@@ -35,6 +35,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
 | Fever Meme | Current level, deaths, PIN digits and story flags (Unreal GVAS, UE 5.4) |
 | Fish to Dish: Idle Sushi | Money, cook level and XP (block XOR scrambled JSON) |
+| Five Nights at Freddy's 2 | Current night, cutscene progress, beat-game flags |
 | Forager | Coins, bank, level, skill points, health, energy, XP per slot, and every zone, decoded from .cin files |
 | Fortune Mill | World and secret currencies, magic, pachinko balls, fuel, tokens, zenith gems, NG+, settings (binary record) |
 | Gamblers Table | Money (kept as text), table, helpers, options |

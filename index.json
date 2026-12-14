@@ -450,6 +450,19 @@
       ]
     },
     {
+      "id": "five-nights-at-freddys-2",
+      "name": "Five Nights at Freddy's 2",
+      "version": "1.0.0",
+      "description": "Current night and unlocked extras.",
+      "steam_app_id": 332800,
+      "min_app_version": "0.1.2",
+      "file": "plugins/five-nights-at-freddys-2.toml",
+      "sha256": "ef0c6f2e0347ac71fd43e17f96973384f1293f72216726e103d53447c6f76f45",
+      "paths": [
+        "{appdata}/MMFApplications/freddy2"
+      ]
+    },
+    {
       "id": "forager",
       "name": "Forager",
       "version": "2.0.0",
