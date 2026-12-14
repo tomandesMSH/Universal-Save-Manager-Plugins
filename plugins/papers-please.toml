@@ -1,0 +1,14 @@
+id = "papers-please"
+name = "Papers, Please"
+version = "1.0.0"
+description = "Story saves, stats and settings, for snapshots."
+steam_app_id = 239030
+notes = [
+  "All files are hex text of encrypted data, so they are kept in snapshots but not decoded into fields.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "saves"
+label = "Saves, stats and settings"
+paths = ["{appdata}/3909/PapersPlease/*.sav"]

@@ -944,6 +944,19 @@
       ]
     },
     {
+      "id": "papers-please",
+      "name": "Papers, Please",
+      "version": "1.0.0",
+      "description": "Story saves, stats and settings, for snapshots.",
+      "steam_app_id": 239030,
+      "min_app_version": null,
+      "file": "plugins/papers-please.toml",
+      "sha256": "b611e1d9d632119aad22dc64845e18171c99c1a9dac939ee5d1616f02d45cb48",
+      "paths": [
+        "{appdata}/3909/PapersPlease/*.sav"
+      ]
+    },
+    {
       "id": "paralives",
       "name": "Paralives",
       "version": "1.0.0",
