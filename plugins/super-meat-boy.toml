@@ -1,0 +1,21 @@
+id = "super-meat-boy"
+name = "Super Meat Boy"
+version = "1.0.0"
+description = "Save game and its backup, for snapshots."
+steam_app_id = 40800
+notes = [
+  "The save is savegame.dat (with savegame.dat.bak) in the UserData folder of the install.",
+  "Snapshots and restore only: the binary save isn't decoded into fields (the Raw hex view still shows the bytes).",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save game"
+paths = ["{steam}/steamapps/common/Super Meat Boy/UserData/savegame.dat", "{steam}/steamapps/common/Super Meat Boy/UserData/savegame.dat.bak", "{steam}/steamapps/common/Super Meat Boy/UserData/Reg0.dat"]
+
+[[save]]
+id = "buttons"
+label = "Button map"
+paths = ["{steam}/steamapps/common/Super Meat Boy/buttonmap.cfg"]
+pipeline = ["latin1"]
