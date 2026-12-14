@@ -307,6 +307,19 @@
       ]
     },
     {
+      "id": "die-in-the-dungeon",
+      "name": "Die in the Dungeon",
+      "version": "1.0.0",
+      "description": "Run, win and kill stats, difficulty unlocks, achievements and run history, decoded from the Odin save.",
+      "steam_app_id": 2026820,
+      "min_app_version": "0.1.18",
+      "file": "plugins/die-in-the-dungeon.toml",
+      "sha256": "68c1149b2891d99d19c4fbc9144c558c96e6cb06a750bd516d1e4bd511b8953e",
+      "paths": [
+        "{locallow}/ATICO/Die in the Dungeon/SaveData_RELEASE.bytes"
+      ]
+    },
+    {
       "id": "donut-county",
       "name": "Donut County",
       "version": "1.0.0",
