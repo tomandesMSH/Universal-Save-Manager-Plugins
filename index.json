@@ -1035,6 +1035,20 @@
       ]
     },
     {
+      "id": "sonic-superstars",
+      "name": "Sonic Superstars",
+      "version": "1.0.0",
+      "description": "Story and system data, for snapshots.",
+      "steam_app_id": 2022670,
+      "min_app_version": null,
+      "file": "plugins/sonic-superstars.toml",
+      "sha256": "ba0854e709e50e3c78a5baa49ce2226c4316ed9993a5887fd0f83601f3ba7ce8",
+      "paths": [
+        "{appdata}/SEGA/SonicSuperstars/Steam/*/SonicSuperstarsStoryData.bin",
+        "{appdata}/SEGA/SonicSuperstars/Steam/*/SonicSuperstarsSystemData.bin"
+      ]
+    },
+    {
       "id": "south-park-the-stick-of-truth",
       "name": "South Park: The Stick of Truth",
       "version": "1.0.0",
