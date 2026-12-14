@@ -1,15 +1,78 @@
 id = "mewgenics"
 name = "Mewgenics"
-version = "1.0.0"
-description = "Campaign saves per Steam account, for snapshots."
+version = "2.0.0"
+description = "Gold, food, day, adventure coins and food, storage upgrades and boss countdown, decoded from the SQLite campaign saves."
+min_app_version = "0.1.15"
 steam_app_id = 686060
 notes = [
-  "Saves are SQLite databases; each Steam account has its own folder.",
-  "Snapshots and restore only: the save format isn't decoded yet, so there are no fields (the Raw hex view still shows the bytes).",
-  "Close the game before restoring.",
+  "Saves are SQLite databases; each Steam account has its own folder. The app shows the key/value tables as JSON and changes only the rows you edit.",
+  "properties holds counters and flags; cats, files and the other tables hold the game's own binary records as {\"blob\": base64}.",
+  "A value you don't have yet is missing; it appears once the game writes it.",
+  "Close the game before editing or restoring.",
 ]
 
 [[save]]
 id = "campaigns"
 label = "Campaigns"
 paths = ["{appdata}/Glaiel Games/Mewgenics/*/saves/*.sav"]
+pipeline = ["sqlite_kv"]
+
+  [[save.field]]
+  group = "House"
+  label = "Gold"
+  path = "properties.house_gold"
+  type = "int"
+
+  [[save.field]]
+  group = "House"
+  label = "Food"
+  path = "properties.house_food"
+  type = "int"
+
+  [[save.field]]
+  group = "House"
+  label = "Current day"
+  path = "properties.current_day"
+  type = "int"
+
+  [[save.field]]
+  group = "House"
+  label = "Storage upgrades"
+  path = "properties.house_storage_upgrades"
+  type = "int"
+
+  [[save.field]]
+  group = "House"
+  label = "Blank collars"
+  path = "properties.blank_collars"
+  type = "int"
+
+  [[save.field]]
+  group = "House"
+  label = "Days until the house boss"
+  path = "properties.house_boss_countdown"
+  type = "int"
+
+  [[save.field]]
+  group = "Adventure"
+  label = "Coins"
+  path = "properties.adventure_coins"
+  type = "int"
+
+  [[save.field]]
+  group = "Adventure"
+  label = "Food"
+  path = "properties.adventure_food"
+  type = "int"
+
+  [[save.field]]
+  group = "Adventure"
+  label = "Furniture boxes"
+  path = "properties.adventure_furniture_boxes"
+  type = "int"
+
+[[save]]
+id = "backups"
+label = "Game's own backups"
+paths = ["{appdata}/Glaiel Games/Mewgenics/*/saves/backups/*.savbackup"]
+pipeline = ["sqlite_kv"]

@@ -43,7 +43,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Luck be a Landlord | Run in progress (coins, landlord HP), lifetime stats, settings |
 | Machinarium | Save and backup (snapshots) |
 | Megabonk | Progression, stats, controller config (snapshots) |
-| Mewgenics | Campaign saves per account (snapshots) |
+| Mewgenics | Gold, food, day, adventure coins and food, storage upgrades, boss countdown (SQLite) |
 | Mini Metro | Profile and display settings |
 | Monument Valley | Chapter progress flags (text view) |
 | MyVoiceZoo | Gold, camps, areas, costumes, settings (XOR-scrambled JSON) |
@@ -174,6 +174,7 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `defold_table` | bytes → json | Defold `sys.save` Lua table ("HDTB"); integer keys as `#n`; app 0.1.12 |
 | `hades_sav` | bytes → json | Hades `.sav`: SGB1 header with adler32, LZ4 block of luabins Lua state; number keys as `#n`, boolean keys as `!true`/`!false`; app 0.1.13 |
 | `record` | bytes → json | Named fields one after another: `u8`..`i64`, `f32`, `f64`, `bool`, `str_i32` (i32 length, Latin-1) and `str7bit` (.NET BinaryWriter); bytes after the last field are kept; app 0.1.14 |
+| `sqlite_kv` | bytes → json | SQLite database: each two-column table keyed by its primary key becomes an object of key → value, blobs as `{"blob": base64}`; only edited rows are written; app 0.1.15 |
 | `nrbf` | bytes → json | .NET BinaryFormatter (Unity `BinaryFormatter.Serialize`), shown record by record; fields use paths like `records.1.members.money`; app 0.1.7 |
 
 Passwords may contain `{folder}` (the name of the folder holding the save; Overcooked 2 keys its saves to the Steam ID folder) and, from app 0.1.6, `{file_digits}` (the last run of digits in the file name). Either can XOR a number first: `{file_digits^2025}`.
