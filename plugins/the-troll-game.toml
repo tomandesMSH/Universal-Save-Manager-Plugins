@@ -1,8 +1,9 @@
 id = "the-troll-game"
-name = "The Troll Game"
-version = "1.0.0"
-description = "Current level, death count, the PIN digits and story flags, decoded from the Unreal save."
+name = "Fever Meme"
+version = "1.0.1"
+description = "The Troll Game save (in the game folder TheTrollGame): current level, death count, the PIN digits and story flags, decoded from the Unreal save."
 min_app_version = "0.1.17"
+steam_app_id = 3110070
 notes = [
   "TrollSave.sav is an Unreal Engine 5.4 save; the app shows its properties as JSON. PINDigits holds the code the game picked for you.",
   "Close the game before editing or restoring.",

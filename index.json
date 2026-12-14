@@ -391,6 +391,19 @@
       ]
     },
     {
+      "id": "the-troll-game",
+      "name": "Fever Meme",
+      "version": "1.0.1",
+      "description": "The Troll Game save (in the game folder TheTrollGame): current level, death count, the PIN digits and story flags, decoded from the Unreal save.",
+      "steam_app_id": 3110070,
+      "min_app_version": "0.1.17",
+      "file": "plugins/the-troll-game.toml",
+      "sha256": "73d8ae4ccefa237ae2b7748aeba10ac2f783e8f8b2f071ba5391e37d6d5cc6f4",
+      "paths": [
+        "{localappdata}/TheTrollGame/Saved/SaveGames/*.sav"
+      ]
+    },
+    {
       "id": "fish-to-dish",
       "name": "Fish to Dish: Idle Sushi",
       "version": "1.0.0",
@@ -1244,19 +1257,6 @@
         "{savedgames}/The Last of Us Part I/users/*/savedata/*/USR-DATA",
         "{savedgames}/The Last of Us Part I/users/*/savedata/*/params.json",
         "{savedgames}/The Last of Us Part I/users/*/savedata/*/ICN-ID"
-      ]
-    },
-    {
-      "id": "the-troll-game",
-      "name": "The Troll Game",
-      "version": "1.0.0",
-      "description": "Current level, death count, the PIN digits and story flags, decoded from the Unreal save.",
-      "steam_app_id": null,
-      "min_app_version": "0.1.17",
-      "file": "plugins/the-troll-game.toml",
-      "sha256": "2a6aeb0c5450ed670db380f979982d48a57659c9f16cf0283bf79e678eeb1d80",
-      "paths": [
-        "{localappdata}/TheTrollGame/Saved/SaveGames/*.sav"
       ]
     },
     {

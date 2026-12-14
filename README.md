@@ -31,6 +31,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Emily is Away <3 | Settings, story flags, chapter chats (JSON) |
 | Emily is Away Too | Name, screen name, icon, colors, chapter progress, settings |
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
+| Fever Meme | Current level, deaths, PIN digits and story flags (Unreal GVAS, UE 5.4) |
 | Fish to Dish: Idle Sushi | Money, cook level and XP (block XOR scrambled JSON) |
 | Forager | Coins, bank, level, skill points, health, energy, XP per slot, and every zone, decoded from .cin files |
 | Gamblers Table | Money (kept as text), table, helpers, options |
@@ -90,7 +91,6 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | THE CORRIDOR | Run-throughs, door openings and story flags (Unreal GVAS) |
 | The Forest | World save snapshots, slot stats (BinaryFormatter) |
 | The Last of Us Part I | Save slots with title and preview (snapshots) |
-| The Troll Game | Current level, deaths, PIN digits and story flags (Unreal GVAS, UE 5.4) |
 | Trashy Cashy | Coins, materials, settings |
 | Turnip Boy Commits Tax Evasion | Hearts, tickets, keys, speedrun timer, equipped hat (BinaryFormatter) |
 | ULTRAKILL | Money, weapon variants, level ranks, difficulty progress, Cyber Grind (BinaryFormatter) |
