@@ -765,6 +765,22 @@
       ]
     },
     {
+      "id": "mindwave",
+      "name": "MINDWAVE (demo)",
+      "version": "1.0.0",
+      "description": "Profile settings, play time and high scores.",
+      "steam_app_id": null,
+      "min_app_version": null,
+      "file": "plugins/mindwave.toml",
+      "sha256": "87245e1dc6951b1e59acfb1c974a80387586f32d5031766e2792db0c1c727d0e",
+      "paths": [
+        "{localappdata}/MINDWAVE_Demo/profile*/info.json",
+        "{localappdata}/MINDWAVE/profile*/info.json",
+        "{localappdata}/MINDWAVE_Demo/profile*/highscor.es",
+        "{localappdata}/MINDWAVE/profile*/highscor.es"
+      ]
+    },
+    {
       "id": "mini-metro",
       "name": "Mini Metro",
       "version": "1.0.0",

@@ -1,0 +1,53 @@
+id = "mindwave"
+name = "MINDWAVE (demo)"
+version = "1.0.0"
+description = "Profile settings, play time and high scores."
+notes = [
+  "Each profile is a folder (profile0, profile1, ...) with info.json and a binary highscor.es.",
+  "Close the game before writing or restoring.",
+]
+
+[[save]]
+id = "profile"
+label = "Profile"
+paths = ["{localappdata}/MINDWAVE_Demo/profile*/info.json", "{localappdata}/MINDWAVE/profile*/info.json"]
+pipeline = ["utf8", "json"]
+
+[[save.field]]
+path = "name"
+label = "Profile name"
+type = "string"
+
+[[save.field]]
+path = "settings.vol_master"
+label = "Master volume"
+group = "Settings"
+type = "float"
+
+[[save.field]]
+path = "settings.vol_music"
+label = "Music volume"
+group = "Settings"
+type = "float"
+
+[[save.field]]
+path = "settings.vol_sfx"
+label = "Sound effects volume"
+group = "Settings"
+type = "float"
+
+[[save.field]]
+path = "settings.fullscreen"
+label = "Fullscreen"
+group = "Settings"
+type = "bool"
+
+[[save.field]]
+path = "stats.playtime"
+label = "Play time (seconds)"
+type = "float"
+
+[[save]]
+id = "scores"
+label = "High scores"
+paths = ["{localappdata}/MINDWAVE_Demo/profile*/highscor.es", "{localappdata}/MINDWAVE/profile*/highscor.es"]
