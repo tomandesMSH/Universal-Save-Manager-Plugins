@@ -353,6 +353,33 @@
       ]
     },
     {
+      "id": "dont-starve-together",
+      "name": "Don't Starve Together",
+      "version": "1.0.0",
+      "description": "Client settings, profile, morgue, cluster settings and world saves.",
+      "steam_app_id": 322330,
+      "min_app_version": "0.1.22",
+      "file": "plugins/dont-starve-together.toml",
+      "sha256": "132419b7408e6fde19a5a8b24fb92d73665fe191b5bf12a382703da276e59859",
+      "paths": [
+        "{documents}/Klei/DoNotStarveTogether/*/client.ini",
+        "{documents}/Klei/DoNotStarveTogether/*/client_save/profile",
+        "{documents}/Klei/DoNotStarveTogether/*/client_save/morgue",
+        "{documents}/Klei/DoNotStarveTogether/*/client_save/keyvalue_*_prod",
+        "{documents}/Klei/DoNotStarveTogether/*/client_save/scrapbook_*",
+        "{documents}/Klei/DoNotStarveTogether/*/client_save/skilltree",
+        "{documents}/Klei/DoNotStarveTogether/*/client_save/plantregistry",
+        "{documents}/Klei/DoNotStarveTogether/*/client_save/client_temp/server_save",
+        "{documents}/Klei/DoNotStarveTogether/*/CloudSaves/*/cluster.ini",
+        "{documents}/Klei/DoNotStarveTogether/*/CloudSaves/*/Master.zip",
+        "{documents}/Klei/DoNotStarveTogether/*/CloudSaves/*/Caves.zip",
+        "{documents}/Klei/DoNotStarveTogether/*/Cluster_*/cluster.ini",
+        "{documents}/Klei/DoNotStarveTogether/*/Cluster_*/*/save/**/*",
+        "{documents}/Klei/DoNotStarveTogether/*/Cluster_*/*/*.ini",
+        "{documents}/Klei/DoNotStarveTogether/*/Cluster_*/*/*.lua"
+      ]
+    },
+    {
       "id": "donut-county",
       "name": "Donut County",
       "version": "1.0.0",
