@@ -962,6 +962,23 @@
       ]
     },
     {
+      "id": "sonic-mania",
+      "name": "Sonic Mania",
+      "version": "1.0.0",
+      "description": "Save slots, options, time attack records and replays in Steam Cloud, for snapshots.",
+      "steam_app_id": 584400,
+      "min_app_version": null,
+      "file": "plugins/sonic-mania.toml",
+      "sha256": "4d2bcf1a76b3da4f4f4b01fa7cd258f36ed2a283919cd8d7159b53df007bf625",
+      "paths": [
+        "{steam_userdata}/*/584400/remote/SaveData.bin",
+        "{steam_userdata}/*/584400/remote/Options.bin",
+        "{steam_userdata}/*/584400/remote/TimeAttackDB.bin",
+        "{steam_userdata}/*/584400/remote/ReplayDB.bin",
+        "{steam_userdata}/*/584400/remote/Replay_*.bin"
+      ]
+    },
+    {
       "id": "south-park-the-stick-of-truth",
       "name": "South Park: The Stick of Truth",
       "version": "1.0.0",

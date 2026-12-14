@@ -71,6 +71,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Rusty Lake Hotel | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Samsara Room | Puzzle state and inventory (Flash AMF3 as JSON) |
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
+| Sonic Mania | Save slots, options, time attack records and replays (Steam Cloud; snapshots) |
 | South Park: The Stick of Truth | Save slots and checkpoints (snapshots) |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | Super Battle Golf | Lobby settings, cosmetics loadouts (JSON); encrypted player file for snapshots |
