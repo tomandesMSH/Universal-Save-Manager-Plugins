@@ -1,0 +1,94 @@
+id = "euro-truck-simulator-2"
+name = "Euro Truck Simulator 2"
+version = "1.0.0"
+description = "Profiles and saves, and config.cfg settings (volume, resolution, developer mode, save format)."
+steam_app_id = 227300
+min_app_version = "0.1.2"
+notes = [
+  "Profiles and saves (.sii) are usually encrypted; with Save format set to 2 the game writes new saves as plain text, which the text view can then show.",
+  "Developer mode and Console unlock the in-game console (the ~ key).",
+  "Edit config.cfg with the game closed: it is written on exit.",
+]
+
+[[save]]
+id = "profiles"
+label = "Profiles and saves"
+paths = ["{documents}/Euro Truck Simulator 2/profiles/*/*.sii", "{documents}/Euro Truck Simulator 2/profiles/*/save/*/*", "{steam_userdata}/*/227300/remote/profiles/*/*.sii", "{steam_userdata}/*/227300/remote/profiles/*/save/*/*"]
+
+[[save]]
+id = "config"
+label = "Settings (config.cfg)"
+paths = ["{documents}/Euro Truck Simulator 2/config.cfg"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '(?m)^uset s_init_master_volume "([-\d.]+)"\r?$'
+label = "Master volume (0 to 1)"
+group = "Audio"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^uset s_init_ui_music_volume "([-\d.]+)"\r?$'
+label = "Menu music volume"
+group = "Audio"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^uset s_init_intro_music_volume "([-\d.]+)"\r?$'
+label = "Intro music volume"
+group = "Audio"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^uset r_mode_width "([-\d.]+)"\r?$'
+label = "Width"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^uset r_mode_height "([-\d.]+)"\r?$'
+label = "Height"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^uset r_fullscreen "([-\d.]+)"\r?$'
+label = "Fullscreen (0 or 1)"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^uset r_vsync "([-\d.]+)"\r?$'
+label = "VSync (0 or 1)"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^uset r_gamma "([-\d.]+)"\r?$'
+label = "Gamma"
+group = "Video"
+type = "float"
+
+[[save.field]]
+regex = '(?m)^uset g_fps "([-\d.]+)"\r?$'
+label = "Show FPS (0 or 1)"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^uset g_developer "([-\d.]+)"\r?$'
+label = "Developer mode (0 or 1)"
+group = "Advanced"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^uset g_console "([-\d.]+)"\r?$'
+label = "Console (0 or 1)"
+group = "Advanced"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^uset g_save_format "([-\d.]+)"\r?$'
+label = "Save format (2 = plain text)"
+group = "Advanced"
+type = "int"
