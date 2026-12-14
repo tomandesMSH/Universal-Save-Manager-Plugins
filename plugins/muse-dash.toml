@@ -1,0 +1,14 @@
+id = "muse-dash"
+name = "Muse Dash"
+version = "1.0.0"
+description = "The Steam save (Odin binary data), for snapshots."
+steam_app_id = 774171
+notes = [
+  "The save is Odin serializer binary data, not decoded yet, so this plugin keeps snapshots and restores them; there are no fields.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{localappdata}/Steam/MuseDash/*MuseDashSaves.sav"]

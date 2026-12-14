@@ -49,6 +49,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Mewgenics | Gold, food, day, adventure coins and food, storage upgrades, boss countdown (SQLite) |
 | Mini Metro | Profile and display settings |
 | Monument Valley | Chapter progress flags (text view) |
+| Muse Dash | Steam save (Odin binary; snapshots) |
 | MyVoiceZoo | Gold, camps, areas, costumes, settings (XOR-scrambled JSON) |
 | Need for Speed Heat | Career save and profile options (snapshots) |
 | Nodebuster | Currencies, level, prestige, unlocks, kill stats, options |
