@@ -1,0 +1,88 @@
+id = "die-in-the-dungeon"
+name = "Die in the Dungeon"
+version = "1.0.0"
+description = "Run, win and kill stats, difficulty unlocks, achievements and run history, decoded from the Odin save."
+min_app_version = "0.1.18"
+steam_app_id = 2026820
+notes = [
+  "SaveData_RELEASE.bytes is Odin Serializer JSON; the app reads it with the odin_json codec. References such as $iref:8 show as strings; leave them as they are.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{locallow}/ATICO/Die in the Dungeon/SaveData_RELEASE.bytes"]
+pipeline = ["utf8", "odin_json"]
+
+  [[save.field]]
+  group = "Runs"
+  label = "Total runs"
+  path = "userData.stats.totalRuns"
+  type = "int"
+
+  [[save.field]]
+  group = "Runs"
+  label = "True endings"
+  path = "userData.stats.totalTrueEndings"
+  type = "int"
+
+  [[save.field]]
+  group = "Runs"
+  label = "Wins"
+  path = "userData.stats.totalWins"
+  type = "int"
+
+  [[save.field]]
+  group = "Runs"
+  label = "Losses"
+  path = "userData.stats.totalLosses"
+  type = "int"
+
+  [[save.field]]
+  group = "Combat"
+  label = "Enemies killed"
+  path = "userData.stats.totalEnemiesKilled"
+  type = "int"
+
+  [[save.field]]
+  group = "Combat"
+  label = "Bosses killed"
+  path = "userData.stats.totalBossesKilled"
+  type = "int"
+
+  [[save.field]]
+  group = "Runs"
+  label = "Money spent"
+  path = "userData.stats.totalMoneySpent"
+  type = "int"
+
+  [[save.field]]
+  group = "Runs"
+  label = "Highest endless floor"
+  path = "userData.stats.highestFloorEndless"
+  type = "int"
+
+  [[save.field]]
+  group = "Difficulty"
+  label = "Highest difficulty available"
+  path = "userData.stats.maxDifficultyLevelAvailable"
+  type = "int"
+
+  [[save.field]]
+  group = "Difficulty"
+  label = "Highest difficulty completed"
+  path = "userData.stats.maxDifficultyLevelCompleted"
+  type = "int"
+
+  [[save.field]]
+  group = "Difficulty"
+  label = "Selected difficulty"
+  path = "userData.stats.selectedDifficultyLevelAvailable"
+  type = "int"
+
+  [[save.field]]
+  group = "Options"
+  label = "Challenges on by default"
+  path = "userData.info.challengesEnabledByDefault"
+  type = "bool"

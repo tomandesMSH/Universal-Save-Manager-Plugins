@@ -25,6 +25,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | DAVE THE DIVER | Gold, Bei, chef flames, points, dive records (XOR-scrambled JSON) |
 | DELTARUNE | Chapter save slots (as lines), settings and key config |
 | Detroit: Become Human | Chapter saves, checkpoints, options (snapshots) |
+| Die in the Dungeon | Run, win and kill stats, difficulty unlocks (Odin JSON) |
 | Donut County | Story progress, Trashopedia, counters, preferences (XML) |
 | Dungeons & Degenerate Gamblers | Run in progress (chips, HP), meta progression, settings with unlock_all (Godot encrypted) |
 | Emily is Away <3 | Settings, story flags, chapter chats (JSON) |
@@ -189,6 +190,7 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `utf16le` | bytes → text | UTF-16 little endian; keeps a BOM if the file had one; app 0.1.16 |
 | `char_shift` | text → text | Moves every character by `by` code points and back on write; app 0.1.16 |
 | `gvas` | bytes → json | Unreal Engine save game (UE 4 and 5, including 5.4+ complete type names): `properties` by name, each with `type` and `value`; unreadable properties kept as `raw`; app 0.1.17 |
+| `odin_json` | text → json | Odin Serializer JSON (Unity): bare `$iref:N` references show as strings and go back bare; Odin's layout is kept; app 0.1.18 |
 | `nrbf` | bytes → json | .NET BinaryFormatter (Unity `BinaryFormatter.Serialize`), shown record by record; fields use paths like `records.1.members.money`; app 0.1.7 |
 
 Passwords may contain `{folder}` (the name of the folder holding the save; Overcooked 2 keys its saves to the Steam ID folder) and, from app 0.1.6, `{file_digits}` (the last run of digits in the file name). Either can XOR a number first: `{file_digits^2025}`.
