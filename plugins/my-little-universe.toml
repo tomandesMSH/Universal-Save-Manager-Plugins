@@ -1,0 +1,228 @@
+id = "my-little-universe"
+name = "My Little Universe"
+version = "1.0.0"
+description = "Resources, player level and XP, world progress and settings (AES-encrypted JSON)."
+steam_app_id = 2328750
+min_app_version = "0.1.21"
+notes = [
+  "Every save file is JSON encrypted with AES-256-CBC under a fixed key; the editor decrypts it and encrypts it again on save.",
+  "Resource fields only show the resources you have collected at least once.",
+  "Close the game before writing or restoring: it keeps the save in memory and writes it back.",
+]
+
+[[save]]
+id = "resources"
+label = "Resources"
+paths = ["{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/ResourcesSaveData.json"]
+pipeline = [
+  { codec = "aes_cbc", key = "9PUq72vPWvDiT3x1TY8BXDQ4KcJWF4Nn", iv = "MWDhGd2xY8TN27bi" },
+  "latin1",
+  "json",
+]
+
+[[save.field]]
+path = "r[t=1].a"
+label = "Wood"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=2].a"
+label = "Rock"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=3].a"
+label = "Plank"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=4].a"
+label = "Steel"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=5].a"
+label = "Uranium"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=6].a"
+label = "Sulphur"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=7].a"
+label = "Coins"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=8].a"
+label = "Azurite"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=9].a"
+label = "Amethyst"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=10].a"
+label = "Mushroom"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=12].a"
+label = "Cactus"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=14].a"
+label = "Diamond"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=15].a"
+label = "Ruby"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=17].a"
+label = "Bone"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=21].a"
+label = "Gear"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=22].a"
+label = "Coal"
+group = "Resources"
+type = "int"
+
+[[save.field]]
+path = "r[t=24].a"
+label = "Key"
+group = "Resources"
+type = "int"
+
+[[save]]
+id = "player"
+label = "Player level and XP"
+paths = ["{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/PlayerSaveData.json"]
+pipeline = [
+  { codec = "aes_cbc", key = "9PUq72vPWvDiT3x1TY8BXDQ4KcJWF4Nn", iv = "MWDhGd2xY8TN27bi" },
+  "latin1",
+  "json",
+]
+
+[[save.field]]
+path = "p.0.l"
+label = "Level"
+type = "int"
+
+[[save.field]]
+path = "p.0.xp"
+label = "XP"
+type = "int"
+
+[[save]]
+id = "game"
+label = "World progress"
+paths = ["{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/SaveData.json"]
+pipeline = [
+  { codec = "aes_cbc", key = "9PUq72vPWvDiT3x1TY8BXDQ4KcJWF4Nn", iv = "MWDhGd2xY8TN27bi" },
+  "latin1",
+  "json",
+]
+
+[[save.field]]
+path = "a"
+label = "Current world"
+type = "int"
+
+[[save.field]]
+path = "c"
+label = "Highest unlocked world"
+type = "int"
+
+[[save]]
+id = "time"
+label = "Play time"
+paths = ["{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/GameTimeSaveData.json"]
+pipeline = [
+  { codec = "aes_cbc", key = "9PUq72vPWvDiT3x1TY8BXDQ4KcJWF4Nn", iv = "MWDhGd2xY8TN27bi" },
+  "latin1",
+  "json",
+]
+
+[[save.field]]
+path = "a"
+label = "Play time (seconds)"
+type = "float"
+
+[[save]]
+id = "other"
+label = "Armor, skins and file list"
+paths = ["{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/ItemSaveData.json", "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/SkinSaveData.json", "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/FileHierarchy.json"]
+pipeline = [
+  { codec = "aes_cbc", key = "9PUq72vPWvDiT3x1TY8BXDQ4KcJWF4Nn", iv = "MWDhGd2xY8TN27bi" },
+  "latin1",
+  "json",
+]
+
+[[save]]
+id = "levels"
+label = "World states"
+paths = ["{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/Levels/*.json"]
+pipeline = [
+  { codec = "aes_cbc", key = "9PUq72vPWvDiT3x1TY8BXDQ4KcJWF4Nn", iv = "MWDhGd2xY8TN27bi" },
+  "latin1",
+  "json",
+]
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{locallow}/SAYGAMES LTD/My Little Universe/Saves/Local/Settings.json"]
+pipeline = [
+  { codec = "aes_cbc", key = "9PUq72vPWvDiT3x1TY8BXDQ4KcJWF4Nn", iv = "MWDhGd2xY8TN27bi" },
+  "latin1",
+  "json",
+]
+
+[[save.field]]
+path = "f"
+label = "Frame rate limit"
+type = "int"
+
+[[save.field]]
+path = "sma"
+label = "Master volume"
+type = "float"
+
+[[save.field]]
+path = "o"
+label = "Music volume"
+type = "float"
+
+[[save.field]]
+path = "se"
+label = "Sound effects volume"
+type = "float"

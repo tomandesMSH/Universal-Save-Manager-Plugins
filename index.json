@@ -792,6 +792,27 @@
       ]
     },
     {
+      "id": "my-little-universe",
+      "name": "My Little Universe",
+      "version": "1.0.0",
+      "description": "Resources, player level and XP, world progress and settings (AES-encrypted JSON).",
+      "steam_app_id": 2328750,
+      "min_app_version": "0.1.21",
+      "file": "plugins/my-little-universe.toml",
+      "sha256": "701911c53846d644501deac8b3caf43a52b35649570f263098b023dd20cb5142",
+      "paths": [
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/ResourcesSaveData.json",
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/PlayerSaveData.json",
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/SaveData.json",
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/GameTimeSaveData.json",
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/ItemSaveData.json",
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/SkinSaveData.json",
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/FileHierarchy.json",
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Remote/0/Levels/*.json",
+        "{locallow}/SAYGAMES LTD/My Little Universe/Saves/Local/Settings.json"
+      ]
+    },
+    {
       "id": "my-voice-zoo",
       "name": "MyVoiceZoo",
       "version": "1.0.0",
