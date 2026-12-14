@@ -991,6 +991,22 @@
       ]
     },
     {
+      "id": "super-battle-golf",
+      "name": "Super Battle Golf",
+      "version": "1.0.0",
+      "description": "Lobby settings (players, spectators, name, holes), cosmetics loadouts and unlock acknowledgements as JSON; the encrypted player file for snapshots.",
+      "steam_app_id": 4069520,
+      "min_app_version": null,
+      "file": "plugins/super-battle-golf.toml",
+      "sha256": "3fc16d94dfc62a933c6299b63344cb8d1dab7f9be6989f5117d0e10e64e8c5c0",
+      "paths": [
+        "{steam_userdata}/*/4069520/remote/Lobby.json",
+        "{steam_userdata}/*/4069520/remote/Cosmetics.json",
+        "{steam_userdata}/*/4069520/remote/CustomizationMenu.json",
+        "{steam_userdata}/*/4069520/remote/Player.dat"
+      ]
+    },
+    {
       "id": "super-glitter-rush",
       "name": "Super Glitter Rush",
       "version": "1.0.0",

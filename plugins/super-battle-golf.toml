@@ -1,0 +1,62 @@
+id = "super-battle-golf"
+name = "Super Battle Golf"
+version = "1.0.0"
+description = "Lobby settings (players, spectators, name, holes), cosmetics loadouts and unlock acknowledgements as JSON; the encrypted player file for snapshots."
+steam_app_id = 4069520
+notes = [
+  "Lobby.json, Cosmetics.json and CustomizationMenu.json are plain JSON in Steam Cloud. Player.dat is encrypted, so it's snapshots only.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "lobby"
+label = "Lobby settings"
+paths = ["{steam_userdata}/*/4069520/remote/Lobby.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Lobby"
+  label = "Lobby name"
+  path = "serverName"
+  type = "string"
+
+  [[save.field]]
+  group = "Lobby"
+  label = "Max players"
+  path = "maxPlayers"
+  type = "int"
+
+  [[save.field]]
+  group = "Lobby"
+  label = "Max spectators"
+  path = "maxSpectators"
+  type = "int"
+
+  [[save.field]]
+  group = "Lobby"
+  label = "Password"
+  path = "password"
+  type = "string"
+
+  [[save.field]]
+  group = "Course"
+  label = "Holes in a random cup"
+  path = "randomCupNumHoles"
+  type = "int"
+
+[[save]]
+id = "cosmetics"
+label = "Cosmetics and customization"
+paths = ["{steam_userdata}/*/4069520/remote/Cosmetics.json", "{steam_userdata}/*/4069520/remote/CustomizationMenu.json"]
+pipeline = ["utf8", "json"]
+
+  [[save.field]]
+  group = "Loadout"
+  label = "Equipped loadout"
+  path = "equippedLoadout"
+  type = "int"
+
+[[save]]
+id = "player"
+label = "Player"
+paths = ["{steam_userdata}/*/4069520/remote/Player.dat"]
