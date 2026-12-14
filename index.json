@@ -1008,6 +1008,23 @@
       ]
     },
     {
+      "id": "rhythm-doctor",
+      "name": "Rhythm Doctor",
+      "version": "1.0.0",
+      "description": "Level ranks and settings for the three save slots.",
+      "steam_app_id": 774181,
+      "min_app_version": "0.1.1",
+      "file": "plugins/rhythm-doctor.toml",
+      "sha256": "4bd72810e0003206eb486d305a5e6da6577293fc1ecde7d5f8e5131e82b4fb28",
+      "paths": [
+        "{steam}/steamapps/common/Rhythm Doctor/User/slot*.rdsave",
+        "{steam}/steamapps/common/Rhythm Doctor/User/slot*.rdsave.old",
+        "{steam}/steamapps/common/Rhythm Doctor/User/settings.rdsave",
+        "{steam}/steamapps/common/Rhythm Doctor/User/settings.rdsave.old",
+        "{steam}/steamapps/common/Rhythm Doctor/User/scribble*.png"
+      ]
+    },
+    {
       "id": "rift-of-the-necrodancer",
       "name": "Rift of the NecroDancer",
       "version": "1.0.0",
