@@ -1,0 +1,34 @@
+id = "meccha-chameleon"
+name = "MECCHA CHAMELEON"
+version = "1.0.0"
+description = "Player and session names in the online save data, and the settings save, decoded from the Unreal saves."
+min_app_version = "0.1.17"
+steam_app_id = 4704690
+notes = [
+  "The cLeon_Default_*.sav file keeps named values (BaseDatas), each with an int, a float and a text part; the app shows them as JSON.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "online"
+label = "Online save data"
+paths = ["{localappdata}/Chameleon/Saved/SaveGames/cLeon_*.sav"]
+pipeline = ["gvas"]
+
+  [[save.field]]
+  group = "Online"
+  label = "Player name"
+  path = "properties.BaseDatas.value[0=CustomPlayerName].1.AsString_6_62B18A534B77387E6EDDE9962094506B.value"
+  type = "string"
+
+  [[save.field]]
+  group = "Online"
+  label = "Session name"
+  path = "properties.BaseDatas.value[0=SessionName].1.AsString_6_62B18A534B77387E6EDDE9962094506B.value"
+  type = "string"
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{localappdata}/Chameleon/Saved/SaveGames/*_SETTING.sav"]
+pipeline = ["gvas"]
