@@ -73,6 +73,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Scritchy Scratchy | Money, prestige, tokens, loans, deaths; autosaves are snapshotted |
 | South Park: The Stick of Truth | Save slots and checkpoints (snapshots) |
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
+| Super Battle Golf | Lobby settings, cosmetics loadouts (JSON); encrypted player file for snapshots |
 | Super Glitter Rush | Best and total chain, defeats, stage, options |
 | Super Meat Boy Forever | Save slot and status (snapshots) |
 | TCG Card Shop Simulator | Coins, fame, shop level and XP, day, rooms, player name per slot (JSON); binary saves for snapshots |
