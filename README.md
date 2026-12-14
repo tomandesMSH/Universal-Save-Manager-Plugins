@@ -103,6 +103,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Super Meat Boy | Save game and button map (snapshots) |
 | Super Meat Boy Forever | Save slot and status (snapshots) |
 | TCG Card Shop Simulator | Coins, fame, shop level and XP, day, rooms, player name per slot (JSON); binary saves for snapshots |
+| The Basement Collection | Spewer unlocked level, sound and quality; Time Fcuk level; Flash Meat Boy maps beaten; achievements |
 | The Binding of Isaac: Rebirth | Repentance and Repentance+ progress files, checksum kept valid |
 | THE CORRIDOR | Run-throughs, door openings and story flags (Unreal GVAS) |
 | The Forest | World save snapshots, slot stats (BinaryFormatter) |
@@ -204,6 +205,7 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `dotnet_aes` | bytes → bytes | .NET RijndaelManaged CBC with a PasswordDeriveBytes key: `password`, `salt`, `iterations = 100`, `key_size = 256`; app 0.1.5 |
 | `crc32` | bytes → bytes | checks and rewrites a 4-byte CRC-32 trailer: `poly`, `init`, `xor_out`, `no_shift`; app 0.1.5; from app 0.1.9 also `table = [256 entries]` and `skip = N` (unhashed header) |
 | `amf3` | bytes → json | Flash / AIR AMF3 value (Rusty Lake saves); app 0.1.5 |
+| `sol` | bytes → json | Flash / AIR local SharedObject (.sol), AMF0 or AMF3: `{name, amf, data}`; app 0.1.23 |
 | `hash_prefix` | text → text | header starting with the hex hash of the data after `separator`; `hash = "md5"` (or sha1, sha256), `uppercase = true`, `ascii` hashes like .NET Encoding.ASCII; app 0.1.8 |
 | `pse_savegame` | bytes → bytes | "PSE savegame" container (Polda 7): header with sizes, zlib, XOR 0x6A; sizes rewritten on save; app 0.1.10 |
 | `pse_entries` | bytes → json | the `[size][name\0][value]` entries inside it; single varints as numbers, other values as `{"$hex"}`; app 0.1.10 |
