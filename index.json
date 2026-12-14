@@ -793,6 +793,19 @@
       ]
     },
     {
+      "id": "outhold",
+      "name": "Outhold",
+      "version": "1.0.0",
+      "description": "Upgrades, token totals and level progress (read-only view) for snapshots.",
+      "steam_app_id": 3767740,
+      "min_app_version": null,
+      "file": "plugins/outhold.toml",
+      "sha256": "e442c0edf9428841222e28dfa13f0b50224698549e225855718e97c72ad0395a",
+      "paths": [
+        "{appdata}/Godot/app_userdata/Outhold/save_data_full.cfg"
+      ]
+    },
+    {
       "id": "overcooked-2",
       "name": "Overcooked! 2",
       "version": "1.0.0",

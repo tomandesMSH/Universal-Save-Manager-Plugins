@@ -59,6 +59,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Nodebuster | Currencies, level, prestige, unlocks, kill stats, options |
 | Nubby's Number Factory | Run in progress (money, lives, round), progression, high score, settings |
 | One Hand Clapping | Global settings and progress (Easy Save 3 JSON), save slots as text |
+| Outhold | Upgrades, tokens and progress (hash-checked; snapshots) |
 | Overcooked! 2 | Campaign slots and options (AES keyed to the Steam ID, CRC trailer) |
 | Paralives | Household money and names, character names, age and personality, play time (loose JSON); save folders and options for snapshots |
 | Pegfinity | Money, board stats, lifetime stats, settings |
