@@ -1230,6 +1230,22 @@
       ]
     },
     {
+      "id": "super-meat-boy",
+      "name": "Super Meat Boy",
+      "version": "1.0.0",
+      "description": "Save game and its backup, for snapshots.",
+      "steam_app_id": 40800,
+      "min_app_version": null,
+      "file": "plugins/super-meat-boy.toml",
+      "sha256": "c71902708cb8b694588e98a8cc4e66b604243a88291a6715864d0c1b15548047",
+      "paths": [
+        "{steam}/steamapps/common/Super Meat Boy/UserData/savegame.dat",
+        "{steam}/steamapps/common/Super Meat Boy/UserData/savegame.dat.bak",
+        "{steam}/steamapps/common/Super Meat Boy/UserData/Reg0.dat",
+        "{steam}/steamapps/common/Super Meat Boy/buttonmap.cfg"
+      ]
+    },
+    {
       "id": "super-meat-boy-forever",
       "name": "Super Meat Boy Forever",
       "version": "1.0.0",
