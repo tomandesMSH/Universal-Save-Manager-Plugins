@@ -1,0 +1,19 @@
+id = "it-takes-two"
+name = "It Takes Two"
+version = "1.0.0"
+description = "Chapter progress and settings, for snapshots."
+steam_app_id = 1426210
+notes = [
+  "SaveData.Nuts, Settings.Nuts and LocalSettings.Nuts are binary; they are kept in snapshots but not decoded into fields.",
+  "Close the game before restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save data"
+paths = ["{localappdata}/ItTakesTwo/SaveData.Nuts"]
+
+[[save]]
+id = "settings"
+label = "Settings"
+paths = ["{localappdata}/ItTakesTwo/Settings.Nuts", "{localappdata}/ItTakesTwo/LocalSettings.Nuts"]

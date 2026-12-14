@@ -665,6 +665,21 @@
       ]
     },
     {
+      "id": "it-takes-two",
+      "name": "It Takes Two",
+      "version": "1.0.0",
+      "description": "Chapter progress and settings, for snapshots.",
+      "steam_app_id": 1426210,
+      "min_app_version": null,
+      "file": "plugins/it-takes-two.toml",
+      "sha256": "9b47d0ba50a05f674a94ec95eb529e001806c57a9809ab222d162d3d15d9cb21",
+      "paths": [
+        "{localappdata}/ItTakesTwo/SaveData.Nuts",
+        "{localappdata}/ItTakesTwo/Settings.Nuts",
+        "{localappdata}/ItTakesTwo/LocalSettings.Nuts"
+      ]
+    },
+    {
       "id": "jsab",
       "name": "Just Shapes & Beats",
       "version": "1.0.0",
