@@ -649,6 +649,19 @@
       ]
     },
     {
+      "id": "muse-dash",
+      "name": "Muse Dash",
+      "version": "1.0.0",
+      "description": "The Steam save (Odin binary data), for snapshots.",
+      "steam_app_id": 774171,
+      "min_app_version": null,
+      "file": "plugins/muse-dash.toml",
+      "sha256": "2488fa1fc2309f59de973dd2470f0046b9222329015018a46b264f14b5c9a4d7",
+      "paths": [
+        "{localappdata}/Steam/MuseDash/*MuseDashSaves.sav"
+      ]
+    },
+    {
       "id": "my-voice-zoo",
       "name": "MyVoiceZoo",
       "version": "1.0.0",
