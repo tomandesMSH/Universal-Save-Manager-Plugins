@@ -105,6 +105,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | The Forest | World save snapshots, slot stats (BinaryFormatter) |
 | The Henry Stickmin Collection | Episode saves (snapshots); subtitles and fullscreen in the text view |
 | The Last of Us Part I | Save slots with title and preview (snapshots) |
+| The Sims 4 | Volumes, resolution, frame rate, UI scale, autonomy, auto-aging; save slots as snapshots |
 | Trashy Cashy | Coins, materials, settings |
 | Turnip Boy Commits Tax Evasion | Hearts, tickets, keys, speedrun timer, equipped hat (BinaryFormatter) |
 | ULTRAKILL | Money, weapon variants, level ranks, difficulty progress, Cyber Grind (BinaryFormatter) |

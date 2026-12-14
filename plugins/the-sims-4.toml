@@ -1,0 +1,118 @@
+id = "the-sims-4"
+name = "The Sims 4"
+version = "1.0.0"
+description = "Save slots, and game options (volumes, resolution, autonomy, aging)."
+steam_app_id = 1222670
+min_app_version = "0.1.2"
+notes = [
+  "Save slots (Slot_*.save and the .ver backups) are DBPF packages; they are kept in snapshots but not decoded into fields.",
+  "Options.ini is written when the game exits, so change options with the game closed.",
+  "Tray (saved households and lots) and Mods are not included: they can be large and are managed by the game itself.",
+]
+
+[[save]]
+id = "slots"
+label = "Save slots"
+paths = ["{documents}/Electronic Arts/The Sims 4/saves/Slot_*.save", "{documents}/Electronic Arts/The Sims 4/saves/Slot_*.save.ver*"]
+
+[[save]]
+id = "options"
+label = "Game options (Options.ini)"
+paths = ["{documents}/Electronic Arts/The Sims 4/Options.ini"]
+pipeline = ["latin1"]
+
+[[save.field]]
+regex = '(?m)^masterlevel = ?(\d+)\r?$'
+label = "Master volume (0 to 255)"
+group = "Audio"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^musiclevel = ?(\d+)\r?$'
+label = "Music volume (0 to 255)"
+group = "Audio"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^soundfxlevel = ?(\d+)\r?$'
+label = "Sound effects volume (0 to 255)"
+group = "Audio"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^ambientlevel = ?(\d+)\r?$'
+label = "Ambient volume (0 to 255)"
+group = "Audio"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^voicelevel = ?(\d+)\r?$'
+label = "Voice volume (0 to 255)"
+group = "Audio"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^resolutionwidth = ?(\d+)\r?$'
+label = "Width"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^resolutionheight = ?(\d+)\r?$'
+label = "Height"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^resolutionrefresh = ?(\d+)\r?$'
+label = "Refresh rate"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^frameratelimit = ?(\d+)\r?$'
+label = "Frame rate limit"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^fullscreen = ?(\d+)\r?$'
+label = "Fullscreen (0 or 1)"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^uiscale = ?(\d+)\r?$'
+label = "UI scale (percent)"
+group = "Video"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^cameraspeed = ?(\d+)\r?$'
+label = "Camera speed"
+group = "Controls"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^edgescrolling = ?(\d+)\r?$'
+label = "Edge scrolling (0 or 1)"
+group = "Controls"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^autonomyhousehold = ?(\d+)\r?$'
+label = "Household autonomy (0 to 3)"
+group = "Gameplay"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^autonomydisabledforactivesim = ?(\d+)\r?$'
+label = "Disable autonomy for the selected Sim (0 or 1)"
+group = "Gameplay"
+type = "int"
+
+[[save.field]]
+regex = '(?m)^autoageunplayed = ?(\d+)\r?$'
+label = "Auto-age unplayed Sims (0 or 1)"
+group = "Gameplay"
+type = "int"
