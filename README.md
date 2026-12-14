@@ -71,6 +71,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Stardew Valley | Every farm (money, names, skills, backpack, house, date), load-screen info, game options |
 | Super Glitter Rush | Best and total chain, defeats, stage, options |
 | Super Meat Boy Forever | Save slot and status (snapshots) |
+| TCG Card Shop Simulator | Coins, fame, shop level and XP, day, rooms, player name per slot (JSON); binary saves for snapshots |
 | The Binding of Isaac: Rebirth | Repentance and Repentance+ progress files, checksum kept valid |
 | The Forest | World save snapshots, slot stats (BinaryFormatter) |
 | The Last of Us Part I | Save slots with title and preview (snapshots) |
