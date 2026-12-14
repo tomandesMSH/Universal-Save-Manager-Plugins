@@ -33,6 +33,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Emily is Away <3 | Settings, story flags, chapter chats (JSON) |
 | Emily is Away Too | Name, screen name, icon, colors, chapter progress, settings |
 | Enter the Gungeon | Progress decrypted to JSON (Hegemony credits and stats per character, run modes), options |
+| Euro Truck Simulator 2 | Volume, resolution, VSync, gamma, developer mode and console, save format; profiles and saves as snapshots |
 | Fever Meme | Current level, deaths, PIN digits and story flags (Unreal GVAS, UE 5.4) |
 | Fish to Dish: Idle Sushi | Money, cook level and XP (block XOR scrambled JSON) |
 | Five Nights at Freddy's 2 | Current night, cutscene progress, beat-game flags |

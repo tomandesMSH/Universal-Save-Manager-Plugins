@@ -424,6 +424,23 @@
       ]
     },
     {
+      "id": "euro-truck-simulator-2",
+      "name": "Euro Truck Simulator 2",
+      "version": "1.0.0",
+      "description": "Profiles and saves, and config.cfg settings (volume, resolution, developer mode, save format).",
+      "steam_app_id": 227300,
+      "min_app_version": "0.1.2",
+      "file": "plugins/euro-truck-simulator-2.toml",
+      "sha256": "775402af15120c1e4061902b7797456a9ab1f8840d4dece5a37cc0dc239dcbf0",
+      "paths": [
+        "{documents}/Euro Truck Simulator 2/profiles/*/*.sii",
+        "{documents}/Euro Truck Simulator 2/profiles/*/save/*/*",
+        "{steam_userdata}/*/227300/remote/profiles/*/*.sii",
+        "{steam_userdata}/*/227300/remote/profiles/*/save/*/*",
+        "{documents}/Euro Truck Simulator 2/config.cfg"
+      ]
+    },
+    {
       "id": "the-troll-game",
       "name": "Fever Meme",
       "version": "1.0.1",
