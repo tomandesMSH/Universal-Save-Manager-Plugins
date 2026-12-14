@@ -1171,6 +1171,19 @@
       ]
     },
     {
+      "id": "unrailed",
+      "name": "Unrailed!",
+      "version": "1.0.0",
+      "description": "Save slots, the autosave, progress and achievements, for snapshots.",
+      "steam_app_id": 1016920,
+      "min_app_version": null,
+      "file": "plugins/unrailed.toml",
+      "sha256": "83e35ebe8e6306050b7942de5eb0b3a0b821da77522cd315c88b39a2c6eee5d0",
+      "paths": [
+        "{localappdata}/Daedalic Entertainment GmbH/Unrailed/GameState/AllPlayers/SaveGames/*.sav"
+      ]
+    },
+    {
       "id": "vvvvvv",
       "name": "VVVVVV",
       "version": "1.0.0",
