@@ -1,26 +1,148 @@
 id = "bzzzt"
-name = "Bzzzt"
+name = "BZZZT"
 version = "1.0.0"
-description = "Save slots with level states and flags, and the all-slot death and self-destruct counters, from BinaryFormatter."
+description = "Deaths, autodestructs, jumps, play time, difficulty and highest level per slot, decoded from the BinaryFormatter save."
 min_app_version = "0.1.7"
+steam_app_id = 1293170
 notes = [
-  "The save is .NET BinaryFormatter data; slots, level states and custom flags are in the JSON view.",
-  "The game also keeps BzzztSave.bak, snapshotted with it.",
+  "The game loads BzzztSave.sav from its install folder first, then BzzztSave.bak from LocalLow, and only then its registry copy. Edit the .sav (the .bak is its own backup).",
+  "The .sav path assumes the game is in Steam's main library folder.",
+  "Totals for all slots are at the top; the game adds them up again as you play.",
   "Close the game before editing or restoring.",
 ]
 
 [[save]]
 id = "save"
 label = "Save"
-paths = ["{locallow}/Kodll/Bzzzt/BzzztSave", "{locallow}/Kodll/Bzzzt/BzzztSave.bak"]
+paths = ["{steam}/steamapps/common/Bzzzt/Bzzzt_Data/BzzztSave.sav"]
 pipeline = ["nrbf"]
 
   [[save.field]]
-  label = "Deaths (all slots)"
-  path = "records.1.members.StatNumberOfDeathsTotalAllSlots"
+  group = "All slots"
+  label = "Deaths"
+  path = "records[id=1].members.StatNumberOfDeathsTotalAllSlots"
   type = "int"
 
   [[save.field]]
-  label = "Self-destructs (all slots)"
-  path = "records.1.members.StatNumberOfAutodestructsAllSlots"
+  group = "All slots"
+  label = "Autodestructs"
+  path = "records[id=1].members.StatNumberOfAutodestructsAllSlots"
   type = "int"
+
+  [[save.field]]
+  group = "Slot 1"
+  label = "Highest level"
+  path = "records[id=3].items.0.members.HighestLevel.$str"
+  type = "string"
+  warning = "Must be a level name from the game, such as LevelW1S2."
+
+  [[save.field]]
+  group = "Slot 1"
+  label = "Difficulty"
+  path = "records[id=3].items.0.members.Difficulty"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 1"
+  label = "Deaths"
+  path = "records[id=3].items.0.members.StatNumberOfDeathsTotal"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 1"
+  label = "Autodestructs"
+  path = "records[id=3].items.0.members.StatNumberOfAutodestructs"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 1"
+  label = "Jumps"
+  path = "records[id=3].items.0.members.StatNumberJumps"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 1"
+  label = "Play time (seconds)"
+  path = "records[id=3].items.0.members.PlayingTime"
+  type = "float"
+
+  [[save.field]]
+  group = "Slot 2"
+  label = "Highest level"
+  path = "records[id=3].items.1.members.HighestLevel.$str"
+  type = "string"
+  warning = "Must be a level name from the game, such as LevelW1S2."
+
+  [[save.field]]
+  group = "Slot 2"
+  label = "Difficulty"
+  path = "records[id=3].items.1.members.Difficulty"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 2"
+  label = "Deaths"
+  path = "records[id=3].items.1.members.StatNumberOfDeathsTotal"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 2"
+  label = "Autodestructs"
+  path = "records[id=3].items.1.members.StatNumberOfAutodestructs"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 2"
+  label = "Jumps"
+  path = "records[id=3].items.1.members.StatNumberJumps"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 2"
+  label = "Play time (seconds)"
+  path = "records[id=3].items.1.members.PlayingTime"
+  type = "float"
+
+  [[save.field]]
+  group = "Slot 3"
+  label = "Highest level"
+  path = "records[id=3].items.2.members.HighestLevel.$str"
+  type = "string"
+  warning = "Must be a level name from the game, such as LevelW1S2."
+
+  [[save.field]]
+  group = "Slot 3"
+  label = "Difficulty"
+  path = "records[id=3].items.2.members.Difficulty"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 3"
+  label = "Deaths"
+  path = "records[id=3].items.2.members.StatNumberOfDeathsTotal"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 3"
+  label = "Autodestructs"
+  path = "records[id=3].items.2.members.StatNumberOfAutodestructs"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 3"
+  label = "Jumps"
+  path = "records[id=3].items.2.members.StatNumberJumps"
+  type = "int"
+
+  [[save.field]]
+  group = "Slot 3"
+  label = "Play time (seconds)"
+  path = "records[id=3].items.2.members.PlayingTime"
+  type = "float"
+
+[[save]]
+id = "backup"
+label = "Backup"
+paths = ["{locallow}/Kodll/Bzzzt/BzzztSave.bak"]
+pipeline = ["nrbf"]
+

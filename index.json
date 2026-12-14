@@ -104,15 +104,15 @@
     },
     {
       "id": "bzzzt",
-      "name": "Bzzzt",
+      "name": "BZZZT",
       "version": "1.0.0",
-      "description": "Save slots with level states and flags, and the all-slot death and self-destruct counters, from BinaryFormatter.",
-      "steam_app_id": null,
+      "description": "Deaths, autodestructs, jumps, play time, difficulty and highest level per slot, decoded from the BinaryFormatter save.",
+      "steam_app_id": 1293170,
       "min_app_version": "0.1.7",
       "file": "plugins/bzzzt.toml",
-      "sha256": "365ee3d6519932e6780e956f8dbf764103a920254947464b310ec77331507283",
+      "sha256": "134e1b9290d0dcd45410017d12d58ce2352b61baef851f55bc2bce864666ca64",
       "paths": [
-        "{locallow}/Kodll/Bzzzt/BzzztSave",
+        "{steam}/steamapps/common/Bzzzt/Bzzzt_Data/BzzztSave.sav",
         "{locallow}/Kodll/Bzzzt/BzzztSave.bak"
       ]
     },
