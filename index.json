@@ -161,6 +161,21 @@
       ]
     },
     {
+      "id": "chained-together",
+      "name": "Chained Together",
+      "version": "1.0.0",
+      "description": "Checkpoints, biome saves with height, time and position, and display settings, decoded from the Unreal saves.",
+      "steam_app_id": 2567870,
+      "min_app_version": "0.1.17",
+      "file": "plugins/chained-together.toml",
+      "sha256": "15e6b6d084d9bb289a8019d1ec87fce0c4d01afa99f1b04d169bc7727116b9e8",
+      "paths": [
+        "{localappdata}/ChainedTogether/Saved/SaveGames/Save.sav",
+        "{localappdata}/ChainedTogether/Saved/SaveGames/Progress.sav",
+        "{localappdata}/ChainedTogether/Saved/SaveGames/EnhancedInputUserSettings.sav"
+      ]
+    },
+    {
       "id": "chants-of-sennaar",
       "name": "Chants of Sennaar",
       "version": "1.0.0",

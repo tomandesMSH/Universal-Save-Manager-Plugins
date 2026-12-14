@@ -1,0 +1,46 @@
+id = "chained-together"
+name = "Chained Together"
+version = "1.0.0"
+description = "Checkpoints, biome saves with height, time and position, and display settings, decoded from the Unreal saves."
+min_app_version = "0.1.17"
+steam_app_id = 2567870
+notes = [
+  "Save.sav holds the validated checkpoints (name and time) and display settings; Progress.sav the saved runs per biome (height, timer, date and player position). The app shows them as JSON.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Checkpoints and settings"
+paths = ["{localappdata}/ChainedTogether/Saved/SaveGames/Save.sav"]
+pipeline = ["gvas"]
+
+  [[save.field]]
+  group = "Display"
+  label = "Resolution"
+  path = "properties.Resolution.value"
+  type = "string"
+
+  [[save.field]]
+  group = "Display"
+  label = "Window mode"
+  path = "properties.windowedmode.value"
+  type = "string"
+
+  [[save.field]]
+  group = "Tutorial"
+  label = "Instructions shown"
+  path = "properties.InstructionsShown.value"
+  type = "bool"
+
+[[save]]
+id = "progress"
+label = "Biome saves"
+paths = ["{localappdata}/ChainedTogether/Saved/SaveGames/Progress.sav"]
+pipeline = ["gvas"]
+
+[[save]]
+id = "input"
+label = "Input settings"
+paths = ["{localappdata}/ChainedTogether/Saved/SaveGames/EnhancedInputUserSettings.sav"]
+pipeline = ["gvas"]
