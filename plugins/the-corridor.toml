@@ -1,0 +1,46 @@
+id = "the-corridor"
+name = "THE CORRIDOR"
+version = "1.0.0"
+description = "Run-throughs, door openings and story flags, decoded from the Unreal save."
+min_app_version = "0.1.17"
+steam_app_id = 1347030
+notes = [
+  "LevelSaveSlot.sav is an Unreal Engine save; the app shows its properties as JSON.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{localappdata}/THECORRIDOR/Saved/SaveGames/*.sav"]
+pipeline = ["gvas"]
+
+  [[save.field]]
+  group = "Progress"
+  label = "Run-throughs"
+  path = "properties.RunThrough.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Progress"
+  label = "Door openings"
+  path = "properties.DoorOpens.value"
+  type = "int"
+
+  [[save.field]]
+  group = "Flags"
+  label = "Door opened"
+  path = "properties.DoorOpened.value"
+  type = "bool"
+
+  [[save.field]]
+  group = "Flags"
+  label = "Quit alone"
+  path = "properties.QuitAlone.value"
+  type = "bool"
+
+  [[save.field]]
+  group = "Flags"
+  label = "Graped"
+  path = "properties.Graped.value"
+  type = "bool"

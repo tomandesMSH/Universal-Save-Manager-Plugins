@@ -79,6 +79,7 @@ Save file handlers for [Universal Save Manager](https://github.com/tomandesMSH/U
 | Super Meat Boy Forever | Save slot and status (snapshots) |
 | TCG Card Shop Simulator | Coins, fame, shop level and XP, day, rooms, player name per slot (JSON); binary saves for snapshots |
 | The Binding of Isaac: Rebirth | Repentance and Repentance+ progress files, checksum kept valid |
+| THE CORRIDOR | Run-throughs, door openings and story flags (Unreal GVAS) |
 | The Forest | World save snapshots, slot stats (BinaryFormatter) |
 | The Last of Us Part I | Save slots with title and preview (snapshots) |
 | Trashy Cashy | Coins, materials, settings |
@@ -184,6 +185,7 @@ Listed in decode order; encoding runs the pipeline backwards and puts back what 
 | `sqlite_kv` | bytes → json | SQLite database: each two-column table keyed by its primary key becomes an object of key → value, blobs as `{"blob": base64}`; only edited rows are written; app 0.1.15 |
 | `utf16le` | bytes → text | UTF-16 little endian; keeps a BOM if the file had one; app 0.1.16 |
 | `char_shift` | text → text | Moves every character by `by` code points and back on write; app 0.1.16 |
+| `gvas` | bytes → json | Unreal Engine save game (UE 4 and 5, including 5.4+ complete type names): `properties` by name, each with `type` and `value`; unreadable properties kept as `raw`; app 0.1.17 |
 | `nrbf` | bytes → json | .NET BinaryFormatter (Unity `BinaryFormatter.Serialize`), shown record by record; fields use paths like `records.1.members.money`; app 0.1.7 |
 
 Passwords may contain `{folder}` (the name of the folder holding the save; Overcooked 2 keys its saves to the Steam ID folder) and, from app 0.1.6, `{file_digits}` (the last run of digits in the file name). Either can XOR a number first: `{file_digits^2025}`.

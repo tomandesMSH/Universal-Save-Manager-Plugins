@@ -1083,6 +1083,19 @@
       ]
     },
     {
+      "id": "the-corridor",
+      "name": "THE CORRIDOR",
+      "version": "1.0.0",
+      "description": "Run-throughs, door openings and story flags, decoded from the Unreal save.",
+      "steam_app_id": 1347030,
+      "min_app_version": "0.1.17",
+      "file": "plugins/the-corridor.toml",
+      "sha256": "f5aede5bab3904eb2369ddd9abf5c0416fb7a6aec9fb3d12598b2f3f147e92cb",
+      "paths": [
+        "{localappdata}/THECORRIDOR/Saved/SaveGames/*.sav"
+      ]
+    },
+    {
       "id": "the-forest",
       "name": "The Forest",
       "version": "1.0.0",
