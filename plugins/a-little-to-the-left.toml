@@ -1,0 +1,65 @@
+id = "a-little-to-the-left"
+name = "A Little to the Left"
+version = "1.0.0"
+description = "New Game+, Daily Tidy streaks and settings, decoded from the shifted JSON save; completed levels in the JSON view."
+min_app_version = "0.1.16"
+steam_app_id = 1629520
+notes = [
+  "save1.json is JSON with every character moved 11 places; the app moves it back to show it and forward again to write it.",
+  "levelCompletionData lists each level with its number of found solutions, hints used and skips.",
+  "Close the game before editing or restoring.",
+]
+
+[[save]]
+id = "save"
+label = "Save"
+paths = ["{locallow}/maxinferno/A Little To The Left/save1.json"]
+pipeline = ["utf8", { codec = "char_shift", by = -11 }, "json"]
+
+  [[save.field]]
+  group = "Progress"
+  label = "New Game+"
+  path = "newGamePlus"
+  type = "bool"
+
+  [[save.field]]
+  group = "Daily Tidy"
+  label = "Completed"
+  path = "dailyTidyProgress.CompleteCount"
+  type = "int"
+
+  [[save.field]]
+  group = "Daily Tidy"
+  label = "Current streak"
+  path = "dailyTidyProgress.CurrentStreak"
+  type = "int"
+
+  [[save.field]]
+  group = "Daily Tidy"
+  label = "Longest streak"
+  path = "dailyTidyProgress.LongestStreak"
+  type = "int"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Music volume"
+  path = "playerPrefs.musicVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Sound volume"
+  path = "playerPrefs.sfxVolume"
+  type = "int"
+
+  [[save.field]]
+  group = "Settings"
+  label = "Colour-blind mode"
+  path = "playerPrefs.colourblindMode"
+  type = "bool"
+
+[[save]]
+id = "temp"
+label = "Save being written"
+paths = ["{locallow}/maxinferno/A Little To The Left/save1.json.tmp"]
+pipeline = ["utf8", { codec = "char_shift", by = -11 }, "json"]
